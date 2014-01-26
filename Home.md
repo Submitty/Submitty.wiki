@@ -28,16 +28,14 @@ grades) through submission site
 [concern: student grade privacy ]
 
 *	USABILITY: make hw submission customization setup more efficient
-[concern: setting the server up for a new hw is time consuming, I
-frequently add new features and scripts are messy & bloated ]
+[concern: setting the server up for a new hw is time consuming]
 
 *	USABILITY: make autograder setup more efficient
-[concern: setting the server up for a new hw is time consuming, I
-frequently add new features and scripts are messy & bloated ]
+[concern: setting the server up for a new hw is time consuming]
 
 *	USABILITY: autograder re-run on existing submission (when an error
 in the autograder is detected...)
-[requires big re-thinking of submission scripts code structure ]
+[requires big re-thinking of submission scripts code structure]
 
 ## TIMELINE
 1. 	Weeks 1-3:
