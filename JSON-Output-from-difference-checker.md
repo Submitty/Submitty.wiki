@@ -1,5 +1,5 @@
 How the differences between instructor and student files will be output in JSON:    
-<pre>
+```
 "differences"=[    
 	{    
 		"instructor":    
@@ -30,4 +30,4 @@ How the differences between instructor and student files will be output in JSON:
 			{"stuff"}    
 		}    
 	]  
-</pre>  
+```
