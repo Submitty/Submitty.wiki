@@ -1,0 +1,39 @@
+How the differences between instructor and student files will be output in JSON:    
+```
+{
+"differences":[    
+	{    
+		"instructor":    
+		{
+			"line": "single line number",
+			"line": ["line number", "line number..."],    
+			// Word number on line
+			"word" : word_number
+			"word":["word number", "word number..."],   
+			// or character range
+			"char":[["start","stop"]["start","stop"]],  
+			"char":["char number", "char number..."],
+			//if word_num, char_range and char_num are not present or -1, then highlight whole line    
+		},
+		"student"    
+		{    
+		    "line": "single line number",
+			"line": ["line number", "line number..."],    
+			// Word number on line
+			"word" : word_number
+			"word":["word number", "word number..."],   
+			// or character range
+			"char":[["start","stop"]["start","stop"]],  
+			"char":["char number", "char number..."],
+			//if word_num, char_range and char_num are not present or -1, then highlight whole line    
+		}
+	},{    
+		"instructor":    
+			{"stuff"},   
+		"student" :   
+			{"stuff"}    
+		}
+    }    
+]  
+}
+```
