@@ -31,9 +31,9 @@ Type or class names should begin with a capital letter and have every word after
 
 #### Function Names
 
-Global functions should be lower case and use underscores.
+Global functions should be camel cased.
 
-```void get_jesse_sushi();```
+```void getJesseSushi();```
 
 Member functions should be camel cased unless the access a private variable, in which case they can be the variable name
 ```
