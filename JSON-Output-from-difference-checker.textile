@@ -5,8 +5,9 @@ How the differences between instructor and student files will be output in JSON:
 	{    
 		"instructor":    
 		{
+                        "start": "single line number", 
 			"line": "single line number",
-			"line": ["line number", "line number..."],    
+		 	"line": ["line number", "line number..."],    
 			// Word number on line
 			"word" : word_number
 			"word":["word number", "word number..."],   
@@ -17,7 +18,8 @@ How the differences between instructor and student files will be output in JSON:
 		},
 		"student"    
 		{    
-		    "line": "single line number",
+                        "start": "single line number",
+		        "line": "single line number",
 			"line": ["line number", "line number..."],    
 			// Word number on line
 			"word" : word_number
