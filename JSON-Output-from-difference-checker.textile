@@ -14,7 +14,8 @@ How the differences between instructor and student files will be output in JSON:
                 }, {
                     "line_number": line_number,
                     "word_number":[ word_number, word_number, ...]
-                }, ...            ],
+                }, ...            
+            ],
             "line": "single line number",
             "line": ["line number", "line number..."],
 
