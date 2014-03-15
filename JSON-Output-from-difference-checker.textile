@@ -90,7 +90,7 @@ How the differences between instructor and student files will be output in JSON:
 		"student" :   
 			{"stuff"}    
 		}
-    }    
- ]  
+    }, …    
+]  
 }
 ```
