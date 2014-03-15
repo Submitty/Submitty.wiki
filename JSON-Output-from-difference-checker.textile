@@ -2,13 +2,13 @@ How the differences between instructor and student files will be output in JSON:
 ```
 {
 "differences":[    
-	{    
-		"instructor":    
-		{
-			"start": single_line_number, 
+    {
+        "instructor":
+        {
+            "start": single_line_number,
             // by line with optional word diff
-			"line": [
-				{
+            "line": [
+                {
                     "line_number": line_number,
                     "word_number":[ word_number, word_number, ...]
                 }, ...
@@ -17,34 +17,34 @@ How the differences between instructor and student files will be output in JSON:
             "line": ["line number", "line number..."],
 
             // by line with optional char diff
-			"line": [
-				{
+            "line": [
+                {
                     "line_number": line_number,
                     "char_number":[char_number, char_number, ...]
                 }, ...
             ],
             // by word with optional char diff
-			"word": [
-				{
+            "word": [
+                {
                     "word_number": word_number,
                     "char_number":[char_number, char_number, ...]
                 }, ...
             ],
-			"word" : single_word_number
-            "word":["word number", "word number..."], 
+            "word" : single_word_number
+            "word":["word number", "word number..."],
 
             // by char
-			"char": [char_number, char_number, ...],
+            "char": [char_number, char_number, ...],
             "char":[["start","stop"]["start","stop"]],
 
             //if word_number, and char_number are not present or are -1, then highlight whole line or word
-		},
-		"student"    
-		{
-			"start": single_line_number, 
+        },
+        "student"
+        {
+            "start": single_line_number,
             // by line with optional word diff
-			"line": [
-				{
+            "line": [
+                {
                     "line_number": line_number,
                     "word_number":[ word_number, word_number, ...]
                 }, ...
@@ -53,28 +53,28 @@ How the differences between instructor and student files will be output in JSON:
             "line": ["line number", "line number..."],
 
             // by line with optional char diff
-			"line": [
-				{
+            "line": [
+                {
                     "line_number": line_number,
                     "char_number":[char_number, char_number, ...]
                 }, ...
             ],
             // by word with optional char diff
-			"word": [
-				{
+            "word": [
+                {
                     "word_number": word_number,
                     "char_number":[char_number, char_number, ...]
                 }, ...
             ],
-			"word" : single_word_number
-            "word":["word number", "word number..."], 
+            "word" : single_word_number
+            "word":["word number", "word number..."],
 
             // by char
-			"char": [char_number, char_number, ...],
+            "char": [char_number, char_number, ...],
             "char":[["start","stop"]["start","stop"]],
 
             //if word_number, and char_number are not present or are -1, then highlight whole line or word
-		}
+        }
 	},{    
 		"instructor":    
 			{"stuff"},   
