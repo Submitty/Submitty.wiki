@@ -104,3 +104,38 @@ If token search is used, it will follow the pattern below:
     "partial" : false //If partial credit is given if some of all of the tokens are found.
 }
 ```
+The configuration file must be generated at the creation of each homework so the server can parse information from it.
+The following information is what is required in the config file and can be created using a supplied script.
+```
+{
+    "hw_num": 0,
+    "hw_name": "",
+    "max_submissions": 20,
+    "auto_pts": 30,
+    "ta_pts": 20,
+    "num_testcases": 3,
+    "testcases": [
+        {
+            "title": "Readme",
+            "details": "",
+            "points": 2,
+            "hidden": "false",
+            "extracredit": "false"
+        },
+        {
+            "title": "Compilation",
+            "details": "",
+            "points": 3,
+            "hidden": false,
+            "extracredit": false
+        },
+        {
+            "title": "Case1",
+            "details": "./case1.exe",
+            "points": 5,
+            "hidden": false,
+            "extracredit": false
+        }
+    ]
+}
+```
