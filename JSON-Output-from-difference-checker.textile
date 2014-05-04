@@ -94,3 +94,13 @@ How the differences between instructor and student files will be output in JSON:
 ]  
 }
 ```
+If token search is used, it will follow the pattern below:
+```
+{
+    "tokens": 3, //Total Number of Tokens
+    "found" : [ -1, 2, -1],
+    //Each Token is given an index where it is located in the content string, or -1 if the search failed.
+    "num_found": 1,
+    "partial" : false //If partial credit is given if some of all of the tokens are found.
+}
+```
