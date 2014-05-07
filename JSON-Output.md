@@ -1,13 +1,12 @@
 There are 4 json data files. These files should compose of all the necessary information to display anything to the user (with the exception of test-specific data files).
 
+**class.json**: Data regarding class as a whole [{results}/class.json]
 
-**assignment_config.json**: Data regarding each assignment
+**assignment_config.json**: Data regarding each assignment [{root hw configurations}/hw1/assignment_config.json]
 
-**user_assignment_config.json**: Data involving user for a specific assignment (due date etc.)
+**user_assignment_config.json**: Data involving user for a specific assignment (due date etc.) [{results}/hw1/smithj/user_assignment_config.json]
 
-**submission.json**: All data about a specific user submission
-
-**class.json**: Data regarding class as a whole
+**submission.json**: All data about a specific user submission [{results}/hw1/smithj/1/submission.json]
 
 ## class.json
 ```
@@ -55,7 +54,8 @@ There are 4 json data files. These files should compose of all the necessary inf
 ## user_assignment_config.json
 ```
 {
-    "due_date":"default"
+    "due_date":"default",
+    "selected_assignment":"last"
 }
 ```
 
