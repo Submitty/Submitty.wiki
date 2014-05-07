@@ -6,6 +6,8 @@ There are 4 json data files. These files should compose of all the necessary inf
 
 **user_assignment_config.json**: Data involving user for a specific assignment (due date etc.) [{results}/hw1/smithj/user_assignment_config.json]
 
+**user_assignment_settings.json**: Data for which version the user wants to submit as the final assignment [{submission}/hw1/smithj/user_assignment_settings.json]
+
 **submission.json**: All data about a specific user submission [{results}/hw1/smithj/1/submission.json]
 
 ## class.json
