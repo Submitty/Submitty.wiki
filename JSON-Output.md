@@ -2,8 +2,11 @@ There are 4 json data files. These files should compose of all the necessary inf
 
 
 **assignment_config.json**: Data regarding each assignment
+
 **user_assignment_config.json**: Data involving user for a specific assignment (due date etc.)
+
 **submission.json**: All data about a specific user submission
+
 **class.json**: Data regarding class as a whole
 
 ## class.json
