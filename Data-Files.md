@@ -12,6 +12,16 @@ There are 4 json data files. These files should compose of all the necessary inf
 ```
 {
     "default_assignment":"hw1"
+    "assignments": [
+       {
+             "assignment_id":"hw1",
+             "assignment_name":"Robot Rally"
+       },
+      {
+             "assignment_id":"lab1",
+             "assignment_name":"Lab 1"
+      }
+    ]
 }
 ```
 
