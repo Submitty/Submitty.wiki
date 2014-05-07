@@ -60,6 +60,14 @@ There are 4 json data files. These files should compose of all the necessary inf
             "hidden": false,
             "extracredit": false,
             "expected_output": "expected.txt"
+        },
+        {
+            "title": "Hidden Case2",
+            "details": "./case2.exe",
+            "points": 5,
+            "hidden": true,
+            "extracredit": false,
+            "expected_output": "expected.txt"
         }
     ]
 }
