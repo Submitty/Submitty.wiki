@@ -1,118 +1,25 @@
-How the differences between instructor and student files will be output in JSON:    
+There are 3 json files.
+*assignment_config.json*: Data regarding each assignment
+*user_assignment_config.json*: Data involving user for a specific assignment (due date etc.)
+*submission.json*: All data about a specific user submission
+*class.json*: Data regarding class as a whole
+
+## class.json
 ```
 {
-"differences":[    
-    {
-        "instructor":
-        {
-            "start": single_line_number,
-            // by line with optional word diff
-            "line": [
-                {
-                    "line_number": line_number,
-                    "word_number":[ word_number, word_number, ...]
-                }, {
-                    "line_number": line_number,
-                    "word_number":[ word_number, word_number, ...]
-                }, ...            
-            ],
-            "line": "single line number",
-            "line": ["line number", "line number..."],
-
-            // by line with optional char diff
-            "line": [
-                {
-                    "line_number": line_number,
-                    "char_number":[char_number, char_number, ...]
-                }, {
-                    "line_number": line_number,
-                    "char_number":[char_number, char_number, ...]
-                }, ...
-            ],
-            // by word with optional char diff
-            "word": [
-                {
-                    "word_number": word_number,
-                    "char_number":[char_number, char_number, ...]
-                },  {
-                    "word_number": word_number,
-                    "char_number":[char_number, char_number, ...]
-                }, ...
-            ],
-            "word" : single_word_number,
-            "word":["word number", "word number..."],
-
-            // by char
-            "char": [char_number, char_number, ...],
-            "char":[["start","stop"]["start","stop"]],
-
-            //if word_number, and char_number are not present or are -1, then highlight whole line or word
-        },
-        "student"
-        {
-            "start": single_line_number,
-            // by line with optional word diff
-            "line": [
-                {
-                    "line_number": line_number,
-                    "word_number":[ word_number, word_number, ...]
-                }, ...
-            ],
-            "line": "single line number",
-            "line": ["line number", "line number..."],
-
-            // by line with optional char diff
-            "line": [
-                {
-                    "line_number": line_number,
-                    "char_number":[char_number, char_number, ...]
-                }, ...
-            ],
-            // by word with optional char diff
-            "word": [
-                {
-                    "word_number": word_number,
-                    "char_number":[char_number, char_number, ...]
-                }, ...
-            ],
-            "word" : single_word_number,
-            "word":["word number", "word number..."],
-
-            // by char
-            "char": [char_number, char_number, ...],
-            "char":[["start","stop"]["start","stop"]],
-
-            //if word_number, and char_number are not present or are -1, then highlight whole line or word
-        }
-    },{    
-		"instructor":    
-			{"stuff"},   
-		"student":   
-			{"stuff"}   
-	}
-    }, ...   
-]  
+    "default_assignment":"hw1"
 }
 ```
-If token search is used, it will follow the pattern below:
+
+## assignment_config.json
 ```
 {
-    "tokens": 3, //Total Number of Tokens
-    "found" : [ -1, 2, -1],
-    //Each Token is given an index where it is located in the content string, or -1 if the search failed.
-    "num_found": 1,
-    "partial" : false //If partial credit is given if some of all of the tokens are found.
-}
-```
-The configuration file must be generated at the creation of each homework so the server can parse information from it.
-The following information is what is required in the config file and can be created using a supplied script.
-```
-{
-    "hw_num": 0,
-    "hw_name": "",
+    "id": "hw1",
+    "name": "Robot Rally",
     "max_submissions": 20,
     "auto_pts": 30,
     "ta_pts": 20,
+    "due_date" : "2012-07-08 11:59:0.0",
     "num_testcases": 3,
     "testcases": [
         {
@@ -135,6 +42,36 @@ The following information is what is required in the config file and can be crea
             "points": 5,
             "hidden": false,
             "extracredit": false
+        }
+    ]
+}
+```
+
+## user_assignment_config.json
+```
+{
+    "due_date":"default"
+}
+```
+
+## submission.json
+```
+{
+    "submission_number": 1,
+    "points_awarded": 25,
+    "submission_time": "2012-07-08 11:59:0.0",
+    "testcases": [
+        {
+            "test_name" : "Readme"
+            "points_awarded": 2
+        },
+        {
+            "test_name": "Compilation",
+            "points_awarded": 3
+        },
+        {
+            "test_name": "Case1",
+            "points_awarded": 5
         }
     ]
 }
