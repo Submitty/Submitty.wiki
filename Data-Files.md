@@ -79,13 +79,14 @@ There are 4 json data files. These files should compose of all the necessary inf
 ```
 {
     "due_date":"default",
+    "selected_assignment":"1"
 }
 ```
 
 ## user_assignment_settings.json
 ```
 {
-    "selected_assignment_version":"1"
+    "selected_assignment":"1"
 }
 ```
 
