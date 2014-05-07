@@ -34,6 +34,7 @@ There are 4 json data files. These files should compose of all the necessary inf
     "name": "Robot Rally",
     "max_submissions": 20,
     "auto_pts": 30,
+    "points_visible":10,
     "ta_pts": 20,
     "total_pts": 50,
     "due_date" : "2012-07-08 11:59:0.0",
