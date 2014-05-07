@@ -2,7 +2,7 @@ There are 4 json data files. These files should compose of all the necessary inf
 
 **class.json**: Data regarding class as a whole [{results}/class.json]
 
-**assignment_config.json**: Data regarding each assignment [{root hw configurations}/hw1/assignment_config.json]
+**assignment_config.json**: Data regarding each assignment [{results}/hw1/assignment_config.json]
 
 **user_assignment_config.json**: Data involving user for a specific assignment (due date etc.) [{results}/hw1/smithj/user_assignment_config.json]
 
