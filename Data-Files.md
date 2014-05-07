@@ -102,9 +102,9 @@ There are 4 json data files. These files should compose of all the necessary inf
             "test_name": "Case1",
             "points_awarded": 5,
             "diff":{
-                "instructor_file":"path/to/file",
-                "student_file":"path/to/file",
-                "difference":"path/to/file"
+                "instructor_file":"path/from/CSCI1200",
+                "student_file":"path/from/submission.json",
+                "difference":"path/from/submission.json"
             }
         }
     ]
