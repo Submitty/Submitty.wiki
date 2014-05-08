@@ -10,7 +10,7 @@ The student submits a zip file assignment. This zip file is extracted to ```CSCI
 
 ## Compilation and Validation (called by a cronjob regularly)
 
-A bash script is run every so often to compile and validate files. This bash script is located at ```CSCI1200/bin/{assignment_name}_grade_students``` this script should be run with the following arguments... ```path/to/submissions/to_be_compiled.txt /path/to/submissions```. It will create the following files and directories within ```CSCI1200/results/{assignment_name}/{user_id}/{submission_number}```
+A bash script is run every so often to compile and validate files. This bash script is located at ```CSCI1200/bin/grade_students``` this script should be run with the following arguments... ```path/to/submissions/to_be_compiled.txt /path/to/submissions```. It will create the following files and directories within ```CSCI1200/results/{assignment_name}/{user_id}/{submission_number}```
 * ```.../submission.json```
 * ```.../{test_output_files}```
 
