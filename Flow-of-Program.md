@@ -13,6 +13,7 @@ The student submits a zip file assignment. This zip file is extracted to ```CSCI
 A bash script is run every so often to compile and validate files. This bash script is located at ```CSCI1200/bin/{assignment_name}_grade_students``` this script should be run with the following arguments... ```path/to/submissions/to_be_compiled.txt /path/to/submissions```. It will create the following files and directories within ```CSCI1200/results/{assignment_name}/{user_id}/{submission_number}```
 * ```.../submission.json```
 * ```.../{test_output_files}```
+
 It should also generate  ```CSCI1200/results/{assignment_name}/{user_id}/user_assignment_config.json``` if it does not exist (from a template) [TBD].
 
 ### Specifics of how the bash script works
