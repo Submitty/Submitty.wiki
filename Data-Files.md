@@ -45,32 +45,28 @@ There are 4 json data files. These files should compose of all the necessary inf
             "details": "",
             "points": 2,
             "hidden": "false",
-            "extracredit": "false",
-            "expected_output": "expected.txt"
+            "extracredit": "false"
         },
         {
             "title": "Compilation",
             "details": "",
             "points": 3,
             "hidden": false,
-            "extracredit": false,
-            "expected_output": "expected.txt"
+            "extracredit": false
         },
         {
             "title": "Case1",
             "details": "./case1.exe",
             "points": 5,
             "hidden": false,
-            "extracredit": false,
-            "expected_output": "expected.txt"
+            "extracredit": false
         },
         {
             "title": "Hidden Case2",
             "details": "./case2.exe",
             "points": 5,
             "hidden": true,
-            "extracredit": false,
-            "expected_output": "expected.txt"
+            "extracredit": false
         }
     ]
 }
