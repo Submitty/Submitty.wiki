@@ -17,7 +17,7 @@ A bash script is run every so often to compile and validate files. This bash scr
 It should also generate  ```CSCI1200/results/{assignment_name}/{user_id}/user_assignment_config.json``` if it does not exist (from a template) [TBD].
 
 The validator should be run with the following arguments:
-```validator <path-to-user> <submission#> <time-of-submission> <readme-result> <compile-result>``` where ```readme-result``` is the result of checking for the readme (0 if not found, 1 if found) and ```compile-result``` is the result of compilation (0 if failed, 1 if success).
+```validator <submission#> <time-of-submission> <runner-result>``` where ```runner-result``` is the code returned by the ```runner``` script.
 
 ### Specifics of how the bash script works
 The bash script looks at every student submission path within ```CSCI1200/submissions/to_be_compiled.txt``` . For each entry, it copies files from ```CSCI1200/submissions/{submission_path}``` to a temporary directory. It Then copies files from ```CSCI1200/hwconfig/{assignment_name}/instructor``` to ```{tmp_dir}/.instructor```. It then runs ```CSCI1200/bin/{assignment_name}_run``` with ```{tmp_dir}``` as the path argument. The runner will generate all the output files for the validator to grade the assignments. The validator is then run with ```CSCI1200/hwconfig/{assignment_name}_validate```. This temporary directory is then copied to ```CSCI1200/results/{assignment_name}/{user_id}/{submission_number}/```.
