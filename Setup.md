@@ -51,4 +51,3 @@ if [ $dev = "y" ]; then
 	echo "You can now access the site at 127.0.0.1/hws"
 fi
 ```
-In order to set up the server to run, clone the site branch into the top level of your directory structure.  Then, for each class, clone the Grader Branch into a folder called "RCOS" under the "code" folder.  Also in this "code" folder should be a folder called "HWCONFIG" which in turn holds folders for each assignment with the config files.  (See the directory structure file under sample files)
