@@ -2,6 +2,8 @@
 
 Copy the following shell script to a file, `setup.sh`, give necessary permissions via `chmod +x setup.sh` then run with `setup.sh`. This file, when run, will create the necessary directory structure, clone the necessary repos and create a sample assignment that will be available for students to upload to (TODO).
 
+_This file is in progress and should be updated so that it always does exactly what needs to be done to accomplish the above task_
+
 ```bash
 # Setup a basic project (DEVELOPMENT ONLY)
 
