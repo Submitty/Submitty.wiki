@@ -1,1 +1,1 @@
-[Directory Structure Diagram](https://github.com/JFrei86/HWserver/blob/origin/Master-both/Sample_Files/meeting_structure.png)
+![Directory Structure Diagram](https://github.com/JFrei86/HWserver/blob/origin/Master-both/Sample_Files/meeting_structure.png)
