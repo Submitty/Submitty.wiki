@@ -16,4 +16,4 @@
 2. Login credentials are checked by public/index.php and private/controller/upload.php is required since GET["page"] = "upload".
 3. Private/controller/upload.php does appropriate checks and calls upload_homework in private/model/homework_model_functions.php
 4. Private/model/homework_model_functions.php extracts the file and moves it into the appropriate folder in the Class directory structure (see [Directory Structure](https://github.com/JFrei86/HWserver/wiki/Directory-Structure)).
-5. Private/controller/upload.php redirects the user back to the homepage (see General Viewing Detailed #1).
+5. Private/controller/upload.php redirects the user back to the homepage (see [General Viewing Detailed](https://github.com/JFrei86/HWserver/wiki/Site-Front-End#general-viewing-detailed) #1).
