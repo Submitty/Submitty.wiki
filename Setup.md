@@ -5,51 +5,81 @@ Copy the following shell script to a file, `setup.sh`, give necessary permission
 _This file is in progress and should be updated so that it always does exactly what needs to be done to accomplish the above task_
 
 ```bash
-# Setup a basic project (DEVELOPMENT ONLY)
+# Setup a basic project (DEVELOP or MASTER)
 
 read -p "Developer? " dev
 
+read -p "What is your class name? " class
+
 read -p "Remove previous directories? " yn
 if [ $yn = "y" ]; then
-	rm -fr csci1200
-	rm -fr site
+	echo "removing $class"
+    rm -fr $class
+	echo "removing public"
+    rm -fr public
+	echo "removing private"
+	rm -fr private
 fi
 
 echo "Creating new directory structure"
 
-# Setup csci1200 "data and code" directory
-mkdir csci1200
-mkdir csci1200/bin
-mkdir csci1200/code
-mkdir csci1200/code/hwconfig
-if [ dev = "y" ]; then
-	git clone -b develop-Grader git@github.com:JFrei86/HWserver.git csci1200/code/rcos
+# Setup $class "data and code" directory
+mkdir $class
+mkdir $class/bin
+mkdir $class/code
+mkdir $class/code/hwconfig
+if [ $dev = "y" ]; then
+	echo "cloning develop"
+    if ! git clone -b develop https://github.com/JFrei86/HWserver.git $class/code/rcos ; then
+		echo "Repository or branch is invalid.  Check at https://github.com/JFrei86/HWserver"
+		exit
+	fi
 else
-	git clone -b develop-Grader https://git@github.com/JFrei86/HWserver.git csci1200/code/rcos
+	echo "cloning master"
+    if ! git clone -b master https://github.com/JFrei86/HWserver.git $class/code/rcos ; then
+		echo "Repository or branch is invalid.  Check at https://github.com/JFrei86/HWserver"
+		exit
+	fi
 fi
 
 # Create default class.json
-mkdir csci1200/results
-cp csci1200/code/rcos/Sample_Files/sample_data/class.json csci1200/results/class.json
+mkdir $class/results
+cp $class/code/rcos/Sample_Files/sample_data/class.json $class/results/class.json
 
 # Setup Site
-if [ $dev = "y" ]; then
-	echo "Creating site..."
-	git clone -b develop-site git@github.com:JFrei86/HWserver.git site
+read -p "Move (m), Copy (c), or Link (l) site? " site
+if [[ $site = "l"  || $site = "link"  || $site = "Link"  || $site = "L" ]]; then
+	echo "Linking site..."
+	ln -s -f $class/code/rcos/public public
+	ln -s -f $class/code/rcos/private private
 else
-	echo "Creating site..."
-	git clone -b develop-site https://git@github.com/JFrei86/HWserver.git site
+	if [[ $site = "c"  || $site = "copy"  || $site = "Copy"  ||  $site = "C" ]]; then
+		echo "Copying site..."
+		cp -r $class/code/rcos/public public
+		cp -r $class/code/rcos/private private
+	else
+		if [[ $site = "m"  || $site = "move"  || $site = "Move"  ||  $site = "M" ]]; then
+			echo "Moving site..."
+			echo "public" | cat >> $class/code/rcos/.gitignore
+			echo "private" | cat >> $class/code/rcos/.gitignore
+			echo ".gitignore" | cat >> $class/code/rcos/.gitignore
+			mv  $class/code/rcos/public public
+			mv  $class/code/rcos/private private
+
+		fi
+	fi
 fi
 
 echo "Creating sample assignment"
-cp -r csci1200/code/rcos/Sample_Files/sampleConfig/HW1 csci1200/code/hwconfig/HW1
+cp -r $class/code/rcos/Sample_Files/sampleConfig/HW1 $class/code/hwconfig/HW1
 
 if [ $dev = "y" ]; then
-	read -p "Add symlink to /var/www? (for apache)" yn
-	if [ $yn = "y" ]; then
-		sudo rm "/var/www/hws"
-		sudo ln -s "$(pwd)/site/public" "/var/www/hws"
-	fi
-	echo "You can now access the site at 127.0.0.1/hws"
+    read -p "Add symlink to /var/www? (for apache) " yn
+    if [ $yn = "y" ]; then
+        sudo rm "/var/www/hws"
+        sudo ln -s "$(pwd)/site/public" "/var/www/hws"
+    fi
+    echo "You can now access the site at 127.0.0.1/hws"
 fi
+
 ```
