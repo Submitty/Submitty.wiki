@@ -4,6 +4,8 @@ Copy the following shell script to a file, `setup.sh`, give necessary permission
 
 _This file is in progress and should be updated so that it always does exactly what needs to be done to accomplish the above task_
 
+Download the most up to date version of this gist at: [Setup.sh](https://gist.github.com/kmcnellis/17e0720a01642dfb23ef)
+
 ```bash
 # Setup a basic project (DEVELOP or MASTER)
 
