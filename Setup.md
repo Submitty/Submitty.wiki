@@ -7,6 +7,8 @@ _This file is in progress and should be updated so that it always does exactly w
 Download the most up to date version of this gist at: [Setup.sh](https://gist.github.com/kmcnellis/17e0720a01642dfb23ef)
 
 ```bash
+#!/bin/bash
+
 # Setup a basic project (DEVELOP or MASTER)
 
 read -p "Developer? " dev
@@ -15,12 +17,12 @@ read -p "What is your class name? " class
 
 read -p "Remove previous directories? " yn
 if [ $yn = "y" ]; then
-	echo "removing $class"
+    echo "removing $class"
     rm -fr $class
-	echo "removing public"
+    echo "removing public"
     rm -fr public
-	echo "removing private"
-	rm -fr private
+    echo "removing private"
+    rm -fr private
 fi
 
 echo "Creating new directory structure"
@@ -28,48 +30,57 @@ echo "Creating new directory structure"
 # Setup $class "data and code" directory
 mkdir $class
 mkdir $class/bin
+mkdir $class/config
 mkdir $class/code
 mkdir $class/code/hwconfig
 if [ $dev = "y" ]; then
-	echo "cloning develop"
+    echo "cloning develop"
     if ! git clone -b develop https://github.com/JFrei86/HWserver.git $class/code/rcos ; then
-		echo "Repository or branch is invalid.  Check at https://github.com/JFrei86/HWserver"
-		exit
-	fi
+        echo "Repository or branch is invalid.  Check at https://github.com/JFrei86/HWserver"
+        exit
+    fi
 else
-	echo "cloning master"
+    echo "cloning master"
     if ! git clone -b master https://github.com/JFrei86/HWserver.git $class/code/rcos ; then
-		echo "Repository or branch is invalid.  Check at https://github.com/JFrei86/HWserver"
-		exit
-	fi
+        echo "Repository or branch is invalid.  Check at https://github.com/JFrei86/HWserver"
+        exit
+    fi
 fi
 
 # Create default class.json
-mkdir $class/results
-cp $class/code/rcos/Sample_Files/sample_data/class.json $class/results/class.json
+cp $class/code/rcos/Sample_Files/sample_data/class.json $class/config/class.json
 
 # Setup Site
-read -p "Move (m), Copy (c), or Link (l) site? " site
+read -p "Move (m), Copy (c), or Link (l) site? (or do (n)othing) " site
 if [[ $site = "l"  || $site = "link"  || $site = "Link"  || $site = "L" ]]; then
-	echo "Linking site..."
-	ln -s -f $class/code/rcos/public public
-	ln -s -f $class/code/rcos/private private
+    echo "Linking site..."
+    ln -s -f $class/code/rcos/public public
+    ln -s -f $class/code/rcos/private private
+    #Create site_path
+    echo "../../../../csci1200" > public/site_path.txt
 else
-	if [[ $site = "c"  || $site = "copy"  || $site = "Copy"  ||  $site = "C" ]]; then
-		echo "Copying site..."
-		cp -r $class/code/rcos/public public
-		cp -r $class/code/rcos/private private
-	else
-		if [[ $site = "m"  || $site = "move"  || $site = "Move"  ||  $site = "M" ]]; then
-			echo "Moving site..."
-			echo "public" | cat >> $class/code/rcos/.gitignore
-			echo "private" | cat >> $class/code/rcos/.gitignore
-			echo ".gitignore" | cat >> $class/code/rcos/.gitignore
-			mv  $class/code/rcos/public public
-			mv  $class/code/rcos/private private
+    if [[ $site = "c"  || $site = "copy"  || $site = "Copy"  ||  $site = "C" ]]; then
+        echo "Copying site..."
+        cp -r $class/code/rcos/public public
+        cp -r $class/code/rcos/private private
+        #Create site_path
+        echo "../$class" > public/site_path.txt
+    else
+        if [[ $site = "m"  || $site = "move"  || $site = "Move"  ||  $site = "M" ]]; then
+            echo "Moving site..."
+            echo "public" | cat >> $class/code/rcos/.gitignore
+            echo "private" | cat >> $class/code/rcos/.gitignore
+            echo ".gitignore" | cat >> $class/code/rcos/.gitignore
+            mv  $class/code/rcos/public public
+            mv  $class/code/rcos/private private
+            #Create site_path
+            echo "../$class" > public/site_path.txt
+        else
+            #Create site_path
+            echo "../../../../csci1200" > public/site_path.txt
 
-		fi
-	fi
+        fi
+    fi
 fi
 
 echo "Creating sample assignment"
@@ -80,8 +91,9 @@ if [ $dev = "y" ]; then
     if [ $yn = "y" ]; then
         sudo rm "/var/www/hws"
         sudo ln -s "$(pwd)/site/public" "/var/www/hws"
+        echo "You can now access the site at 127.0.0.1/hws"
     fi
-    echo "You can now access the site at 127.0.0.1/hws"
 fi
+echo "Done setting up $class"
 
 ```
