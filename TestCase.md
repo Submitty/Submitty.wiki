@@ -2,10 +2,10 @@ The current TestCase object is very specific for a certain type of test case. To
 
 ##TestCase
 ### Pretesting Assertion
-The Pretesting Assertion is an expression that determines whether or not this test case will run. This can be used if a student fails prior test cases and this test case can only run if they passed the previous ones. This allows flexibility for the instructor to make test cases that short circuit if certain criteria is not met.
+The Pretesting Assertion is **one or more expressions** that determine whether or not this test case will run. This can be used if a student fails prior test cases and this test case can only run if they passed the previous ones. This allows flexibility for the instructor to make test cases that short circuit if certain criteria is not met.
 
 ### Executions
-There may be more than one command run per test case. A command is run using the student's program to generate a specific form of output. **This may generate one or more files that need to be checked.** Any executables called by this will already be generated so that the test case does not need to be aware of the recompilation.
+There may be more than one command run per test case. A command is run **using the student's program or instructor's solution** to generate a specific form of output. **This may generate one or more files that need to be checked.** Any executables called by this will already be compiled so that the test case does not need to be aware of the recompilation.
 
 ### Checks
 This is used to verify the results of certain files. The current TestCase object assumes that there will always be CERR and COUT streams to catch, but these should be broken up into separate checks. This allows the test case to support checking multiple files after one execution. This also makes the TestCase class, and the Validator, independent of Data Structures as not all classes have CERR and COUT to catch. The grading function used in the test case would be moved here.
