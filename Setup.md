@@ -2,19 +2,20 @@
 
 Copy the following shell script to a file, `setup.sh`, give necessary permissions via `chmod +x setup.sh` then run with `setup.sh`. This file, when run, will create the necessary directory structure, clone the necessary repos and create a sample assignment that will be available for students to upload to (TODO).
 
+Once you set up the website to run, access your course by appending ?course=<your course name> to the end of the url.  i.e. http://hwserver.local/?course=csci1200
 _This file is in progress and should be updated so that it always does exactly what needs to be done to accomplish the above task_
 
 Download the most up to date version of this gist at: [Setup.sh](https://gist.github.com/kmcnellis/17e0720a01642dfb23ef)
 
 ```bash
 #!/bin/bash
-
+ 
 # Setup a basic project (DEVELOP or MASTER)
-
+ 
 read -p "Developer? " dev
-
+ 
 read -p "What is your class name? " class
-
+ 
 read -p "Remove previous directories? " yn
 if [ $yn = "y" ]; then
     echo "removing $class"
@@ -23,10 +24,11 @@ if [ $yn = "y" ]; then
     rm -fr public
     echo "removing private"
     rm -fr private
+ 
 fi
-
+ 
 echo "Creating new directory structure"
-
+ 
 # Setup $class "data and code" directory
 mkdir $class
 mkdir $class/bin
@@ -35,57 +37,72 @@ mkdir $class/code
 mkdir $class/code/hwconfig
 if [ $dev = "y" ]; then
     echo "cloning develop"
-    if ! git clone -b develop https://github.com/JFrei86/HWserver.git $class/code/rcos ; then
+    if ! git clone https://github.com/JFrei86/HWserver.git $class/code/rcos ; then
         echo "Repository or branch is invalid.  Check at https://github.com/JFrei86/HWserver"
         exit
     fi
+    cd $class/code/rcos
+    git fetch
+    git checkout develop
+    echo "Adding development php auth"
+    sed -i.orig -e s:"//here":"if (!isset($_SERVER['PHP_AUTH_USER'])) {header('HTTP/1.0 401 Unauthorized');} else { $user = $_SERVER['PHP_AUTH_USER']; }": public/index.php
+    cd ../../../
 else
     echo "cloning master"
-    if ! git clone -b master https://github.com/JFrei86/HWserver.git $class/code/rcos ; then
+    if ! git clone https://github.com/JFrei86/HWserver.git $class/code/rcos ; then
         echo "Repository or branch is invalid.  Check at https://github.com/JFrei86/HWserver"
         exit
     fi
+    cd $class/code/rcos
+    git fetch
+    git checkout master
+    cd ../../../
+ 
 fi
-
+ 
 # Create default class.json
+mkdir -p  $class/config/
 cp $class/code/rcos/Sample_Files/sample_data/class.json $class/config/class.json
-
+ 
 # Setup Site
 read -p "Move (m), Copy (c), or Link (l) site? (or do (n)othing) " site
 if [[ $site = "l"  || $site = "link"  || $site = "Link"  || $site = "L" ]]; then
     echo "Linking site..."
+    #Create site_path
+    echo "../../../../csci1200" > $class/code/rcos/public/site_path.txt
+ 
     ln -s -f $class/code/rcos/public public
     ln -s -f $class/code/rcos/private private
-    #Create site_path
-    echo "../../../../csci1200" > public/site_path.txt
 else
     if [[ $site = "c"  || $site = "copy"  || $site = "Copy"  ||  $site = "C" ]]; then
         echo "Copying site..."
+        #Create site_path
+        echo "../$class" > $class/code/rcos/public/site_path.txt
+ 
         cp -r $class/code/rcos/public public
         cp -r $class/code/rcos/private private
-        #Create site_path
-        echo "../$class" > public/site_path.txt
     else
         if [[ $site = "m"  || $site = "move"  || $site = "Move"  ||  $site = "M" ]]; then
             echo "Moving site..."
+            #Create site_path
+            echo "../$class" > $class/code/rcos/public/site_path.txt
+ 
             echo "public" | cat >> $class/code/rcos/.gitignore
             echo "private" | cat >> $class/code/rcos/.gitignore
             echo ".gitignore" | cat >> $class/code/rcos/.gitignore
             mv  $class/code/rcos/public public
             mv  $class/code/rcos/private private
-            #Create site_path
-            echo "../$class" > public/site_path.txt
         else
             #Create site_path
-            echo "../../../../csci1200" > public/site_path.txt
-
+            echo "../../../../csci1200" > $class/code/rcos/public/site_path.txt
+ 
         fi
     fi
 fi
-
+ 
 echo "Creating sample assignment"
 cp -r $class/code/rcos/Sample_Files/sampleConfig/HW1 $class/code/hwconfig/HW1
-
+ 
 if [ $dev = "y" ]; then
     read -p "Add symlink to /var/www? (for apache) " yn
     if [ $yn = "y" ]; then
@@ -94,5 +111,6 @@ if [ $dev = "y" ]; then
         echo "You can now access the site at 127.0.0.1/hws"
     fi
 fi
+ 
 echo "Done setting up $class"
 ```
