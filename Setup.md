@@ -47,6 +47,7 @@ mkdir $class/bin
 mkdir $class/config
 mkdir $class/code
 mkdir $class/code/hwconfig
+touch $class/code/rcos/.gitignore
 if [ $dev = "y" ]; then
     echo "cloning develop"
     if ! git clone https://github.com/JFrei86/HWserver.git $class/code/rcos ; then
@@ -57,7 +58,10 @@ if [ $dev = "y" ]; then
     git fetch
     git checkout develop
     echo "Adding development php auth"
-    sed -i.orig -e s:"//here":"if (!isset($_SERVER['PHP_AUTH_USER'])) {header('HTTP/1.0 401 Unauthorized');} else { $user = $_SERVER['PHP_AUTH_USER']; }": public/index.php
+    replace='if (!isset($_SERVER['"'PHP_AUTH_USER'"'])) {header('"'WWW-Authenticate: Basic realm=HWServer'"'); header('"'HTTP/1.0 401 Unauthorized'"'); exit;} else { $user = $_SERVER['"'PHP_AUTH_USER'"'];}'
+    sed -i.orig -e s~"exit();//here"~"$replace"~ public/index.php
+    echo "public/index.php" | cat >> .gitignore
+ 
     cd ../../../
 else
     echo "cloning master"
@@ -73,15 +77,20 @@ else
 fi
  
 # Create default class.json
+echo "creating class.json, site_path.txt, and setting submissions writable"
 mkdir -p  $class/config/
 cp $class/code/rcos/Sample_Files/sample_data/class.json $class/config/class.json
+cp $class/code/rcos/private/view/nav_container.php $class/code/rcos/private/view/"$class"_container.php
+ 
+mkdir -p $class/submissions
+sudo chmod -R g+w $class/submissions
  
 # Setup Site
 read -p "Move (m), Copy (c), or Link (l) site? (or do (n)othing) " site
 if [[ $site = "l"  || $site = "link"  || $site = "Link"  || $site = "L" ]]; then
     echo "Linking site..."
     #Create site_path
-    echo "../../../../csci1200" > $class/code/rcos/public/site_path.txt
+    echo "../../../.." > $class/code/rcos/public/site_path.txt
  
     ln -s -f $class/code/rcos/public public
     ln -s -f $class/code/rcos/private private
@@ -89,7 +98,7 @@ else
     if [[ $site = "c"  || $site = "copy"  || $site = "Copy"  ||  $site = "C" ]]; then
         echo "Copying site..."
         #Create site_path
-        echo "../$class" > $class/code/rcos/public/site_path.txt
+        echo ".." > $class/code/rcos/public/site_path.txt
  
         cp -r $class/code/rcos/public public
         cp -r $class/code/rcos/private private
@@ -97,16 +106,15 @@ else
         if [[ $site = "m"  || $site = "move"  || $site = "Move"  ||  $site = "M" ]]; then
             echo "Moving site..."
             #Create site_path
-            echo "../$class" > $class/code/rcos/public/site_path.txt
+            echo ".." > $class/code/rcos/public/site_path.txt
  
             echo "public" | cat >> $class/code/rcos/.gitignore
             echo "private" | cat >> $class/code/rcos/.gitignore
-            echo ".gitignore" | cat >> $class/code/rcos/.gitignore
             mv  $class/code/rcos/public public
             mv  $class/code/rcos/private private
         else
             #Create site_path
-            echo "../../../../csci1200" > $class/code/rcos/public/site_path.txt
+            echo "../../../.." > $class/code/rcos/public/site_path.txt
  
         fi
     fi
