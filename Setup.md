@@ -1,5 +1,7 @@
 ### Quick Start (Get all necessary files and create default assignment)
 
+_Please be sure Apache HTTP Web Server has been installed prior to using this installation guide._
+
 Copy the following shell script to a file, `setup.sh`, give necessary permissions via `chmod +x setup.sh` then run with `setup.sh`. This file, when run, will create the necessary directory structure, clone the necessary repos and create a sample assignment that will be available for students to upload to (TODO).
 
 Once you set up the website to run, access your course by appending ?course=<your course name> to the end of the url.  i.e. http://hwserver.local/?course=csci1200
