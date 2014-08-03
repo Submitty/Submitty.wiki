@@ -13,6 +13,12 @@ Download it [here](https://gist.github.com/kmcnellis/17e0720a01642dfb23ef/downlo
 
 Clone url: `git@gist.github.com:/17e0720a01642dfb23ef.git` or `https://gist.github.com/17e0720a01642dfb23ef.git`
 
+
+Some references on getting Apache permissions set up:
+Mac OSX: http://stackoverflow.com/questions/2001881/correct-owner-group-permissions-for-apache-2-site-files-folders-under-mac-os-x
+Linux: http://serverfault.com/questions/357108/what-permissions-should-my-website-files-folders-have-on-a-linux-webserver
+http://articles.slicehost.com/2007/9/18/apache-virtual-hosts-permissions
+http://serverfault.com/questions/124800/how-to-setup-linux-permissions-for-the-www-folder
 ```bash
 #!/bin/bash
  
