@@ -7,6 +7,8 @@ _This file is in progress and should be updated so that it always does exactly w
 
 Download the most up to date version of this gist at: [Setup.sh](https://gist.github.com/kmcnellis/17e0720a01642dfb23ef)
 
+Clone url: `git@gist.github.com:/17e0720a01642dfb23ef.git` or `https://gist.github.com/17e0720a01642dfb23ef.git`
+
 ```bash
 #!/bin/bash
  
