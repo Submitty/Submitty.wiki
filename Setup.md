@@ -19,11 +19,10 @@ Mac OSX: http://stackoverflow.com/questions/2001881/correct-owner-group-permissi
 Linux: http://serverfault.com/questions/357108/what-permissions-should-my-website-files-folders-have-on-a-linux-webserver
 http://articles.slicehost.com/2007/9/18/apache-virtual-hosts-permissions
 http://serverfault.com/questions/124800/how-to-setup-linux-permissions-for-the-www-folder
-```bash
-#!/bin/bash
-
+```#!/bin/bash
+bin_dir=$(pwd)
+echo $bin_dir
 # Setup a basic project (DEVELOP or MASTER)
-
 read -p "Developer? " dev
 
 read -p "What is your class name? " class
@@ -47,10 +46,9 @@ mkdir $class/bin
 mkdir $class/config
 mkdir $class/code
 mkdir $class/code/hwconfig
-touch $class/code/rcos/.gitignore
-if [ $dev = "y" || $site = "yes"  || $site = "Y"  || $site = "Yes"  ]; then
+if [[ $dev = "y" || $dev = "yes"  || $dev = "Y"  || $dev = "Yes" ]] ; then
     echo "cloning develop"
-    if ! git clone https://github.com/JFrei86/HWserver.git $class/code/rcos ; then
+    if ! git clone git@github.com:JFrei86/HWserver.git $class/code/rcos ; then
         echo "Repository or branch is invalid.  Check at https://github.com/JFrei86/HWserver"
         exit
     fi
@@ -60,7 +58,8 @@ if [ $dev = "y" || $site = "yes"  || $site = "Y"  || $site = "Yes"  ]; then
     echo "Adding development php auth"
     replace='if (!isset($_SERVER['"'PHP_AUTH_USER'"'])) {header('"'WWW-Authenticate: Basic realm=HWServer'"'); header('"'HTTP/1.0 401 Unauthorized'"'); exit;} else { $user = $_SERVER['"'PHP_AUTH_USER'"'];}'
     sed -i.orig -e s~"echo 'Internal Error - Not Authenticated'; exit();//here"~"$replace"~ public/index.php
-    echo "public/index.php" | cat >> .gitignore
+    
+    sed -i.orig -e s~"flock"~"# flock"~ bashScript/grade_students.sh
 
     cd ../../../
 else
@@ -83,7 +82,11 @@ cp $class/code/rcos/Sample_Files/sample_data/class.json $class/config/class.json
 cp $class/code/rcos/public/view/nav_container.php $class/code/rcos/public/view/"$class"_container.php
 
 mkdir -p $class/submissions
-sudo chmod -R g+w $class/submissions
+sudo chown _www $class/submissions
+sudo chgrp everyone $class/submissions
+sudo chmod 750 $class/submissions
+sudo chmod g+s $class/submissions
+
 
 mkdir -p to_be_graded
 sudo chmod -R g+w to_be_graded
@@ -109,7 +112,6 @@ else
             #Create site_path
             echo ".." > $class/code/rcos/public/site_path.txt
 
-            echo "public" | cat >> $class/code/rcos/.gitignore
             mv  $class/code/rcos/public public
         else
             #Create site_path
@@ -120,17 +122,27 @@ else
 fi
 
 echo "Creating sample assignment"
-cp -r $class/code/rcos/Sample_Files/sample_data/assignment_config.json $class/config/hw01_assignment_config.json
-cp -r $class/code/rcos/Sample_Files/sampleConfig/csci1200_hw1_text_justification $class/code/hwconfig/csci1200_hw01_text_justification
+# cp -r $class/code/rcos/Sample_Files/sample_data/assignment_config.json $class/config/hw01_assignment_config.json
+cp -r $class/code/rcos/Sample_Files/sampleConfig/csci1200_hw1_text_justification $class/code/hwconfig/csci1200_hw1_text_justification
 
-if [ $dev = "y" ]; then
+cd $class/code/hwconfig/csci1200_hw1_text_justification
+make ROOT=/Users/kiana/GIT/HWserver-site all move
+
+if [[ $dev = "y" || $dev = "yes"  || $dev = "Y"  || $dev = "Yes" ]]; then
     read -p "Add symlink to /var/www? (for apache) " yn
     if [ $yn = "y" ]; then
-        sudo rm "/var/www/hws"
-        sudo ln -s "$(pwd)/site/public" "/var/www/hws"
+        sudo rm -f "/var/www/hws"
+        sudo ln "$(pwd)/site/public" "/var/www/hws"
         echo "You can now access the site at 127.0.0.1/hws"
     fi
 fi
 
 echo "Done setting up $class"
+
+# Start grader
+echo $bin_dir
+read -p "Would you like to start the bash grader script? " bash
+if [ $bash = "y" ]; then
+    $bin_dir/$class/code/rcos/bashScript/grade_students.sh $bin_dir to_be_graded
+fi
 ```
