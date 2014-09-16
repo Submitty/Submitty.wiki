@@ -23,7 +23,8 @@ http://articles.slicehost.com/2007/9/18/apache-virtual-hosts-permissions
 
 http://serverfault.com/questions/124800/how-to-setup-linux-permissions-for-the-www-folder
 
-```#!/bin/bash
+```
+#!/bin/bash
 bin_dir=$(pwd)
 echo $bin_dir
 # Setup a basic project (DEVELOP or MASTER)
@@ -80,9 +81,14 @@ if [[ $dev = "y" || $dev = "yes"  || $dev = "Y"  || $dev = "Yes" ]] ; then
     git fetch
     git checkout develop
     echo "Adding development php auth"
-    replace='if (!isset($_SERVER['"'PHP_AUTH_USER'"'])) {header('"'WWW-Authenticate: Basic realm=HWServer'"'); header('"'HTTP/1.0 401 Unauthorized'"'); exit;} else { $user = $_SERVER['"'PHP_AUTH_USER'"'];}'
-    sed -i.orig -e s~"echo 'Internal Error - Not Authenticated'; exit();//here"~"$replace"~ public/index.php
-    
+    replace_with='if (!isset($_SERVER['"'PHP_AUTH_USER'"'])) {header('"'WWW-Authenticate: Basic realm=HWServer'"'); header('"'HTTP/1.0 401 Unauthorized'"'); exit;} else { $user = $_SERVER['"'PHP_AUTH_USER'"'];}'
+    sed -i.orig -e s~"echo 'Internal Error - Not Authenticated'; exit();//here"~"$replace_with"~ public/index.php
+    replace='if ($course == "default") {'
+    replace_with='if ($course == "'$class'") {'
+    sed -i.orig -e s~"$replace"~"$replace_with"~ public/controller/data_functions.php
+    replace='$course != "default"'
+    replace_with='$course != "'$class'"'
+    sed -i.orig -e s~"$replace"~"$replace_with"~ public/controller/upload.php
     if [[ $comp = "1" ]] ; then
         echo "remove flock and valgrind check"
         sed -i.orig -e s~"flock"~"# flock"~ bashScript/grade_students.sh
@@ -106,12 +112,6 @@ else
  
 fi
  
-# Create default class.json
-echo "creating class.json and site_path.txt"
-cp $class/code/rcos/Sample_Files/sample_class/class.json $class/config/class.json
-cp $class/code/rcos/public/view/nav_container.php $class/code/rcos/public/view/"$class"_container.php
-cp $class/code/rcos/Sample_Files/untrusted_runscript bin/untrusted_runscript
-chmod +x bin/untrusted_runscript
 # Setup Site
 read -p "Move (m), Copy (c), or Link (l) site? (or do (n)othing) " site
 if [[ $site = "l"  || $site = "link"  || $site = "Link"  || $site = "L" ]]; then
@@ -142,11 +142,20 @@ else
     fi
 fi
  
+# Create default class.json
+echo "creating class.json and site_path.txt"
+cp $class/code/rcos/Sample_Files/sample_class/class.json $class/config/class.json
+ 
+cp $class/code/rcos/Sample_Files/nav_container.php public/view/"$class"_container.php
+ 
+cp $class/code/rcos/Sample_Files/untrusted_runscript bin/untrusted_runscript
+chmod +x bin/untrusted_runscript
+ 
 echo "Creating sample assignment"
 # cp -r $class/code/rcos/Sample_Files/sample_data/assignment_config.json $class/config/hw01_assignment_config.json
-cp -r $class/code/rcos/Sample_Files/sampleAssignments/csci1200_hw1_text_justification $class/code/hwconfig/csci1200_hw1_text_justification
+cp -r $class/code/rcos/Sample_Files/sampleAssignments/default_hw1_text_justification $class/code/hwconfig/"$class"_hw1_text_justification
  
-cd $class/code/hwconfig/csci1200_hw1_text_justification
+cd $class/code/hwconfig/"$class"_hw1_text_justification
 make ROOT=/Users/kiana/GIT/HWserver-site COURSE=$class all move
  
 if [[ ($dev = "y" || $dev = "yes"  || $dev = "Y"  || $dev = "Yes") && $comp = "0" ]]; then
