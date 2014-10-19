@@ -80,6 +80,7 @@ if [[ $dev = "y" || $dev = "yes"  || $dev = "Y"  || $dev = "Yes" ]] ; then
     cd $class/code/rcos
     git fetch
     git checkout develop
+    # git checkout demo
     echo "Adding development php auth"
     replace_with='if (!isset($_SERVER['"'PHP_AUTH_USER'"'])) {header('"'WWW-Authenticate: Basic realm=HWServer'"'); header('"'HTTP/1.0 401 Unauthorized'"'); exit;} else { $user = $_SERVER['"'PHP_AUTH_USER'"'];}'
     sed -i.orig -e s~"echo 'Internal Error - Not Authenticated'; exit();//here"~"$replace_with"~ public/index.php
@@ -146,17 +147,25 @@ fi
 echo "creating class.json and site_path.txt"
 cp $class/code/rcos/Sample_Files/sample_class/class.json $class/config/class.json
  
-cp $class/code/rcos/Sample_Files/nav_container.php public/view/"$class"_container.php
+cp $class/code/rcos/Sample_Files/sample_class/sample_container.php public/view/"$class"_container.php
  
-cp $class/code/rcos/Sample_Files/untrusted_runscript bin/untrusted_runscript
+cp $class/code/rcos/Sample_Files/sample_class/sample_main.css public/resources/"$class"_main.css
+ 
+cp $class/code/rcos/Sample_Files/sample_class/untrusted_runscript bin/untrusted_runscript
 chmod +x bin/untrusted_runscript
  
 echo "Creating sample assignment"
 # cp -r $class/code/rcos/Sample_Files/sample_data/assignment_config.json $class/config/hw01_assignment_config.json
-cp -r $class/code/rcos/Sample_Files/sampleAssignments/default_hw1_text_justification $class/code/hwconfig/"$class"_hw1_text_justification
+cp -r $class/code/rcos/Sample_Files/sample_assignments/hw1 $class/code/hwconfig/hw1
+cp -r $class/code/rcos/Sample_Files/sample_class/Makefile $class/code/hwconfig/Makefile
  
-cd $class/code/hwconfig/"$class"_hw1_text_justification
-make ROOT=/Users/kiana/GIT/HWserver-site COURSE=$class all move
+echo "cd $class/code/hwconfig"
+cd $class/code/hwconfig
+ 
+echo "make all move CONFIG="$class"_hw1_text_justification"
+make all move CONFIG=hw1
+ 
+cd $bin_dir
  
 if [[ ($dev = "y" || $dev = "yes"  || $dev = "Y"  || $dev = "Yes") && $comp = "0" ]]; then
     read -p "Add symlink to /var/www? (for apache) " yn
@@ -172,7 +181,9 @@ echo "Done setting up $class"
 # Start grader
 echo $bin_dir
 read -p "Would you like to start the bash grader script? " bash
-if [ $bash = "y" ]; then
+echo "for bash grader, run:  $bin_dir/$class/code/rcos/bashScript/grade_students.sh $bin_dir to_be_graded"
+if [[ $bash = "y" ]]; then
+ 
     $bin_dir/$class/code/rcos/bashScript/grade_students.sh $bin_dir to_be_graded
 fi
 ```
