@@ -2,7 +2,7 @@
 ## Local Setup
 See [setup](https://github.com/JFrei86/HWserver/wiki/Setup) for a quickstart setup on your local machine.  Just make sure permissions are set correctly! 
 
-See [manual setup](https://github.com/JFrei86/HWserver/wiki/ManualSetup) For a look at how to setup everything yourself
+See [manual setup](https://github.com/JFrei86/HWserver/wiki/Manual-Setup) For a look at how to setup everything yourself
 ## Modules
 ### Myers Difference
 ### Simple Difference
