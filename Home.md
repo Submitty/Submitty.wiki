@@ -6,8 +6,21 @@ See [setup](https://github.com/JFrei86/HWserver/wiki/Setup) for a quickstart set
 
 See [manual setup](https://github.com/JFrei86/HWserver/wiki/Manual-Setup) For a look at how to setup everything yourself
 
-# Adding a assignment
-To add a new assignment, put it in "$YourClass/code/hwconfig/$hwID", the test inputs into "$YourClass/code/hwconfig/$hwID/test_input", and the test outputs into "$YourClass/code/hwconfig/$hwID/test_output" and then run ```make all move CONFIG=$hwID``` 
+### Adding new assignment
+To add a new assignment, put it in _"$YourClass/code/hwconfig/$hwID"_, the test inputs into _"$YourClass/code/hwconfig/$hwID/test_input"_, and the test outputs into _"$YourClass/code/hwconfig/$hwID/test_output"_ and then run ```make all move CONFIG=$hwID```
+
+Make sure to also add an entry to _"csci1200/config/class.json"_
+
+### Grading
+Submissions go to $YourClass/submissions/$hwID/$username/$SubmisionNumber
+Grades and outputs go to $YourClass/results/$hwID/$username/$SubmisionNumber
+
+#### Autograder
+To start the automatic grader, type (where bindir is the parent directory) bindir/csci1200/code/rcos/bashScript/grade_students.sh binder to_be_graded
+
+#### Re-grade
+Just run ```touch to_be_graded/$YourClass__$hwID__$username__$SubmisionNumber```
+
 
 ## Modules
 ### Myers Difference
