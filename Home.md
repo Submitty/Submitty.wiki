@@ -1,5 +1,6 @@
 # Table of Contents
 ## Local Setup
+_note: your class name and homework ids should not have underscores in them!_
 See [setup](https://github.com/JFrei86/HWserver/wiki/Setup) for a quickstart setup on your local machine.  Just make sure permissions are set correctly! 
 
 See [manual setup](https://github.com/JFrei86/HWserver/wiki/Manual-Setup) For a look at how to setup everything yourself
