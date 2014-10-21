@@ -5,6 +5,10 @@ _note: your class name and homework ids should not have underscores in them!_
 See [setup](https://github.com/JFrei86/HWserver/wiki/Setup) for a quickstart setup on your local machine.  Just make sure permissions are set correctly! 
 
 See [manual setup](https://github.com/JFrei86/HWserver/wiki/Manual-Setup) For a look at how to setup everything yourself
+
+# Adding a assignment
+To add a new assignment, put it in "$YourClass/code/hwconfig/$hwID", the test inputs into "$YourClass/code/hwconfig/$hwID/test_input", and the test outputs into "$YourClass/code/hwconfig/$hwID/test_output" and then run ```make all move CONFIG=$hwID``` 
+
 ## Modules
 ### Myers Difference
 ### Simple Difference
