@@ -1,6 +1,7 @@
 ### Quick Start (Get all necessary files and create default assignment)
 
 _Please be sure Apache HTTP Web Server has been installed prior to using this installation guide._
+_note: your class name and homework ids should not have underscores in them!_
 
 Copy the following shell script to a file, `setup.sh`, give necessary permissions via `chmod +x setup.sh` then run with `setup.sh`. This file, when run, will create the necessary directory structure, clone the necessary repos and create a sample assignment that will be available for students to upload to (TODO).
 
