@@ -4,7 +4,7 @@ _note: your class name and homework ids should not have underscores in them!_
 
 For automatic setup/examples, take a look at [the setup page](https://github.com/JFrei86/HWserver/wiki/Setup),
 
-Setup the following directory structure, cloning this repo into _"rcos"_ and the folder _"public"_ from the repo into the top directory.  A sample _"hw1"_ folder can be found under _"Sample_Files/sample_assignments"_ and the makefile is under _"Sample_Files/sample_class"_
+Setup the following directory structure, cloning this repo into _"rcos"_ and the folder _"public"_ from the repo into the top directory.  A sample _"hw1"_ folder can be found under _"Sample_Files/sample_assignments"_ and the makefile is under _"Sample_Files/sample_class"_. A sample class.config (csci1200/config/class.json) can also be found in _"Sample_Files/sample_class"_.
 
 Then ```cd csci1200/code/hwconfig``` and run ```make all move CONFIG=hw1```
 
