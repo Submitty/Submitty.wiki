@@ -6,7 +6,7 @@ For automatic setup/examples, take a look at [the setup page](https://github.com
 
 Setup the following directory structure, cloning this repo into _"rcos"_ and the folder _"public"_ from the repo into the top directory.  The _"hw1"_ folder can also be found under _Sample_Files/sample_assignments_
 
-Then ```cd _csci1200/code/hwconfig```_ and run ```make all move CONFIG=hw1```
+Then ```cd _csci1200/code/hwconfig``` and run ```make all move CONFIG=hw1```
 
 Then, to start the automatic grader, type (where bindir is the parent directory)  ```bindir/csci1200/code/rcos/bashScript/grade_students.sh binder to_be_graded```
 
