@@ -1,0 +1,96 @@
+Setup the following directory structure, cloning this repo into _"rcos"_ and the folder _"public"_ from the repo into the top directory
+
+
+```
+.
+├── bin
+│   └── untrusted_runscript
+├── csci1200
+│   ├── bin
+│   │   └── hw1
+│   │       └── assignment_config.json
+│   ├── code
+│   │   ├── hwconfig
+│   │   │   ├── Makefile
+│   │   │   └── hw1
+│   │   │       ├── config.h
+│   │   │       ├── test_input
+│   │   │       └── test_output
+│   │   └── rcos (the HWserver repository)
+│   │       ├── LICENSE.md
+│   │       ├── README.md
+│   │       ├── bashScript
+│   │       │   └── grade_students.sh
+│   │       ├── grading
+│   │       │   ├── TestCase.cpp
+│   │       │   ├── TestCase.h
+│   │       │   ├── Validator.cpp
+│   │       │   ├── compile.cpp
+│   │       │   ├── config.cpp
+│   │       │   ├── execute.cpp
+│   │       │   └── runner.cpp
+│   │       └── modules
+│   │           ├── STRutil.h
+│   │           ├── clean.cpp
+│   │           ├── clean.h
+│   │           ├── diffNaive.cpp
+│   │           ├── difference.cpp
+│   │           ├── difference.h
+│   │           ├── metaData.h
+│   │           ├── modules.h
+│   │           ├── myersDiff.cpp
+│   │           ├── myersDiff.h
+│   │           ├── runDiff.h
+│   │           ├── testResults.h
+│   │           ├── textMasking.cpp
+│   │           ├── textMasking.h
+│   │           ├── tokenSearch.cpp
+│   │           ├── tokenSearch.h
+│   │           ├── tokens.cpp
+│   │           └── tokens.h
+│   ├── config
+│   │   ├── class.json
+│   │   └── hw1_assignment_config.json
+│   ├── results
+│   ├── submissions
+│   ├── test_input
+│   │   └── hw1
+│   │       └── example_in.txt
+│   └── test_output
+│       ├── hw1
+│           └── example_out.txt
+├── public (from HWserver/public)
+|   ├── controller
+|   │   ├── check_refresh.php
+|   │   ├── controller_functions.php
+|   │   ├── data_functions.php
+|   │   ├── data_functions.php.orig
+|   │   ├── homework.php
+|   │   ├── update.php
+|   │   ├── upload.php
+|   │   └── upload.php.orig
+|   ├── diff-viewer
+|   │   ├── diff.css
+|   │   ├── diff.js
+|   │   ├── diff_queue.js
+|   │   ├── highlight.js
+|   │   ├── jquery.js
+|   │   ├── test_diffviewer.html
+|   │   └── underscore.js
+|   ├── index.php
+|   ├── index.php.orig
+|   ├── resources
+|   │   ├── badge.css
+|   │   ├── bootmin.css
+|   │   ├── csci1200_main.css
+|   │   ├── rpi_cs_transparent_black.png
+|   │   └── script
+|   │       ├── jquery.js
+|   │       ├── less.js
+|   │       └── main.js
+|   ├── site_path.txt
+|   └── view
+|       ├── csci1200_container.php
+|       └── homework.php
+└── to_be_graded
+```
