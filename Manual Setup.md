@@ -1,3 +1,9 @@
+_Please be sure Apache HTTP Web Server has been installed prior to using this installation guide._
+
+_note: your class name and homework ids should not have underscores in them!_
+
+For automatic setup/examples, take a look at [the setup page](https://github.com/JFrei86/HWserver/wiki/Setup),
+
 Setup the following directory structure, cloning this repo into _"rcos"_ and the folder _"public"_ from the repo into the top directory.  The _"hw1"_ folder can also be found under _Sample_Files/sample_assignments_
 
 Then ```cd _csci1200/code/hwconfig```_ and run ```make all move CONFIG=hw1```
