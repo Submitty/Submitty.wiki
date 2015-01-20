@@ -6,8 +6,7 @@ For automatic setup/examples, take a look at [the setup page](https://github.com
 
 Setup the following directory structure, cloning this repo into _"gradingcode"_ and the folder _"public"_ from the repo into the top directory.  A sample _"hw1"_ folder can be found under _"Sample_Files/sample_assignment_config"_ and the c makefile is under _"Sample_Files/Sample_CMakeLists.txt"_. A sample class.config (csci1200/config/class.json) can also be found in _"Sample_Files/sample_class"_.
 
-Then ```cd csci1200/code/hwconfig``` and run ```CXX=/usr/bin/clang++ cmake . && make -j 2
-```
+Then ```cd csci1200/code/hwconfig``` and run ```CXX=/usr/bin/clang++ cmake . && make -j 2```
 
 Then, to start the automatic grader, type (where binder is the parent directory)  ```bindir/csci1200/code/gradingcode/bashScript/grade_students.sh binder to_be_graded```
 
