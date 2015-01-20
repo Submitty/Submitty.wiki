@@ -13,63 +13,74 @@ There are 4 json data files. These files should compose of all the necessary inf
 ## class.json
 ```
 {
-    "default_assignment":"hw1"
+    "default_assignment":"hw1",
     "assignments": [
-       {
-             "assignment_id":"hw1",
-             "assignment_name":"Robot Rally"
-       },
-      {
-             "assignment_id":"lab1",
-             "assignment_name":"Lab 1"
-      }
-    ]
+        {
+            "assignment_id":"hw1",
+            "assignment_name":"Homework 1 Text Justification",
+            "released":true,
+            "ta_grade_released":false
+        },
+        {
+            "assignment_id":"lab1",
+            "assignment_name":"Lab 1 Getting Started",
+            "released":true,
+            "ta_grade_released":false
+        }
+    ],
+    "dev_team": [
+        "dev"
+    ],
+    "ta_grades":true,
+    "grade_summary":true,
+    "download_readme":true,
+    "download_files":false
+
 }
 ```
 
 ## assignment_config.json
 ```
 {
-    "id": "hw1",
-    "name": "Robot Rally",
-    "max_submissions": 20,
-    "auto_pts": 30,
-    "points_visible":10,
-    "ta_pts": 20,
-    "total_pts": 50,
-    "due_date" : "2012-07-08 11:59:0.0",
-    "num_testcases": 3,
-    "testcases": [
-        {
-            "title": "Readme",
-            "details": "",
-            "points": 2,
-            "hidden": "false",
-            "extracredit": "false"
-        },
-        {
-            "title": "Compilation",
-            "details": "",
-            "points": 3,
-            "hidden": false,
-            "extracredit": false
-        },
-        {
-            "title": "Case1",
-            "details": "./case1.exe",
-            "points": 5,
-            "hidden": false,
-            "extracredit": false
-        },
-        {
-            "title": "Hidden Case2",
-            "details": "./case2.exe",
-            "points": 5,
-            "hidden": true,
-            "extracredit": false
-        }
-    ]
+	"id": "hw1",
+	"assignment_message": "",
+	"max_submissions": 20,
+	"max_submission_size": 100000,
+	"auto_pts": 8,
+	"points_visible": 8,
+	"ta_pts": 42,
+	"total_pts": 50,
+	"num_testcases": 3,
+	"testcases": [
+	{
+		"title": "Test 1 README",
+		"details": "",
+		"points": 2,
+		"hidden": false,
+		"extracredit": false,
+		"visible": true,
+		"points_visible": false,
+	},
+	{
+		"title": "Test 2 Compilation",
+		"details": "",
+		"points": 3,
+		"hidden": false,
+		"extracredit": false,
+		"visible": true,
+		"points_visible": false,
+	},
+	{
+		"title": "Test 3 left justify example",
+		"details": "./justify.exe example.txt output.txt 16 flush_left",
+		"points": 3,
+		"hidden": false,
+		"extracredit": false,
+		"visible": true,
+		"points_visible": false,
+	} ]
 }
+
 ```
 
 ## user_assignment_config.json
