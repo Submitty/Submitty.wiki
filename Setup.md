@@ -1,6 +1,7 @@
 ### Quick Start (Get all necessary files and create default assignment)
 
 _Please be sure Apache HTTP Web Server has been installed prior to using this installation guide._
+_Note: CMake is a dependency._
 
 _note: your class name and homework ids should not have underscores in them!_
 
