@@ -23,6 +23,8 @@ Clone url: `git@gist.github.com:/17e0720a01642dfb23ef.git` or `https://gist.gith
 Some references on getting Apache permissions set up:
 Mac OSX: http://stackoverflow.com/questions/2001881/correct-owner-group-permissions-for-apache-2-site-files-folders-under-mac-os-x
 
+http://jason.pureconcepts.net/2012/10/install-apache-php-mysql-mac-os-x/#sthash.OSlhzlRC.dpuf
+
 Linux: http://serverfault.com/questions/357108/what-permissions-should-my-website-files-folders-have-on-a-linux-webserver
 
 http://articles.slicehost.com/2007/9/18/apache-virtual-hosts-permissions
