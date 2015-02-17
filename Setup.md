@@ -1,7 +1,8 @@
 ### Quick Start (Get all necessary files and create default assignment)
 
 _Please be sure Apache HTTP Web Server has been installed prior to using this installation guide._
-_Note: CMake, clang, and seccomp are dependencies._
+
+_Note: You must install CMake, clang, and libseccomp before the code will build._
 
 _note: your class name and homework ids should not have underscores in them!_
 
