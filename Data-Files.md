@@ -1,4 +1,4 @@
-There are 4 json data files. These files should compose of all the necessary information to display anything to the user (with the exception of test-specific data files).
+There are 5 .json data files. These files should compose of all the necessary information to display anything to the user (with the exception of test-specific data files).
 
 **class.json**: Data regarding class as a whole [{results}/class.json]
 
