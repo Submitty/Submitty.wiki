@@ -29,19 +29,3 @@ For Step Seven, if you type ```http://hwserver.local/?course=csci1200``` into yo
 If PHP isn't installed, go ahead and install it with ```sudo apt-get install php5```.
 
 If you're getting a Forbidden error, some of the permissions might need to be changed.  Go through and make sure that the folders under ```project_dir``` all have ```drwxr-sr-x``` permissions (use the command ```ls -l``` to check these), as well as any parent folders of ```project_dir```.  To change the permissions, use ```sudo chmod 755 <directory>``` where ```<directory>``` is any directory that doesn't have the correct permissions.
-
-If a problem persists, try making your virtual host file ```hwserver.local.conf``` look like this:
-
-<VirtualHost *:80>
-    DocumentRoot "project_dir/public"  
-    ServerName hwserver.local  
-    ServerAlias www.hwserver.local  
-    ErrorLog "/private/var/log/apache2/hwserver.local-error_log"  
-    CustomLog "/private/var/log/apache2/hwserver.local-access_log" common  
-    <Directory "/Users/kiana/GIT/HWserver-site">
-        AllowOverride All  
-        Order allow,deny  
-        Allow from all  
-        Options Indexes FollowSymLinks Includes ExecCGI  
-    </Directory>
-</VirtualHost>
