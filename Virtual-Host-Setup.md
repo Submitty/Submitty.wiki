@@ -32,16 +32,16 @@ If you're getting a Forbidden error, some of the permissions might need to be ch
 
 If a problem persists, try making your virtual host file ```hwserver.local.conf``` look like this:
 
-`<VirtualHost *:80>`
-    `DocumentRoot "project_dir/public"`
-    `ServerName hwserver.local`
-    `ServerAlias www.hwserver.local`
-    `ErrorLog "/private/var/log/apache2/hwserver.local-error_log"`
-    `CustomLog "/private/var/log/apache2/hwserver.local-access_log" common`
-    `<Directory "/Users/kiana/GIT/HWserver-site">`
-        `AllowOverride All`
-        `Order allow,deny`
-        `Allow from all`
-        `Options Indexes FollowSymLinks Includes ExecCGI`
-    `</Directory>`
-`</VirtualHost>`
+> <VirtualHost *:80>
+>     DocumentRoot "project_dir/public"
+>     ServerName hwserver.local
+>     ServerAlias www.hwserver.local
+>     ErrorLog "/private/var/log/apache2/hwserver.local-error_log"
+>     CustomLog "/private/var/log/apache2/hwserver.local-access_log" common
+>     <Directory "/Users/kiana/GIT/HWserver-site">
+>         AllowOverride All
+>         Order allow,deny
+>         Allow from all
+>         Options Indexes FollowSymLinks Includes ExecCGI
+>     </Directory>
+> </VirtualHost>
