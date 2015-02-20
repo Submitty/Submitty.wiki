@@ -1,3 +1,5 @@
+NOTE: This guide assumes you have already completed the setup as described in the [Setup](https://github.com/RCOS-Grading-Server/HWserver/wiki/Setup) wiki.
+
 If you're using Ubuntu (the link is for 14.04, but I also got it to work for 12.04), you'll want to be following this tutorial, but please read through the rest of these directions as you're doing so:
 
 https://www.digitalocean.com/community/tutorials/how-to-set-up-apache-virtual-hosts-on-ubuntu-14-04-lts
