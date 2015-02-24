@@ -24,7 +24,7 @@ Skip the Copy First Virtual Host... step as we only need to have one virtual hos
 
 In Step Five, use ```hwserver.local.conf``` instead of ```example.com.conf```, and ignore the ```test.com``` one.
 
-For Step Six, just open the ```/etc/hosts``` file and add ```127.0.0.1 hwserver.local``` to the end of the file.
+For Step Six, just open the ```/etc/hosts``` file (you'll need permissions - use ```sudo gedit /etc/hosts```, or use whatever editor you want in place of ```gedit```) and add ```127.0.0.1 hwserver.local``` to the end of the file.
 
 For Step Seven, if you type ```http://hwserver.local/?course=csci1200``` into your browser bar and it works, great!  Else, we might need to do a little more work.
 
