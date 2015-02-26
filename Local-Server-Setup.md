@@ -16,6 +16,14 @@ Skip Step Three because, again, we already have the necessary files in place.
 
 Step Four involves the setup of a virtual host.  Follow these directions closely, replacing ```example.com``` with ```hwserver.local```.  The ```DocumentRoot``` should be ```project_dir/public```.
 
+IMPORTANT:
+You'll need to add the following lines to that file as well:
+<Directory [full path to hwserver/public]>
+  Order allow,deny
+  Allow from all
+  Require all granted
+</Directory>
+
 NOTES:
 - If you don't have ```nano``` installed, you can use another editor like ```gedit``` or ```subl``` (Sublime).
 - Don't worry about the ```ServerAdmin``` email.
