@@ -35,19 +35,22 @@ grades) through submission site
 in the autograder is detected...)
 [requires big re-thinking of submission scripts code structure]
 
-## TIMELINE
-1. 	Weeks 1-3:
- *	Research past homework
- *	Go over current design/look at code
- *	Get test server up & running
- *	Propose new design for instructor side, TA side, student side
- *	Discuss features with Students
-2.	Weeks 4-8:
- *	Implement rerunning existing submissions & test
- *	Implement prototype grading algorithms in C++ to test in server
- *	Resolve any issues with Perl/C++ interactions, if any
- *	Update student UX for submission
-3.	Weeks 9-14:
- *	Create grading modules, Test extensively
- *	Integrate grading modules into instructor UX
- *	Meet with a member of RPI SEC and address potential security threats
+## TIMELINE - Spring 2015
+1. 	February:
+ *	Get everyone up to date with the existing files
+ *      Get a version of the server running locally on everyone's computer
+ *      Meet with Professor Cutler to overview current state of project and discuss new features that can be worked on this semester
+ *      Split into three main teams - Backend, frontend, security
+2.	March:
+ *      Clean up existing code
+ *      Get major existing issues worked out
+ *      Look into unit testing suites and get some up and running
+ *      Set up a separate server from the live server for testing purposes
+3.      March/April:
+ *      Implement new system for TA grading
+ *      Improvements for the frontend?
+ *      Consider new/improved grading algorithms
+4.      April:
+ *      Features for competitions?
+5.      April/May:
+ *      Consider extending to other classes
