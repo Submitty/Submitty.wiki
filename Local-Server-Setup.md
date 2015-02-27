@@ -1,11 +1,10 @@
 NOTE: This guide assumes you have already completed the setup as described in the [Setup](https://github.com/RCOS-Grading-Server/HWserver/wiki/Setup) wiki.
 
-If you're using Ubuntu (the link is for 14.04, but I also got it to work for 12.04), you'll want to be following this tutorial, but please read through the rest of these directions as you're doing so:
+This wiki is written assuming you are using Ubuntu 14.04.
 
-https://www.digitalocean.com/community/tutorials/how-to-set-up-apache-virtual-hosts-on-ubuntu-14-04-lts
+## Install Apache
 
-After installing Apache, you should be at Step One - Create the Directory Structure.
-You can ignore this step since the directory structure is already in place.
+If you haven't already, make sure you install Apache: `sudo apt-get install apache2`
 
 NOTE: anywhere in the tutorial where ```/var/www/example.com/public_html``` is referenced, you'll want to be using ```project_dir/public```, where ```project_dir``` is the directory where you put all the homework server files.
 Ignore any steps that involve ```test.com```, as we only need one site set up.
