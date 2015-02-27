@@ -2,42 +2,66 @@ NOTE: This guide assumes you have already completed the setup as described in th
 
 This wiki is written assuming you are using Ubuntu 14.04.
 
-### Install Apache
+Before you begin, identify the FULL PATH to the folder where you ran the setup script (it will probably be something like this: `/home/[your name]/hwserver`.) Anywhere in these instructions where `[path_to_hwserver]` is referenced, replace it with your own path.
 
+### Install Apache and PHP
 If you haven't already, make sure you install Apache: `sudo apt-get install apache2`
+Also, if you don't have PHP installed, go ahead and install that as well: `sudo apt-get install php5`
 
-NOTE: anywhere in the tutorial where ```/var/www/example.com/public_html``` is referenced, you'll want to be using ```project_dir/public```, where ```project_dir``` is the directory where you put all the homework server files.
-Ignore any steps that involve ```test.com```, as we only need one site set up.
-
-Continue through Step Two to set up ownership and permissions.
-
-Skip Step Three because, again, we already have the necessary files in place.
-
-Step Four involves the setup of a virtual host.  Follow these directions closely, replacing ```example.com``` with ```hwserver.local```.  The ```DocumentRoot``` should be ```project_dir/public```.
-
-IMPORTANT:
-You'll need to add the following lines to that file as well (still inside the virtual host block):
+### Set Up Permissions
+You'll need to make sure that the folders storing the site content can be accessed and/or modified. To ensure this, run the following commands:
 ```
-<Directory /home/[user]/hwserver/public>
+sudo chown -R $USER:$USER [path_to_hwserver]/public
+```
+```
+sudo chmod -R 755 [path_to_hwserver]
+```
+
+### Create Virtual Host
+You'll need to set up a virtual host to be able to run the server locally on your machine. Apache comes with a default file for this, so we'll just copy it and modify it for our purposes. Run the command `sudo cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/hwserver.local.conf`.
+
+In order to edit this new file, you'll have to open it with root permission. (I just used `gedit`, but you can use any editor of your choice, like `nano` or `subl`): `sudo gedit /etc/apache2/sites-available/hwserver.local.conf`
+
+At the top of the file, locate the line `ServerAdmin webmaster@localhost`. Underneath this, add the following lines:
+```
+ServerName hwserver.local
+ServerAlias www.server.local
+```
+Now, just below that where it says DocumentRoot, change the `/var/www` to your `[path_to_hwserver]/public`.
+
+Below that, insert the following lines:
+```
+<Directory [path_to_hwserver]/public>
   Order allow,deny
   Allow from all
   Require all granted
 </Directory>
 ```
-If ```/home/[user]/hwserver/public``` isn't the correct path to your ```hwserver/public``` directory, use whatever is.
+IMPORTANT: Make sure there is NO SPACE between `allow,deny`.
 
-NOTES:
-- If you don't have ```nano``` installed, you can use another editor like ```gedit``` or ```subl``` (Sublime).
-- Don't worry about the ```ServerAdmin``` email.
-- For ```ServerName``` and ```ServerAlias```, use ```hwserver.local``` and ```www.hwserver.local```, respectively.
-Skip the Copy First Virtual Host... step as we only need to have one virtual host set up.
+When you're finished, save and close the file.
 
-In Step Five, use ```hwserver.local.conf``` instead of ```example.com.conf```, and ignore the ```test.com``` one.
+### Enable the Virtual Host File
+Now that we've created this new virtual host, we need to enable Apache to use it, and then restart Apache. Run the following commands:
+```
+sudo a2ensite hwserver.local.conf
+```
+```
+sudo service apache2 restart
+```
+If you see this message after restarting:
+```
+* Restarting web server apache2
+ AH00558: apache2: Could not reliably determine the server's fully qualified domain name, using 127.0.0.1. Set the 'ServerName' directive globally to suppress this message
+```
+that is perfectly normal, and doesn't have any impact on our site. If you see any other errors here, however, go back and make sure you did all the previous steps correctly.
 
-For Step Six, just open the ```/etc/hosts``` file (you'll need permissions - use ```sudo gedit /etc/hosts```, or use whatever editor you want in place of ```gedit```) and add ```127.0.0.1 hwserver.local``` to the end of the file.
+### Edit Local Hosts File
+Open up the `/etc/hosts` file (`sudo gedit /etc/hosts`) and add the following line:
+```
+127.0.0.1 hwserver.local
+```
+Save and close the file.
 
-For Step Seven, if you type ```http://hwserver.local/?course=csci1200``` into your browser bar and it works, great!  Else, we might need to do a little more work.
-
-If PHP isn't installed, go ahead and install it with ```sudo apt-get install php5```.
-
-If you're getting a Forbidden error, some of the permissions might need to be changed.  Go through and make sure that the folders under ```project_dir``` all have ```drwxr-sr-x``` permissions (use the command ```ls -l``` to check these), as well as any parent folders of ```project_dir```.  To change the permissions, use ```sudo chmod 755 <directory>``` where ```<directory>``` is any directory that doesn't have the correct permissions.
+### Seeing if it Works
+Assuming you've done everything correctly, you should now be able to go to your browser and type in the following address: `http://hwserver.local/?course=csci1200`. If it prompts you for login credentials, great! It's working. Use your RCS ID and password to get in. You should then see the CSCI1200 homework submission page.
