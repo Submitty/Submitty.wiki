@@ -42,7 +42,7 @@ in the autograder is detected...)
  *      Meet with Professor Cutler to overview current state of project and discuss new features that can be worked on this semester
  *      Split into three main teams - Backend, frontend, security
 2.	March:
- *      Clean up existing code
+ *      Review and clean up existing code if necessary
  *      Get major existing issues worked out
  *      Look into unit testing suites and get some up and running
  *      Set up a separate server from the live server for testing purposes
