@@ -6,6 +6,7 @@ Before you begin, identify the FULL PATH to the folder where you ran the setup s
 
 ### Install Apache and PHP
 If you haven't already, make sure you install Apache: `sudo apt-get install apache2`
+
 Also, if you don't have PHP installed, go ahead and install that as well: `sudo apt-get install php5`
 
 ### Set Up Permissions
