@@ -18,11 +18,12 @@ Step Four involves the setup of a virtual host.  Follow these directions closely
 
 IMPORTANT:
 You'll need to add the following lines to that file as well:
-<Directory [full path to hwserver/public]>
+```<Directory [full path to hwserver/public]>
   Order allow,deny
   Allow from all
   Require all granted
 </Directory>
+```
 
 NOTES:
 - If you don't have ```nano``` installed, you can use another editor like ```gedit``` or ```subl``` (Sublime).
