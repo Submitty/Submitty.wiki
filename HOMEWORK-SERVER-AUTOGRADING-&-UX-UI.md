@@ -4,7 +4,6 @@ The homework server started out as a simple server for uploading student assignm
 The current homework server is not open source and parts of the server for security reasons may continue to be closed source however, changes to the autograding system will be released under the LGPLv2.1 License. A duplicate server will be created for development to allow students involved to work freely without disrupting the students currently enrolled in Data Structures and CS I.
 ## TECHNOLOGIES USED
 The following technologies will be used in the project:
-*	Perl (Server, Security, Majority of Legacy Code)
 *	C, C++ (Autograding algorithms portion and Security)
 *	HTML, CSS, PHP (Frontend)
 
@@ -16,7 +15,7 @@ The following technologies will be used in the project:
 *	Improve the UX for students when reviewing past homework submissions and homework submission workflow
 
 ## RESEARCH REQUIRED
-When designing the components of the system, we will be attempting to research systems like the ones available by Coursera and EdX to see if they have any insight to what we would like to accomplish. We will also spend a considerable time on analyzing homework from previous students to determine methods for grading that are fair and can be written in an efficient algorithm.
+We will spend a considerable time on analyzing homework from previous students to determine methods for grading that are fair and can be written in an efficient algorithm.
 
 ## CONSIDERED FEATURES
 *	SECURITY: check on existing submission/compile/run
