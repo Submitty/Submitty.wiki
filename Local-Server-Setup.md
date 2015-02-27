@@ -2,7 +2,7 @@ NOTE: This guide assumes you have already completed the setup as described in th
 
 This wiki is written assuming you are using Ubuntu 14.04.
 
-## Install Apache
+### Install Apache
 
 If you haven't already, make sure you install Apache: `sudo apt-get install apache2`
 
