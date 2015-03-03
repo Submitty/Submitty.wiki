@@ -66,3 +66,15 @@ Save and close the file.
 
 ### Seeing if it Works
 Assuming you've done everything correctly, you should now be able to go to your browser and type in the following address: `http://hwserver.local/?course=csci1200`. If it prompts you for login credentials, great! It's working. Use your RCS ID and password to get in. You should then see the CSCI1200 homework submission page.
+
+In order to allow the page to unzip the submitted files and save them in the submissions folder, you need to give Apache permissions to the folder. `www-data` is the user that Apache uses, so run the command `sudo chown www-data
+[path-to-hwserver]/courses/s15/csci1200/submissions`.
+
+Now create a new group called `everyone` using `sudo groupadd everyone`. Now, to add users to the group, open the group file: `sudo gedit /etc/group`. At the very bottom of this file you should see the `everyone` group. Following the colon, add `[your username],www-data`, where `[your username]` is your Ubuntu username. Save and close the file. Then, run the following commands:
+```
+sudo chgrp everyone [path-to-hwserver]/courses/s15/csci1200/submissions
+sudo chmod 750 [path-to-hwserver]/courses/s15/csci1200/submissions
+sudo chmod g+s [path-to-hwserver]/courses/s15/csci1200/submissions
+sudo chmod g+w [path-to-hwserver]/to_be_graded
+```
+This should set up the appropriate permissions.
