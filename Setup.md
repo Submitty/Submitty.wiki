@@ -22,8 +22,8 @@ For manual setup, go to [the manual setup page](https://github.com/RCOS-Grading-
 7.  You will now be prompted by several choices.  Follow the next few steps closely:
 8.  It will ask you whether or not you want to clone develop.  If you wish to develop for the homework server, type _y_.  Otherwise, then type _n_.
 9.  Next, type 0 if you’re using a Linux machine or 1 if you’re using a Mac.
-10. Name your class.  Keep it something simple.  _Note: Your class name and homework ids should not have underscores in them!_ For example: csci1200
-11. Enter your semester.  Once again keep it something simple.  For example: s15 for spring semester 2015
+10. Name your class.  Call it: csci1200
+11. Enter your semester.  Call it: s15
 12. This next question is important.  Make sure you choose copy by typing in _c_ and not any of the other choices.
 13. Type _y_ for moving previous directories
 14. Now just enter in your password, and the setup script should run.
