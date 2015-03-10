@@ -14,9 +14,7 @@ For manual setup, go to [the manual setup page](https://github.com/RCOS-Grading-
 ###Setting up
 
 1.  Make a directory in your home directory called _hwserver_ or something similar for quick reference, then use  `cd` to change into that new folder.
-2.  **NOTE**: You may need to generate a ssh-key for the next couple of steps. Go to this [link](https://help.github.com/articles/generating-ssh-keys/)
-3.  Copy this link: ```git@gist.github.com:/17e0720a01642dfb23ef.git``` 
-4.  In your terminal, type: ```$git clone```, and then paste the link.
+4.  Download this file ```https://raw.githubusercontent.com/RCOS-Grading-Server/HWserver/develop/setup.sh``` into that directory
 5.  Now, you should have a file called ```setup.sh```. Give ```setup.sh``` the correct permissions by typing in: ```chmod +x setup.sh```
 6.  In your terminal, type in: ```$./setup.sh```
 7.  You will now be prompted by several choices.  Follow the next few steps closely:
