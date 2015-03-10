@@ -14,15 +14,15 @@ For manual setup, go to [the manual setup page](https://github.com/RCOS-Grading-
 ###Setting up
 
 1.  Make a directory in your home directory called _hwserver_ or something similar for quick reference, then use  `cd` to change into that new folder.
-4.  Download this file ```https://raw.githubusercontent.com/RCOS-Grading-Server/HWserver/develop/setup.sh``` into that directory
-5.  Now, you should have a file called ```setup.sh```. Give ```setup.sh``` the correct permissions by typing in: ```chmod +x setup.sh```
-6.  In your terminal, type in: ```$./setup.sh```
-7.  You will now be prompted by several choices.  Follow the next few steps closely:
-8.  It will ask you whether or not you want to clone develop.  If you wish to develop for the homework server, type _y_.  Otherwise, then type _n_.
-9.  Next, type 0 if you’re using a Linux machine or 1 if you’re using a Mac.
-10. Name your class.  Call it: csci1200
-11. Enter your semester.  Call it: s15
-12. This next question is important.  Make sure you choose copy by typing in _c_ and not any of the other choices.
+1.  Download this file ```https://raw.githubusercontent.com/RCOS-Grading-Server/HWserver/develop/setup.sh``` into that directory
+1.  Now, you should have a file called ```setup.sh```. Give ```setup.sh``` the correct permissions by typing in: ```chmod +x setup.sh```
+1.  In your terminal, type in: ```$./setup.sh```
+1.  You will now be prompted by several choices.  Follow the next few steps closely:
+1.  It will ask you whether or not you want to clone develop.  If you wish to develop for the homework server, type _y_.  Otherwise, then type _n_.
+1.  Next, type 0 if you’re using a Linux machine or 1 if you’re using a Mac.
+1. Name your class.  Call it: csci1200
+1. Enter your semester.  Call it: s15
+1. This next question is important.  Make sure you choose copy by typing in _c_ and not any of the other choices.
 13. Type _y_ for moving previous directories
 14. Now just enter in your password, and the setup script should run.
 15. When asked to add a symlink, just type _n_.
