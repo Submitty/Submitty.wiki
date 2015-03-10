@@ -34,7 +34,7 @@ Now you will have to configure apache to run your own local version of the homew
 
 Once you have set this up, you can access your course by appending `?course=<your course name>` to the end of the url, i.e. `http://hwserver.local/?course=csci1200`.
 
-Download the most up to date version of this gist at: [Setup.sh](https://gist.github.com/kmcnellis/17e0720a01642dfb23ef)
+Download the most up to date version of this gist at (for develop): [Setup.sh](https://raw.githubusercontent.com/RCOS-Grading-Server/HWserver/develop/setup.sh)
 
 Some references on getting Apache permissions set up:
 Mac OSX: http://stackoverflow.com/questions/2001881/correct-owner-group-permissions-for-apache-2-site-files-folders-under-mac-os-x
