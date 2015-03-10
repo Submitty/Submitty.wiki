@@ -14,7 +14,7 @@ For manual setup, go to [the manual setup page](https://github.com/RCOS-Grading-
 ###Setting up
 
 1.  Make a directory in your home directory called _hwserver_ or something similar for quick reference, then use  `cd` to change into that new folder.
-1.  Download this file ```https://raw.githubusercontent.com/RCOS-Grading-Server/HWserver/develop/setup.sh``` into that directory
+1.  Download this file [https://raw.githubusercontent.com/RCOS-Grading-Server/HWserver/develop/setup.sh](setup.sh) into that directory
 1.  Now, you should have a file called ```setup.sh```. Give ```setup.sh``` the correct permissions by typing in: ```chmod +x setup.sh```
 1.  In your terminal, type in: ```$./setup.sh```
 1.  You will now be prompted by several choices.  Follow the next few steps closely:
