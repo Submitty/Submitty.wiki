@@ -16,9 +16,9 @@ For manual setup, go to [the manual setup page](https://github.com/RCOS-Grading-
 1.  Make a directory in your home directory called _hwserver_ or something similar for quick reference, then use  `cd` to change into that new folder.
 2.  **NOTE**: You may need to generate a ssh-key for the next couple of steps. Go to this [link](https://help.github.com/articles/generating-ssh-keys/)
 3.  Copy this link: ```git@gist.github.com:/17e0720a01642dfb23ef.git``` 
-4.  Give ```setup.sh``` the correct permissions by typing in: ```chmod +x setup.sh```
-5.  In your terminal, type: ```$git clone```, and then paste the link.
-6.  Now, you should have a file called ```setup.sh```.  In your terminal, type in: ```$./setup.sh```
+4.  In your terminal, type: ```$git clone```, and then paste the link.
+5.  Now, you should have a file called ```setup.sh```. Give ```setup.sh``` the correct permissions by typing in: ```chmod +x setup.sh```
+6.  In your terminal, type in: ```$./setup.sh```
 7.  You will now be prompted by several choices.  Follow the next few steps closely:
 8.  It will ask you whether or not you want to clone develop.  If you wish to develop for the homework server, type _y_.  Otherwise, then type _n_.
 9.  Next, type 0 if you’re using a Linux machine or 1 if you’re using a Mac.
