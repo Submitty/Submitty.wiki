@@ -18,7 +18,7 @@ When contributing to the homework server keep the following guidelines in mind.
 ## Commenting
 
 * At the top of every file, put the project license
-* Document member functions where they are fully defined, not in the prototype
+* Declaration comments describe use of the function; comments at the definition of a function describe operation.
 * Comments should generally be less than 60 characters
 
 ## Naming
