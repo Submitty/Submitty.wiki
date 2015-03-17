@@ -6,6 +6,7 @@ In order to successfully complete the quick start, you will need either a Linux 
 * Apache HTTP Web Server: ```$sudo apt-get install apache2```
 * Cmake: ```$sudo apt-get install cmake```
 * Clang: ```$sudo apt-get install clang```
+* G++: ```$sudo apt-get install g++``` (or link clang to g++)
 * libseccomp: ```$sudo apt-get install libseccomp-dev```
 * git: ```$sudo apt-get install git```
 * valgrind: ```$sudo apt-get install valgrind```
