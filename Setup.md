@@ -8,6 +8,8 @@ In order to successfully complete the quick start, you will need either a Linux 
 * Clang: ```$sudo apt-get install clang```
 * libseccomp: ```$sudo apt-get install libseccomp-dev```
 * git: ```$sudo apt-get install git```
+* valgrind: ```$sudo apt-get install valgrind```
+
 
 For manual setup, go to [the manual setup page](https://github.com/RCOS-Grading-Server/HWserver/wiki/Manual-Setup).
 
