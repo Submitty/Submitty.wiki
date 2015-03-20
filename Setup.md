@@ -17,7 +17,7 @@ For manual setup, go to [the manual setup page](https://github.com/RCOS-Grading-
 ###Setting up
 
 1.  Make a directory in your home directory called _hwserver_ or something similar for quick reference, then use  `cd` to change into that new folder.
- * sudo chirp -R www-data _hwserver_ (all web content is now group www-data for linux, for mac use www_)
+ * sudo chgrp -R www-data _hwserver_ (all web content is now group www-data for linux, for mac use www_)
  * sudo chmod -R go-rwx _hwserver_
  * sudo chmod -R g+rx _hwserver_
  * sudo chmod g+s _hwserver_
