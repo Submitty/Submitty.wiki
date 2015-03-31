@@ -16,7 +16,7 @@ Submissions go to _"$YourClass/submissions/$hwID/$username/$SubmisionNumber"_
 Grades and outputs go to _"$YourClass/results/$hwID/$username/$SubmisionNumber"_
 
 #### Autograder
-To start the automatic grader, type (where bindir is the parent directory) ```bindir/gradingcode/bashScript/grade_students.sh bindir to_be_graded```
+To start the automatic grader, type (where bindir is the parent directory) ```sudo bindir/gradingcode/bashScript/grade_students.sh bindir to_be_graded```
 
 #### Re-grade
 Just run ```touch to_be_graded/$YourClass__$hwID__$username__$SubmisionNumber```
