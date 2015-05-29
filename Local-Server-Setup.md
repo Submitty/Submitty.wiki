@@ -70,7 +70,11 @@ Assuming you've done everything correctly, you should now be able to go to your 
 In order to allow the page to unzip the submitted files and save them in the submissions folder, you need to give Apache permissions to the folder. `www-data` is the user that Apache uses, so run the command `sudo chown www-data
 [path-to-hwserver]/courses/s15/csci1200/submissions`.
 
-Now create a new group called `everyone` using `sudo groupadd everyone`. If this group already exists, make sure you and the `www-data` users are part of the group. If not, to add users to the group, open the group file: `sudo gedit /etc/group`. At the very bottom of this file you should see the `everyone` group. Following the colon, add `[your username],www-data`, where `[your username]` is your Ubuntu username. Save and close the file. Then, run the following commands:
+Now create a new group called `everyone` using `sudo groupadd everyone`. If this group already exists, make sure you and the `www-data` users are part of the group. If not, to add users to the group, open the group file: `sudo gedit /etc/group`. At the very bottom of this file you should see the `everyone` group. Following the colon, add `[your username],www-data`, where `[your username]` is your Ubuntu username. Save and close the file. 
+
+Type in `groups` to make sure your user is part of the `everyone` group. You should see your username, www-data, and everyone in the list that appears. If you do not see 'everyone' on the list then type in `sudo usermod -a -G everyone [your Ubuntu username]`. You will then need to log out and log back in to make the change hold.
+
+Then, run the following commands:
 ```
 sudo chgrp everyone [path-to-hwserver]/courses/s15/csci1200/submissions
 sudo chmod 750 [path-to-hwserver]/courses/s15/csci1200/submissions
