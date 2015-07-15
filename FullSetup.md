@@ -9,7 +9,7 @@
 
 1.  Add packages
 
-<pre>apt-get install clang autoconf automake autotools-dev clisp diffstat emacs finger gdb git git-man hardening-includes krb5-user krb5-config libpam-krb5 python p7zip-full patchutils  postgresql-client postgresql-client-9.3 postgresql-client-common unzip valgrind zip libmagic-ocaml-dev common-lisp-controller libboost-all-dev javascript-common apache2-suexec-custom libapache2-mod-bw libapache2-mod-authnz-external libapache2-mod-authz-unixgroup libfile-mmagic-perl libgnupg-interface-perl php5-pgsql libbsd-resource-perl libarchive-zip-perl gcc g++ g++-multilib jq libseccomp-dev libseccomp2 seccomp</pre>
+'apt-get install clang autoconf automake autotools-dev clisp diffstat emacs finger gdb git git-man hardening-includes krb5-user krb5-config libpam-krb5 python p7zip-full patchutils  postgresql-client postgresql-client-9.3 postgresql-client-common unzip valgrind zip libmagic-ocaml-dev common-lisp-controller libboost-all-dev javascript-common apache2-suexec-custom libapache2-mod-bw libapache2-mod-authnz-external libapache2-mod-authz-unixgroup libfile-mmagic-perl libgnupg-interface-perl php5-pgsql libbsd-resource-perl libarchive-zip-perl gcc g++ g++-multilib jq libseccomp-dev libseccomp2 seccomp'
 
 1.  Enable Apache modules
 
@@ -18,68 +18,63 @@
 1.  Create Apache configs
 
 1.  edit submit-ssl.conf
-`<IfModule mod_ssl.c>`
-`SSLUseStapling On`
-`SSLStaplingCache "shmcb:logs/stapling-cache(150000)"`
-`<VirtualHost 128.113.126.21:443>`
-	`suPHP_ConfigPath /local/scratch0/submit3/`
-	`AddDefaultCharset utf-8`
-	`AddExternalAuth pwauth /usr/sbin/pwauth`
-	`SetExternalAuthMethod pwauth pipe`
-	`ServerAdmin labstaff@cs.rpi.edu`
-	`ServerName hss.cs.rpi.edu`
+`<IfModule mod_ssl.c>
+SSLUseStapling On
+SSLStaplingCache "shmcb:logs/stapling-cache(150000)"
+<VirtualHost 128.113.126.21:443>
+	suPHP_ConfigPath /local/scratch0/submit3/
+	AddDefaultCharset utf-8
+	AddExternalAuth pwauth /usr/sbin/pwauth
+	SetExternalAuthMethod pwauth pipe
+	ServerAdmin labstaff@cs.rpi.edu
+	ServerName hss.cs.rpi.edu
 
-	`DocumentRoot /local/scratch0/submit3/website/public`
+	DocumentRoot /local/scratch0/submit3/website/public
 
-	`DirectoryIndex index.html index.php index.htm index.cgi`
+	DirectoryIndex index.html index.php index.htm index.cgi
 
-	`<Files .*>`
-		`Order allow,deny`
-		`Deny from all`
-	`</Files>`
+	<Files .*>
+		Order allow,deny
+		Deny from all
+	</Files>
 	
-	`<Files *~>`
-		`Order allow,deny`
-		`Deny from all`
-	`</Files>`
+	<Files *~>
+		Order allow,deny
+		Deny from all
+	</Files>
 
-	`<Files #*>`
-		`Order allow,deny`
-		`Deny from all`
-	`</Files>`
+	<Files #*>
+		Order allow,deny
+		Deny from all
+	</Files>
 
-	`<Directory />`
-		`Options FollowSymLinks`
-		`AllowOverride None`
-	`</Directory>`
+	<Directory />
+		Options FollowSymLinks
+		AllowOverride None
+	</Directory>
 
 
-	`ErrorLog ${APACHE_LOG_DIR}/submiterror.log`
+	ErrorLog ${APACHE_LOG_DIR}/submiterror.log
 
-	`# Possible values include: debug, info, notice, warn, error, crit,`
-	`# alert, emerg.`
-	`LogLevel error`
+	# Possible values include: debug, info, notice, warn, error, crit,
+	# alert, emerg.
+	LogLevel error
 
-	`CustomLog ${APACHE_LOG_DIR}/submit.log combined`
+	CustomLog ${APACHE_LOG_DIR}/submit.log combined
 
-	`<Directory /local/scratch0/submit3/website/public>`
-		`Options ExecCGI FollowSymLinks Includes`
-		`BandWidthModule On`
-		`ForceBandWidthModule On`
-		`Bandwidth 128.213.0.0/16 80000000`
-		`Bandwidth 128.113.0.0/16 60000000`
-		`Bandwidth all 40000000`
-		`AuthType Basic`
-		`AuthName "Please log in with your RCS credentials"`
-		`AllowOverride None`
-		`AuthBasicProvider external`
-		`AuthExternal pwauth`
-		`require valid-user`
-		`AddHandler cgi-script .cgi .pl .py .sh`
-		`AddOutputFilter Includes shtml html htm php ssi`
-		`Allow from all`
-	`</Directory>`
-
+	<Directory /local/scratch0/submit3/website/public>
+		Options ExecCGI FollowSymLinks Includes
+		AuthType Basic`
+		AuthName "Please log in with your RCS credentials"
+		AllowOverride None
+		AuthBasicProvider external
+		AuthExternal pwauth
+		require valid-user
+		AddHandler cgi-script .cgi .pl .py .sh
+		AddOutputFilter Includes shtml html htm php ssi
+		Allow from all
+	</Directory>
+'
 	`#   SSL Engine Switch:`
 	`#   Enable/Disable SSL for this virtual host.`
 	`SSLEngine on`
