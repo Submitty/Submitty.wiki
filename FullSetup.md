@@ -2,8 +2,9 @@
 1.  Create virtual network interfaces for hwgrading and subversion corresponding to DNS entries if needed
 
 1.  Set up apache to run with suphp in pre-fork mode since not all code is thread safe
-* `apt-get install apache2 php5`
-* `apt-get install libapache2-mod-suphp`
+
+`apt-get install apache2 php5`
+`apt-get install libapache2-mod-suphp`
 
 1.  Add packages
 
