@@ -2,8 +2,8 @@ Detailed instructions for installation on an Ubuntu 14.04 machine (or virtual ma
 1. Create virtual network interfaces for hwgrading and subversion corresponding to DNS entries if needed
 
 1. Set up apache to run with suphp in pre-fork mode since not all code is thread safe
-* apt-get install apache2 php5
-* apt-get install libapache2-mod-suphp
+`apt-get install apache2 php5`
+`apt-get install libapache2-mod-suphp`
 
 1. Add packages
 `apt-get install clang autoconf automake autotools-dev clisp diffstat emacs finger gdb `
@@ -16,7 +16,7 @@ Detailed instructions for installation on an Ubuntu 14.04 machine (or virtual ma
 `a2enmod include actions suexec bw authnz_external headers ssl`
 
 1. Create Apache configs
-* edit submit-ssl.conf
+A. edit submit-ssl.conf
 `<IfModule mod_ssl.c>`
 `SSLUseStapling On`
 `SSLStaplingCache "shmcb:logs/stapling-cache(150000)"`
