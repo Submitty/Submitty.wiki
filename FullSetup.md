@@ -1,66 +1,55 @@
-###Detailed instructions for installation on an Ubuntu 14.04 machine (or virtual machine)
-1.  Create virtual network interfaces for hwgrading and subversion corresponding to DNS entries if needed
+# Detailed instructions for installation on an Ubuntu 14.04 machine (or virtual machine)
+### Create virtual network interfaces for hwgrading and subversion corresponding to DNS entries if needed
 
-2.  Set up apache to run with suphp in pre-fork mode since not all code is thread safe  
+### Set up apache to run with suphp in pre-fork mode since not all code is thread safe  
 
 apt-get install apache2 php5  
 apt-get install libapache2-mod-suphp  
 
-3.  Add packages  
+### Add packages  
 
 apt-get install clang autoconf automake autotools-dev clisp diffstat emacs finger gdb git git-man hardening-includes krb5-user krb5-config libpam-krb5 python p7zip-full patchutils  postgresql-client postgresql-client-9.3 postgresql-client-common unzip valgrind zip libmagic-ocaml-dev common-lisp-controller libboost-all-dev javascript-common apache2-suexec-custom libapache2-mod-bw libapache2-mod-authnz-external libapache2-mod-authz-unixgroup libfile-mmagic-perl libgnupg-interface-perl php5-pgsql libbsd-resource-perl libarchive-zip-perl gcc g++ g++-multilib jq libseccomp-dev libseccomp2 seccomp  
 
-4.  Enable Apache modules  
+### Enable Apache modules  
 
 a2enmod include actions suexec bw authnz_external headers ssl
 
-5.  Create Apache configs
-edit submit-ssl.conf  
+### Create Apache configs
 
-<IfModule mod_ssl.c>
-SSLUseStapling On
-SSLStaplingCache "shmcb:logs/stapling-cache(150000)"
-<VirtualHost 128.113.126.21:443>
+\<IfModule mod_ssl.c\>  
+SSLUseStapling On  
+SSLStaplingCache "shmcb:logs/stapling-cache(150000)"  
+\<VirtualHost 128.113.126.21:443\>  
+
 	suPHP_ConfigPath /local/scratch0/submit3/
 	AddDefaultCharset utf-8
 	AddExternalAuth pwauth /usr/sbin/pwauth
 	SetExternalAuthMethod pwauth pipe
 	ServerAdmin labstaff@cs.rpi.edu
 	ServerName hss.cs.rpi.edu
-
 	DocumentRoot /local/scratch0/submit3/website/public
-
 	DirectoryIndex index.html index.php index.htm index.cgi
-
 	<Files .*>
 		Order allow,deny
 		Deny from all
 	</Files>
-	
 	<Files *~>
 		Order allow,deny
 		Deny from all
 	</Files>
-
 	<Files #*>
 		Order allow,deny
 		Deny from all
 	</Files>
-
 	<Directory />
 		Options FollowSymLinks
 		AllowOverride None
 	</Directory>
-
-
 	ErrorLog ${APACHE_LOG_DIR}/submiterror.log
-
 	# Possible values include: debug, info, notice, warn, error, crit,
 	# alert, emerg.
 	LogLevel error
-
 	CustomLog ${APACHE_LOG_DIR}/submit.log combined
-
 	<Directory /local/scratch0/submit3/website/public>
 		Options ExecCGI FollowSymLinks Includes
 		BandWidthModule On
@@ -78,14 +67,12 @@ SSLStaplingCache "shmcb:logs/stapling-cache(150000)"
 		AddOutputFilter Includes shtml html htm php ssi
 		Allow from all
 	</Directory>
-
 	#   SSL Engine Switch:
 	#   Enable/Disable SSL for this virtual host.
 	SSLEngine on
 	SSLHonorCipherOrder On
 	SSLProtocol +ALL -SSLv2 -SSLv3 +TLSv1
 	SSLCipherSuite ECDHE-RSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-SHA384:ECDHE-RSA-AES256-SHA:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-SHA:DHE-RSA-AES256-SHA:DHE-RSA-AES128-SHA:DHE-RSA-DES-CBC3-SHA
-
 	SSLCertificateFile    /etc/apache2/ssl/hss.cer
 	SSLCertificateKeyFile /etc/apache2/ssl/hss.key
 	SSLCertificateChainFile /etc/apache2/ssl/chain.cer
@@ -95,7 +82,6 @@ SSLStaplingCache "shmcb:logs/stapling-cache(150000)"
 	<Directory /usr/lib/cgi-bin>
 		SSLOptions +StdEnvVars
 	</Directory>
-
 	#   Notice: Most problems of broken clients are also related to the HTTP
 	#   keep-alive facility, so you usually additionally want to disable
 	#   keep-alive for those clients, too. Use variable "nokeepalive" for this.
@@ -107,7 +93,6 @@ SSLStaplingCache "shmcb:logs/stapling-cache(150000)"
 		downgrade-1.0 force-response-1.0
 	# MSIE 7 and newer should be able to use keepalive
 	BrowserMatch "MSIE [17-9]" ssl-unclean-shutdown
-
 </VirtualHost>
 </IfModule>
 
