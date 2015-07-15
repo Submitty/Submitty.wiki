@@ -1,4 +1,4 @@
-# Detailed instructions for installation on an Ubuntu 14.04 machine (or virtual machine)
+## Detailed instructions for installation on an Ubuntu 14.04 machine (or virtual machine)
 ### Create virtual network interfaces for hwgrading and subversion corresponding to DNS entries if needed
 
 ### Set up apache to run with suphp in pre-fork mode since not all code is thread safe  
