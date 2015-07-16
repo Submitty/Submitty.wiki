@@ -56,4 +56,14 @@ a2enmod dav_fs
 a2enmod authz_svn  
 a2enmod authz_groupfile  
 
+* copy HWserver/Docs/sample_svnserve to /etc/init.d/svnserve 
+
+chmod +x /etc/init.d/svnserve  
+update-rc.d svnserve defaults  
+
+* set up ssh keys for hwcron to connect to the subversion repository (as hwcron)  
+
+ssh-keygen -t rsa -b 4096  
+ssh-copy-id _subversionhostname_
+
 ### Setting up HSS
