@@ -14,5 +14,7 @@ apt-get install clang autoconf automake autotools-dev clisp diffstat emacs finge
 a2enmod include actions suexec bw authnz_external headers ssl
 
 ### Create Apache configs
+* Make sure their name ends in .conf and put them into /etc/apache2/sites-available and then use a2ensite to enable it when ready
+* There is a sample in HWserver/Docs that you will need to edit to fit your site
 
 ### Setting up HSS
