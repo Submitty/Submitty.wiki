@@ -64,6 +64,13 @@ addgroup course_csci1100
 
 addgroup course_csci1100_tas_www  
 
+* create files and fix permissions  
+
+mkdir -p /local/scratch0/submit
+chown hwphp:hwphp /local/scratch0/submit
+chmod 2771 /local/scratch0/submit
+chown hwphp /local/scratch0
+
 
 ### Set up subversion (if needed)
 apt-get install subversion subversion-tools  
@@ -77,6 +84,13 @@ a2enmod authz_groupfile
 
 chmod +x /etc/init.d/svnserve  
 update-rc.d svnserve defaults  
+mkdir /local/svn  
+chmod g+s /local/svn  
+
+* make a parent directory for any classes requiring subversion repositories such as:  
+
+mkdir /local/svn/csci2600  
+chown www-data:svn-csci2600 /local/svn/csci2600  
 
 * set up ssh keys for hwcron to connect to the subversion repository (as hwcron)  
 
