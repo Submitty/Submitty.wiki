@@ -17,4 +17,13 @@ a2enmod include actions suexec bw authnz_external headers ssl
 * Make sure their name ends in .conf and put them into /etc/apache2/sites-available and then use a2ensite to enable it when ready
 * There is a sample in HWserver/Docs that you will need to edit to fit your site
 
+### Set Apache to use PAM for authentication
+* edit /etc/pam.d/httpd with something along the lines of 
+
+\#%PAM-1.0  
+auth	required	pam_unix.so  
+account	required	pam_unix.so  
+
+### Set up subversion (if needed)
+
 ### Setting up HSS
