@@ -55,6 +55,7 @@ adduser hwcron
 adduser untrusted  
 addgroup hwcronphp  
 addgroup submit3-editors  
+addgroup instructors  
 
 * for each course, create a group for the instructor along the lines of:  
 
@@ -66,13 +67,15 @@ addgroup course_csci1100_tas_www
 
 * create files and fix permissions  
 
-mkdir -p /local/scratch0/submit
-chown hwphp:hwphp /local/scratch0/submit
-chmod 2771 /local/scratch0/submit
-chown hwphp /local/scratch0
+mkdir -p /local/scratch0/submit  
+chown hwphp:hwphp /local/scratch0/submit  
+chmod 2771 /local/scratch0/submit  
+chown hwphp /local/scratch0  
 
+### Set up scripts
+* in /root/bin
 
-### Set up subversion (if needed)
+## Set up subversion (if needed)
 apt-get install subversion subversion-tools  
 apt-get install libapache2-svn  
 a2enmod dav  
@@ -96,3 +99,15 @@ chown www-data:svn-csci2600 /local/svn/csci2600
 
 ssh-keygen -t rsa -b 4096  
 ssh-copy-id hwcron@_subversionhostname_
+
+### set up files and scripts for generating the apache config for subversion  
+mkdir -p /usr/hss  
+mkdir -p /root/bin  
+touch /usr/hss/rcslist
+touch /usr/hss/svnlist
+
+* copy HWserver/Docs/sample_bin/top.txt, bottom.txt, gen.middle, regen.apache to /root/bin/ and chgrp them to instructors  
+* copy HWserver/Docs/sample_bin/new.svnuser.pl and rcsonly.pl to /usr/hss/ and chgrp them to instructors  
+* fix file permissions  
+chmod 750 /root/bin/gen.middle /root/bin/regen.apache  
+chmod 760 /usr/hss/rcslist /usr/hss/svnlist  
