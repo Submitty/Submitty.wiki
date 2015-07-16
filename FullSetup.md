@@ -16,6 +16,10 @@ a2enmod include actions suexec bw authnz_external headers ssl
 ### Create Apache configs
 * Make sure their name ends in .conf and put them into /etc/apache2/sites-available and then use a2ensite to enable it when ready
 * There is a sample in HWserver/Docs that you will need to edit to fit your site
+* edit /etc/apache2/conf-enabled/security.conf
+
+    ServerTokens Prod  
+    ServerSignature Off 
 
 ### Set Apache to use PAM for authentication
 * edit /etc/pam.d/httpd with something along the lines of 
@@ -23,6 +27,27 @@ a2enmod include actions suexec bw authnz_external headers ssl
 \#%PAM-1.0  
 auth	required	pam_unix.so  
 account	required	pam_unix.so  
+
+### Edit suphp.conf settings
+* update docroot to include the location of parent directories with your web files in colon separated format
+* set allow_file_group_writable=true only if you need to have a group of people able to edit the files
+* set allow_directory_group_writable=true only if you need to have a group of people able to add/delete files and directories
+* do not allow world writable files or directories or you will have even less security than without suphp
+
+### Edit php settings
+* update /etc/php5/cgi/php.ini and make sure it is world readable.  Consider settings along the lines of:
+
+    max_execution_time=60  
+    memory_limit = 128M  
+    upload_max_filesize = 10M  
+    post_max_size = 10M  
+    allow_url_include=Off  
+    allow_url_fopen= Off  
+    error_log = php_errors.log   
+    set expose_php off  
+    set session.cookie_httponly=1  
+* find the entry for disable_functions and prepend the list of disabled functions with:  
+popen,pclose,proc_open,chmod,php_real_logo_guid,php_egg_logo_guid,php_ini_scanned_files,php_ini_loaded_file,readlink,symlink,link,set_file_buffer,proc_close,proc_terminate,proc_get_status,proc_nice,getmyuid,getmygid,getmyinode,putenv,get_current_user,magic_quotes_runtime,set_magic_quotes_runtime,import_request_variables,ini_alter,stream_socket_client,stream_socket_server,stream_socket_accept,stream_socket_pair,stream_get_transports,stream_wrapper_restore,mb_send_mail,openlog,syslog,closelog,pfsockopen,posix_kill,apache_child_terminate,apache_get_modules,apache_get_version,apache_lookup_uri,apache_reset_timeout,apache_response_headers,virtual,system,phpinfo,exec,shell_exec,passthru,
 
 ### Set up subversion (if needed)
 
