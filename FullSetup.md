@@ -35,8 +35,7 @@ account	required	pam_unix.so
 * do not allow world writable files or directories or you will have even less security than without suphp
 
 ### Edit php settings
-* update /etc/php5/cgi/php.ini and make sure it is world readable.  Consider settings along the lines of:
-
+* update /etc/php5/cgi/php.ini and make sure it is world readable.  Consider settings along the lines of: 
     max_execution_time=60  
     memory_limit = 128M  
     upload_max_filesize = 10M  
