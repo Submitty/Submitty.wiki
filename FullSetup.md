@@ -112,7 +112,7 @@ touch /usr/hss/svnlist
 chmod 750 /root/bin/gen.middle /root/bin/regen.apache  
 chmod 760 /usr/hss/rcslist /usr/hss/svnlist  
 
-### give limited sudo to instructors to create student accounts and repositories (if desired)  
+### give limited sudo to instructors to create student accounts and repositories and reload the apache config after more repositories are added (if desired)  
 * use visudo to add a line at the bottom:  
 %instructors    ALL=(ALL:ALL) /usr/hss/new.svnuser.pl,/usr/hss/rcsonly.pl,/usr/sbin/apache2ctl  
 
