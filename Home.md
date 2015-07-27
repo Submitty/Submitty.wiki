@@ -1,5 +1,7 @@
 ## CS Labstaff Documentation
-Computer Science Labstaff is providing [this document](https://docs.google.com/document/d/198CYDic6g3Wxofnr67toRETvSrSXXyePbWjxWEc_Qeo/edit?usp=sharing) on creating/using a virtual machine to help facilitate development and testing.  Quicknotes are ready.  Longnotes and SFTP sections are inaccurate and currently being updated.
+Computer Science Labstaff is providing these documents to assist RCOS development efforts.  These documents are _in progress_.  Please contact labstaff over any questions.  The documents are locked to read-only as a preventative measure against Internet vandalism.
+* [VM Setup](https://docs.google.com/document/d/198CYDic6g3Wxofnr67toRETvSrSXXyePbWjxWEc_Qeo/edit?usp=sharing)
+* [Server Install](https://docs.google.com/document/d/1IUJY4Six-EH28YFoqtN4Rsx1bHFYx9FuPyUVRraHspU/edit?usp=sharing)
 
 ## Local Setup
 _note: your class name and homework ids should not have underscores in them!_
