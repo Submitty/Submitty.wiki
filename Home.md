@@ -1,6 +1,8 @@
 ## CS Labstaff Documentation
 Computer Science Labstaff is providing these documents to assist RCOS development efforts.  These documents are _in progress_.  Please contact labstaff over any questions.  The documents are locked to read-only as a preventative measure against Internet vandalism.
+
 1. [VM Setup](https://docs.google.com/document/d/198CYDic6g3Wxofnr67toRETvSrSXXyePbWjxWEc_Qeo/edit?usp=sharing)
+
 2. [Server Install](https://docs.google.com/document/d/1IUJY4Six-EH28YFoqtN4Rsx1bHFYx9FuPyUVRraHspU/edit?usp=sharing)
 
 
