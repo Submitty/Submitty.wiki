@@ -8,7 +8,9 @@ Computer Science Labstaff is providing these documents to assist RCOS developmen
 
 3. Clone the github repository to a directory on your local machine. (We suggest /usr/local/hss/GIT_CHECKOUT_HWserver, but this is not required.)
 
-4. In the top level of the checkout, you'll find the CONFIGURE.sh script.  Run this script.  (Options for customization will be available in future versions.)  NOTE: The CONFIGURE.sh script creates an INSTALL.sh script, in the same directory.
+4. In the top level of the checkout, you'll find the CONFIGURE.sh script.  Run this script. 
+'''./CONFIGURE.sh'''
+ (Options for customization will be available in future versions.)  NOTE: The CONFIGURE.sh script creates an INSTALL.sh script, in the same directory.
 
 5. As root/sudo, run the INSTALL.sh script.
 
