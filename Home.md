@@ -21,6 +21,7 @@ NOTE: We suggest /usr/local/hss/GIT_CHECKOUT_HWserver, but this is not required.
  ``` .INSTALL.sh```
 
   To first clean out any previous installation, run
+
  ``` .INSTALL.sh clean```
 
 
