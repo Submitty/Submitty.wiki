@@ -1,5 +1,5 @@
 ## NEW SETUP INSTRUCTIONS (SUMMER 2015)
-Computer Science Labstaff is providing these documents to assist RCOS development efforts.  These documents are _in progress_.  Please contact labstaff over any questions.  The documents are locked to read-only as a preventative measure against Internet vandalism.
+Computer Science Labstaff is providing these documents to assist RCOS development efforts.  This documentation is _in progress_.   The first two links are locked to read-only as a preventative measure against Internet vandalism.  Please contact labstaff over any questions/feedback.
 
 1. [VM Setup](https://docs.google.com/document/d/198CYDic6g3Wxofnr67toRETvSrSXXyePbWjxWEc_Qeo/edit?usp=sharing)
 
