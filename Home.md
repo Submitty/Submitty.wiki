@@ -10,7 +10,7 @@ Computer Science Labstaff is providing these documents to assist RCOS developmen
 
   NOTE: We suggest ``` /usr/local/hss/GIT_CHECKOUT_HWserver ```, but this is not required.
 
-4. In the top level of the checkout, you'll find the CONFIGURE.sh script.  Run this script. 
+4. In the top level of the checkout, you'll find the [CONFIGURE.sh script] (https://github.com/RCOS-Grading-Server/HWserver/blob/master/CONFIGURE.sh).  Run this script. 
 
  ``` ./CONFIGURE.sh ```
 
