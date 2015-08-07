@@ -23,6 +23,23 @@ Computer Science Labstaff is providing these documents to assist RCOS developmen
  ``` .INSTALL.sh clean ```
 
 
+## NEW COURSE MANAGEMENT INSTRUCTIONS (SUMMER 2015)
+
+_NOTE: THIS IS A DRAFT OF INSTRUCTIONS ONLY!  SCRIPTS TO BE WRITTEN SOON _
+
+1. Go to the the data directory for HSS.  We'll assume you selected the default, ``` /var/local/hss ```.
+
+2. As root/sudo, use the add_new_course.sh script to create a few courses.  For example:
+
+   ``` sudo ./bin/add_new_course.sh s15 csci1200 smithj csci1200_tas ```
+
+   Will create a course for the Spring 2015 semester, with course ID ``` csci1200 ```, head instructor ``` smithj ``` and TA group ``` csci1200_tas ```
+
+3. As the instructor user (``` smithj ``` in this example), go to the top level directory for that course.  For example:
+
+  ``` cd /var/local/hss/courses/s15/csci1200/ ```
+
+4. In that directory, you'll find the install
 
 
 ### Adding new assignment
