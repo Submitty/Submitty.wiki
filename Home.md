@@ -1,4 +1,4 @@
-## SETUP/INSTALLATION INSTRUCTIONS (NEW! SUMMER 2015)
+## ADMIN: SETUP/INSTALLATION INSTRUCTIONS (NEW! SUMMER 2015)
 Computer Science Labstaff is providing these documents to assist RCOS development efforts.  This documentation is _in progress_.   The first two links are locked to read-only as a preventative measure against Internet vandalism.  Please contact labstaff over any questions/feedback.
 
 1. [VM Setup](https://docs.google.com/document/d/198CYDic6g3Wxofnr67toRETvSrSXXyePbWjxWEc_Qeo/edit?usp=sharing)
@@ -18,28 +18,43 @@ Computer Science Labstaff is providing these documents to assist RCOS developmen
 
  ``` .INSTALL.sh ```
 
-  To first clean out any previous installation, run
+  To first clean out any previous installation (code only, leaves data directory intact), run
 
  ``` .INSTALL.sh clean ```
 
+6. If there are existing courses in the data directory, it's a good idea to re-install all courses and all assignments.  Note: This does not delete any previously submitted assignments.
 
-## COURSE MANAGEMENT INSTRUCTIONS (NEW! SUMMER 2015)
+   _FIXME: FILLIN THIS INFORMATION_
+
+7.  And let the instructor's know in case they need to regrade any previously submitted assignments.
+
+   _FIXME: FILLIN THIS INFORMATION_
+
+
+## ADMIN: COURSE CREATION INSTRUCTIONS (NEW! SUMMER 2015)
 
  _NOTE: THIS IS A DRAFT OF INSTRUCTIONS ONLY!  SCRIPTS TO BE WRITTEN SOON_
 
 1. Go to the the data directory for HSS.  We'll assume you selected the default, ``` /var/local/hss ```.
 
-2. As root/sudo, use the add_new_course.sh script to create a few courses.  For example:
+2. As root/sudo, use the ./bin/add_new_course.sh script to create a few courses.  For example:
 
    ``` sudo ./bin/add_new_course.sh s15 csci1200 smithj csci1200_tas ```
 
-   Will create a course for the Spring 2015 semester, with course ID ``` csci1200 ```, head instructor ``` smithj ``` and TA group ``` csci1200_tas ```
+   This creates a course for the Spring 2015 semester, with course ID ``` csci1200 ```, head instructor ``` smithj ``` and TA group ``` csci1200_tas ```.
 
-3. As the instructor user (``` smithj ``` in this example), go to the top level directory for that course.  For example:
+
+## INSTRUCTOR: COURSE MANAGEMENT INSTRUCTIONS (NEW! SUMMER 2015)
+
+1. As the instructor user (``` smithj ``` in this example), go to the top level directory for that course.  For example:
 
   ``` cd /var/local/hss/courses/s15/csci1200/ ```
 
-4. In that directory, you'll find the install
+2. In that directory, you'll a copy of the INSTALL_course.sh script, named INSTALL_csci1200.sh and containing customizations for your course.  Edit the file as needed and run this script.  Each time you add an assignment, you will add a line to this file.
+
+  ``` INSTALL_csci1200.sh ```
+
+3. Edit the config/class.json file for your course.  Each time you add an assignment, you will add an entry for that assignment.  Be sure to use the same names as in your INSTALL_csci1200.sh script.  See also _FILL IN NAME OF PAGE_ documentation for details.
 
 
 ### Adding new assignment
