@@ -25,7 +25,7 @@ Computer Science Labstaff is providing these documents to assist RCOS developmen
 
 ## NEW COURSE MANAGEMENT INSTRUCTIONS (SUMMER 2015)
 
-_ NOTE: THIS IS A DRAFT OF INSTRUCTIONS ONLY!  SCRIPTS TO BE WRITTEN SOON _
+ _NOTE: THIS IS A DRAFT OF INSTRUCTIONS ONLY!  SCRIPTS TO BE WRITTEN SOON_
 
 1. Go to the the data directory for HSS.  We'll assume you selected the default, ``` /var/local/hss ```.
 
