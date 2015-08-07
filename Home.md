@@ -18,11 +18,11 @@ NOTE: We suggest /usr/local/hss/GIT_CHECKOUT_HWserver, but this is not required.
 
 5. As root/sudo, run the INSTALL.sh script.
 
- ``` .INSTALL.sh```
+ ``` .INSTALL.sh ```
 
   To first clean out any previous installation, run
 
- ``` .INSTALL.sh clean```
+ ``` .INSTALL.sh clean ```
 
 
 
