@@ -5,7 +5,6 @@ Computer Science Labstaff is providing these documents to assist RCOS developmen
 
 2. [Server Install](https://docs.google.com/document/d/1IUJY4Six-EH28YFoqtN4Rsx1bHFYx9FuPyUVRraHspU/edit?usp=sharing)
 
-
 3. Clone the github repository to a directory on your local machine.  Checkout the desired branch/commit.
   _NOTE: We suggest ``` /usr/local/hss/GIT_CHECKOUT_HWserver ```, but this is not required._
 
@@ -13,11 +12,9 @@ Computer Science Labstaff is providing these documents to assist RCOS developmen
 
  ``` ./CONFIGURE.sh ```
 
-_ NOTE: Options for customization will be available in future versions.  _
- _NOTE: The CONFIGURE.sh script creates an INSTALL.sh script, in the same directory._
+  _ NOTE: Options for customization will be available in future versions.  The CONFIGURE.sh script creates an INSTALL.sh script, in the same directory._
 
-5. As root/sudo, run the INSTALL.sh script.
-  NOTE: This is a version of the [bin/INSTALL_template.sh] (https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/INSTALL_template.sh) script, with the key variables filled in.
+5. As root/sudo, run the INSTALL.sh script.  _NOTE: This is a version of the [bin/INSTALL_template.sh] (https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/INSTALL_template.sh) script, with the key variables filled in._
 
  ``` .INSTALL.sh ```
 
