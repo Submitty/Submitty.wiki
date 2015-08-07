@@ -3,7 +3,16 @@ Computer Science Labstaff is providing these documents to assist RCOS developmen
 * [VM Setup](https://docs.google.com/document/d/198CYDic6g3Wxofnr67toRETvSrSXXyePbWjxWEc_Qeo/edit?usp=sharing)
 * [Server Install](https://docs.google.com/document/d/1IUJY4Six-EH28YFoqtN4Rsx1bHFYx9FuPyUVRraHspU/edit?usp=sharing)
 
-## Local Setup
+
+* Clone the github repository to a directory on your local machine
+  (we suggest /usr/local/hss/GIT_CHECKOUT_HWserver, but this is not required)
+
+* In the top level of the checkout, you'll find the CONFIGURE.sh script.  Run this script.  (Options for customization will be available in future versions.)  NOTE: The CONFIGURE.sh script creates an INSTALL.sh script, in the same directory.
+
+* As root/sudo, run the INSTALL.sh script.
+
+
+## Local Setup  DEPRECATED
 _note: your class name and homework ids should not have underscores in them!_
 
 See [setup](https://github.com/JFrei86/HWserver/wiki/Setup) for a quickstart setup on your local machine.  Just make sure permissions are set correctly! 
