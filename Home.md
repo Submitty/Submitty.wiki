@@ -11,7 +11,7 @@ NOTE: We suggest /usr/local/hss/GIT_CHECKOUT_HWserver, but this is not required.
 
 4. In the top level of the checkout, you'll find the CONFIGURE.sh script.  Run this script. 
 
- ```./CONFIGURE.sh```
+ ./CONFIGURE.sh
 
  NOTE: Options for customization will be available in future versions.  
  NOTE: The CONFIGURE.sh script creates an INSTALL.sh script, in the same directory.
