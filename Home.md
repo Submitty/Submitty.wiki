@@ -14,7 +14,7 @@ Computer Science Labstaff is providing these documents to assist RCOS developmen
 
   _NOTE: Options for customization will be available in future versions.  The CONFIGURE.sh script creates an INSTALL.sh script, in the same directory._
 
-5. As root/sudo, run the INSTALL.sh script.  _NOTE: This is a version of the [bin/INSTALL_template.sh] (https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/INSTALL_template.sh) script, with the key variables filled in._
+5. As root/sudo, run the INSTALL.sh script.  _NOTE: This is a copy of the [bin/INSTALL_template.sh] (https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/INSTALL_template.sh) script, with the key variables filled in._
 
  ``` .INSTALL.sh ```
 
