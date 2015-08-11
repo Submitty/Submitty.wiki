@@ -39,9 +39,9 @@ Computer Science Labstaff is providing these documents to assist RCOS developmen
 
 2.  Now, as root/sudo, run this script to create a few courses.  For example:
 
-   ```sudo ./create_course.sh s15 csci1200 smithj csci1200_tas_www```
+   ```sudo ./create_course.sh s15 csci1200 smithj course_csci1200_tas_www```
 
-   This creates a course for the Spring 2015 semester, with course ID ```csci1200```, head instructor ```smithj``` and TA group ```csci1200_tas_www```.  _Note: The TA group contains the instructor, all of the TAs, and the special users ```hwphp``` and ```hwcron```._
+   This creates a course for the Spring 2015 semester, with course ID ```csci1200```, head instructor ```smithj``` and TA group ```course_csci1200_tas_www```.  _Note: The TA group contains the instructor, all of the TAs, and the special users ```hwphp``` and ```hwcron```._
 
 3.  You can confirm that a directory has been created and populated with initial files in the data directory.  For this example (if you chose the default data directory location) the directory files will be here:
 
