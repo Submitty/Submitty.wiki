@@ -22,7 +22,7 @@ Computer Science Labstaff is providing these documents to assist RCOS developmen
 
  ``` .INSTALL.sh clean ```
 
-6. If there are existing courses in the data directory, it's a good idea to re-install all courses and all assignments.  Note: This does not delete any previously submitted assignments.
+6. If there are existing courses in the data directory, it's a good idea to re-build all courses and all assignments.  Note: This does not delete any previously submitted assignments.
 
    _FIXME: FILLIN THIS INFORMATION_
 
