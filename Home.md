@@ -45,7 +45,7 @@ Computer Science Labstaff is providing these documents to assist RCOS developmen
 
 3.  You can confirm that a directory has been created and populated with initial files in the data directory.  For this example (if you chose the default data directory location) the directory files will be here:
 
-    ```/var/local/hss/courses/s15/csci1200/```
+  ```/var/local/hss/courses/s15/csci1200/ ```
 
 
 ## INSTRUCTOR: COURSE MANAGEMENT INSTRUCTIONS (NEW! SUMMER 2015)
