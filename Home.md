@@ -35,11 +35,9 @@ Computer Science Labstaff is providing these documents to assist RCOS developmen
 
  _NOTE: THIS IS A DRAFT OF INSTRUCTIONS ONLY!  SCRIPTS TO BE WRITTEN SOON_
 
-1. Go to the the data directory for HSS.  We'll assume you selected the default, ``` /var/local/hss ```.
+1. As root/sudo, run the ```./bin/create_course.sh``` script located in the top level installation directory (we'll assume you chose the default ```/usr/local/hss```) to create a few courses.  For example:
 
-2. As root/sudo, use the ./bin/add_new_course.sh script to create a few courses.  For example:
-
-   ``` sudo ./bin/add_new_course.sh s15 csci1200 smithj csci1200_tas ```
+   ```sudo ./bin/create_course.sh s15 csci1200 smithj csci1200 csci1200_tas_www```
 
    This creates a course for the Spring 2015 semester, with course ID ``` csci1200 ```, head instructor ``` smithj ``` and TA group ``` csci1200_tas ```.
 
