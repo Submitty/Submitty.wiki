@@ -35,11 +35,11 @@ Computer Science Labstaff is providing these documents to assist RCOS developmen
 
  _NOTE: THIS IS A DRAFT OF INSTRUCTIONS ONLY!  SCRIPTS TO BE WRITTEN SOON_
 
-1. As root/sudo, run the ```./bin/create_course.sh``` script located in the top level installation directory (we'll assume you chose the default ```/usr/local/hss```) to create a few courses.  For example:
+1. As root/sudo, run the [create_course.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/create_course.sh) located in the ```bin``` directory of the installation (```/usr/local/hss/bin/create_course``` by default) to create a few courses.  For example:
 
-   ```sudo ./bin/create_course.sh s15 csci1200 smithj csci1200 csci1200_tas_www```
+   ```sudo ./create_course.sh s15 csci1200 smithj csci1200_tas_www```
 
-   This creates a course for the Spring 2015 semester, with course ID ``` csci1200 ```, head instructor ``` smithj ``` and TA group ``` csci1200_tas ```.
+   This creates a course for the Spring 2015 semester, with course ID ```csci1200```, head instructor ```smithj``` and TA group ```csci1200_tas_www```.  _Note: The TA group contains the instructor, all of the TAs, and the special users ```hwphp``` and ```hwcron```._
 
 
 ## INSTRUCTOR: COURSE MANAGEMENT INSTRUCTIONS (NEW! SUMMER 2015)
