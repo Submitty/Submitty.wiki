@@ -40,7 +40,7 @@ Computer Science Labstaff is providing these documents to assist RCOS developmen
 
 3.  Add a line to this file, for example:
 
-     ```0,15,30,45  *  *   *   *     /usr/local/hss/bin/grade_students.sh /usr/local/hss /var/local/hss to_be_graded > /dev/null```
+     ```0,15,30,45  *  *   *   *     /usr/local/hss/bin/grade_students.sh to_be_graded > /dev/null```
 
     This line will start a background process as the hwcron user every 15 minutes running the [grade_students.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/grade_students.sh).  If there are no homeworks to grade, this process sleeps and re-awakes repeatedly, then terminates after approximately 16 minutes.  If its a busy submission night, multiple processes will run in parallel.
 
