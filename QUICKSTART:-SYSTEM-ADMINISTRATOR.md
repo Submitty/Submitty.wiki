@@ -18,15 +18,18 @@ Some Linux server experience will be helpful in utilizing this wiki.
 
  ``` ./CONFIGURE.sh ```
 
-  _NOTE: Options for customization of various paths, etc. will be available in future versions.  The CONFIGURE.sh script creates an INSTALL.sh script, in the same directory._
+   We suggest you browse this script to see the different key HSS system variables and the hard-coded default values.  The written documentation for this project may assume you are using these default directory paths and names for special users & groups.   _NOTE: Options for customization of these variables through this script will be available in future releases.  The CONFIGURE.sh script creates an INSTALL.sh script, in the same directory._
 
-5. As root/sudo, run the INSTALL.sh script.  _NOTE: This is a copy of the [bin/INSTALL_template.sh] (https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/INSTALL_template.sh) script, with the key variables filled in._
+
+5. As root/sudo, run the INSTALL.sh script.  _NOTE: This is a copy of the [bin/INSTALL_template.sh] (https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/INSTALL_template.sh) script, with the key HSS system variables filled in._
 
  ``` ./INSTALL.sh ```
 
   To first clean out any previous installation (code only, leaves data directory with all course and assignment configurations and all student submissions intact), run
 
  ``` ./INSTALL.sh clean ```
+
+  _NOTE: The ```INSTALL.sh`` script copies code from the repository to the appropriate locations on the system.  As necessary HSS system variables are replaced within these files.  After installation is complete, the git repository may be deleted (but we recommend you leave it around so system upgrades are incremental and fast!). 
 
 6. If there are existing courses in the data directory, it's a good idea to re-build all courses and all assignments.  Note: This does not delete any previously submitted assignments.
 
@@ -39,24 +42,26 @@ Some Linux server experience will be helpful in utilizing this wiki.
 
 ## ADMIN: CREATE THE CRON JOB
 
-1.  The system requires a background process that starts automatically and runs continuously, checking for new submissions and promptly grading them in chronological order.   This script must be run as the ```hwcron``` user.
+The system requires a background process that starts automatically and runs continuously, checking for new submissions and promptly grading them in chronological order.   This script must be run as the ```hwcron``` user.
 
-2.  As the ```hwcron``` user, open and edit that user's crontab file:
+1.  As the ```hwcron``` user, open and edit that user's crontab file:
 
     ```crontab -e```
 
-3.  Add a line to this file, for example:
+2.  Add a line to this file, for example:
 
      ```0,15,30,45  *  *   *   *     /usr/local/hss/bin/grade_students.sh to_be_graded > /dev/null```
 
-    This line will start a background process as the hwcron user every 15 minutes running the [grade_students.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/grade_students.sh).  If there are no homeworks to grade, this process sleeps and re-awakes repeatedly, then terminates after approximately 16 minutes.  If its a busy submission night, each process will run longer than 15 minutes and multiple processes will run in parallel.  Note that the ```grade_students.sh``` script checks for other processes and will terminate early if 
+    This line will start a background process as the hwcron user every 15 minutes running the [grade_students.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/grade_students.sh).  If there are no homeworks to grade, this process sleeps and re-awakens repeatedly, then terminates after approximately 16 minutes.  
 
-4.  Note that standard (non error) output of this script is discarded.  You will want to verify that the standard error output is logged or emailed to a responsible user, so problems can be properly addressed.
+     If it's a busy submission night, each process will run longer than 15 minutes and multiple processes will run in parallel.  Note that the ```grade_students.sh``` script checks for other processes and will terminate early if more than 5 are running simultaneously.   _FIXME:  These constants should be adjustable depending on the specs of the hardware._
+
+3.  Note that standard (non error) output of this script is discarded.  You will want to verify that the standard error output is logged and/or emailed to the appropriate admin/developer, so problems can be promptly addressed.
 
 
 ## ADMIN: COURSE CREATION INSTRUCTIONS 
 
-1. First, locate the [create_course.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/create_course.sh) in the ```bin``` directory of the installation (```/usr/local/hss/bin/create_course.sh``` by default).  _NOTE: This is a copy of the file in the repo with several key variables replaced by the installation script._
+1. First, locate the [create_course.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/create_course.sh) in the ```bin``` directory of the installation (```/usr/local/hss/bin/create_course.sh``` by default).  _NOTE: This is a copy of the file in the git repository with several key HSS system variables replaced during installation._
 
 2.  Now, as root/sudo, run this script to create a few courses.  For example:
 
