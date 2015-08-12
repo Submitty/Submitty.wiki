@@ -18,11 +18,16 @@
 
 ## INSTRUCTOR: TEST & DEBUG YOUR COURSE & ASSIGNMENT CONFIGURATIONS
 
-1.  Follow the student submitter instructions:
+1.  To manually test your course and assignment configurations, follow the student submitter instructions:
 
     [QUICKSTART: STUDENT HOMEWORK SUBMITTER](https://github.com/RCOS-Grading-Server/HWserver/wiki/QUICKSTART:-STUDENT-HOMEWORK-SUBMITTER)
 
-2.  You can confirm that the files were received by checking this directory: ```/var/local/hss/courses/f15/csci1200/submissions/__FILLIN_ASSIGNMENT_ID__/__FILLIN_USER_ID__/__FILLIN_VERSION__```.  In that directory you will also find a ```.submit.timestamp``` file.  This is the time of submission, not the time that automated grading started/finished._
+2.  You can confirm that the files were received by checking this directory: 
+
+    ```/var/local/hss/courses/f15/csci1200/submissions/ASSIGNMENT_ID/USER_ID/VERSION``` 
+
+    _NOTE: In that directory you will also find a ```.submit.timestamp``` file.  This is the time of submission, not the time that automated grading started/finished._
+
 
 3   You can inspect some behind the scenes details of the automated grading by looking in this directory:
 
