@@ -26,32 +26,34 @@
 
     ```/var/local/hss/courses/f15/csci1200/submissions/ASSIGNMENT_ID/USER_ID/VERSION ``` 
 
-    _NOTE: In that directory you will also find a ```.submit.timestamp``` file.  This is the time of submission, not the time that automated grading started/finished._
+    In addition to the submitted files, in that directory you will also find a ```.submit.timestamp``` file.  This is the time of submission, not the time that automated grading started/finished._
 
 
-3   You can inspect some behind the scenes details of the automated grading by looking in this directory:
+3.  You can inspect some behind the scenes details of the automated grading by looking in this directory:
 
-```/var/local/hss/courses/f15/csci1200/results/__FILLIN_ASSIGNMENT_ID__/__FILLIN_USER_ID__/__FILLIN_VERSION__```.  In that directory you will also find log files for the compilation, runner, and validations components of automated grading that are helpful in debugging assignment configurations.  See also  XXXXX (another page) for more details.
+    ```/var/local/hss/courses/f15/csci1200/results/ASSIGNMENT_ID/USER_ID/VERSION ```
+
+   In this directory you will find the ```.submit.grade``` summary of the automated grading results, and STDOUT, STDERR, execution logfiles for each test case.   You will also find log files for the compilation, runner, and validation components of automated grading that are helpful in debugging assignment configurations.  See also  XXXXX (another page) for more details.
 
 
 ## INSTRUCTOR: BATCH REGRADE PREVIOUSLY SUBMITTED ASSIGNMENTS
 
-1.  If you have made changes to the configuration for an assignment and want to reprocess your previous submissions, or an error in the assignment configuration was detected after students submitted homeworks, you can queue these previous submissions for regrading by using the [regrade.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/regrade.sh).
+If you have made changes to the configuration for an assignment and want to reprocess your previous submissions, or an error in the assignment configuration was detected after students submitted homeworks, you can queue these previous submissions for regrading by using the [regrade.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/regrade.sh).
 
-2.  For example, to regrade student smithj's 5th submission for hw02, run this command:
+1.  For example, to regrade student smithj's 5th submission for hw02, run this command:
 
     ```/usr/local/hss/bin/regrade.sh /var/local/hss/courses/f15/csci1200/submissions/hw02/smithj/5 to_be_graded```
 
-3.  Instead to regrade every version of student smithj's hw02, run this command:
+2.  Instead to regrade every version of student smithj's hw02, run this command:
 
     ```/usr/local/hss/bin/regrade.sh /var/local/hss/courses/f15/csci1200/submissions/hw02/smithj to_be_graded```
 
-4.  And to regrade all students submissions of hw02, run this command:
+3.  And to regrade all students submissions of hw02, run this command:
 
     ```/usr/local/hss/bin/regrade.sh /var/local/hss/courses/f15/csci1200/submissions/hw02 to_be_graded```
 
-5.  Note that if the number of submissions matching the specified pattern is greater than 50, the script will require interactive confirmation before queueing those homework submissions for reprocessing.
+4.  Note that if the number of submissions matching the specified pattern is greater than 50, the script will require interactive confirmation before queueing those homework submissions for reprocessing.
 
-6.  You may also want to use the [grading_done.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/grading_done.sh) to keep track of the progress in reprocessing a large set of submissions.
+5.  You may also want to use the [grading_done.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/grading_done.sh) to keep track of the progress in reprocessing a large set of submissions.
 
     ```/usr/local/hss/bin/grading_done.sh ```
