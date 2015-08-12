@@ -5,16 +5,20 @@ The Homework Submission Server system allow students to electronically submit pr
 
 # Developer / Contributer
 
-As a developer, you'll need to first setup the system (requires sudo/root access) either natively on a standalone machine or within a a virtual machine.
+As a developer, you'll need to setup the full system on your own computer.  You can do this either as a native install on a dedicated Ubuntu GNU/Linux computer or within a virtual machine on a computer you use for other purposes.  You will need sudo/root access to setup the system.
 
-1.  First, follow the instructions in the 
+1.  First, follow the instructions in the:
 
      [QUICKSTART: SYSTEM ADMINISTRATOR](https://github.com/RCOS-Grading-Server/HWserver/wiki/QUICKSTART:-SYSTEM-ADMINISTRATOR)
 
-2.  Then follow the instructions for each instructor to configure the course and configure and build the assignments.
+2.  Then, follow the instructions for each instructor to configure the course and configure and build the assignments:
 
     [QUICKSTART: INSTRUCTOR or COURSE MANAGER](https://github.com/RCOS-Grading-Server/HWserver/wiki/QUICKSTART:-INSTRUCTOR--or-COURSE-MANAGER)
 
-3.  To test the system, 
+3.  To test the system:
 
-4.  To contribute your changes back to this open-source project, follow these steps _FILLIN INSTRUCTIONS_.
+    _FILLIN INSTRUCTIONS_
+
+4.  To contribute your changes back to this open-source project, follow these steps:
+
+    _FILLIN INSTRUCTIONS_
