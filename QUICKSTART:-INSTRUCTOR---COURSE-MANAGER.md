@@ -1,0 +1,54 @@
+
+## INSTRUCTOR: COURSE MANAGEMENT INSTRUCTIONS 
+
+1. As the instructor user (``` smithj ``` in the above example), go to the top level directory for that course.  For example:
+
+  ``` cd /var/local/hss/courses/f15/csci1200/ ```
+
+2. In that directory, you'll a copy of the  [build_course.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/build_course.sh), named ```BUILD_csci1200.sh``` and containing customizations for your course.  Edit the file as needed and run this script.  _NOTE: Each time you add an assignment, you must add a line to this file._
+
+3. Each time you make changes to the ```BUILD_csci1200.sh``` file, you must run the script which copies the configuration and testing files to the different subdirectories (build, test_code, test_input, test_output, and config).  See XXX_SOME_OTHER_PAGE_XXX for more information on the course directory structure.
+
+3. Edit the config/class.json file for your course.  Each time you add an assignment, you will add an entry for that assignment.  Be sure to use the same id as in your BUILD_csci1200.sh script.  See also _FILL IN NAME OF PAGE_ documentation for more options on class configuration.
+
+
+## INSTRUCTOR: TEST & DEBUG YOUR COURSE & ASSIGNMENT CONFIGURATIONS
+
+1. Go to the URL for your submission site, for example:
+
+    ``` https://submit.cs.rpi.edu/index.php?semester=f15&course=csci1200 ```
+
+2. Enter your credentials
+
+3. Choose a homework, upload the files.  
+
+    _NOTE: You can confirm that the files were received by checking this directory: ```/var/local/hss/courses/f15/csci1200/submissions/__FILLIN_ASSIGNMENT_ID__/__FILLIN_USER_ID__/__FILLIN_VERSION__```.  In that directory you will also find a ```.submit.timestamp``` file.  This is the time of submission, not the time that automated grading started/finished._
+
+4. Wait for the results to appear on the webpage.  The page refreshes automatically every XX seconds.  (If it's a busy submission time or if the homework is computationally intensive this might take some time).
+
+    _NOTE: You can inspect some behind the scenes details of the automated grading by looking in this directory:
+
+```/var/local/hss/courses/f15/csci1200/results/__FILLIN_ASSIGNMENT_ID__/__FILLIN_USER_ID__/__FILLIN_VERSION__```.  In that directory you will also find log files for the compilation, runner, and validations components of automated grading that are helpful in debugging assignment configurations.  See also  XXXXX (another page) for more details.
+
+
+## INSTRUCTOR: BATCH REGRADE PREVIOUSLY SUBMITTED ASSIGNMENTS
+
+1.  If you have made changes to the configuration for an assignment and want to reprocess your previous submissions, or an error in the assignment configuration was detected after students submitted homeworks, you can queue these previous submissions for regrading by using the [regrade.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/regrade.sh).
+
+2.  For example, to regrade student smithj's 5th submission for hw02, run this command:
+
+    ```/usr/local/hss/bin/regrade.sh /var/local/hss/courses/f15/csci1200/submissions/hw02/smithj/5 to_be_graded```
+
+3.  Instead to regrade every version of student smithj's hw02, run this command:
+
+    ```/usr/local/hss/bin/regrade.sh /var/local/hss/courses/f15/csci1200/submissions/hw02/smithj to_be_graded```
+
+4.  And to regrade all students submissions of hw02, run this command:
+
+    ```/usr/local/hss/bin/regrade.sh /var/local/hss/courses/f15/csci1200/submissions/hw02 to_be_graded```
+
+5.  Note that if the number of submissions matching the specified pattern is greater than 50, the script will require interactive confirmation before queueing those homework submissions for reprocessing.
+
+6.  You may also want to use the [grading_done.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/grading_done.sh) to keep track of the progress in reprocessing a large set of submissions.
+
+    ```/usr/local/hss/bin/grading_done.sh ```
