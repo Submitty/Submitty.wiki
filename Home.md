@@ -30,48 +30,54 @@ Computer Science Labstaff is providing these documents to assist RCOS developmen
 
    _FIXME: FILLIN THIS INFORMATION_
 
+## ADMIN: CREATE THE CRON JOB
+
+1.  The system requires a background process that starts automatically and runs continuously, checking for new submissions and promptly grading them in chronological order.   This script must be run as the ```hwcron``` user.
+
+2.  As the ```hwcron``` user, open and edit that user's crontab file:
+
+    ```crontab -e```
+
+3.  Add a line to this file, for example:
+
+     ```0,15,30,45  *  *   *   *     /usr/local/hss/bin/grade_students.sh /usr/local/hss /var/local/hss to_be_graded > /dev/null```
+
+    This line will start a background process as the hwcron user every 15 minutes running the [grade_students.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/grade_students.sh).  If there are no homeworks to grade, this process sleeps and re-awakes repeatedly, then terminates after approximately 16 minutes.  If its a busy submission night, multiple processes will run in parallel.
+
+4.  Note that standard (non error) output of this script is discarded.  You will want to verify that the standard error output is logged or emailed to a responsible user, so problems can be properly addressed.
+
 
 ## ADMIN: COURSE CREATION INSTRUCTIONS (NEW! SUMMER 2015)
 
- _NOTE: THIS IS A DRAFT OF INSTRUCTIONS ONLY!  SCRIPTS TO BE WRITTEN SOON_
-
-1. First, locate the [create_course.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/create_course.sh) in the ```bin``` directory of the installation (```/usr/local/hss/bin/create_course``` by default).
+1. First, locate the [create_course.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/create_course.sh) in the ```bin``` directory of the installation (```/usr/local/hss/bin/create_course.sh``` by default).  _NOTE: This is a copy of the file in the repo with several key variables replaced by the installation script._
 
 2.  Now, as root/sudo, run this script to create a few courses.  For example:
 
-   ```sudo ./create_course.sh s15 csci1200 smithj course_csci1200_tas_www```
+   ```sudo ./create_course.sh f15 csci1200 smithj course_csci1200_tas_www```
 
-   This creates a course for the Spring 2015 semester, with course ID ```csci1200```, head instructor ```smithj``` and TA group ```course_csci1200_tas_www```.  _Note: The TA group contains the instructor, all of the TAs, and the special users ```hwphp``` and ```hwcron```._
+   This creates a course for the Fall 2015 semester, with course ID ```csci1200```, head instructor ```smithj``` and TA group ```course_csci1200_tas_www```.  _Note: The TA group must contain the head instructor, any other instructors or head TAs who will help with configuration or builds of the homework, and the special users ```hwphp``` and ```hwcron```._
 
 3.  You can confirm that a directory has been created and populated with initial files in the data directory.  For this example (if you chose the default data directory location) the directory files will be here:
 
-  ```/var/local/hss/courses/s15/csci1200/ ```
+  ```/var/local/hss/courses/f15/csci1200/ ```
 
 
 ## INSTRUCTOR: COURSE MANAGEMENT INSTRUCTIONS (NEW! SUMMER 2015)
 
-1. As the instructor user (``` smithj ``` in this example), go to the top level directory for that course.  For example:
+1. As the instructor user (``` smithj ``` in the above example), go to the top level directory for that course.  For example:
 
-  ``` cd /var/local/hss/courses/s15/csci1200/ ```
+  ``` cd /var/local/hss/courses/f15/csci1200/ ```
 
-2. In that directory, you'll a copy of the INSTALL_course.sh script, named INSTALL_csci1200.sh and containing customizations for your course.  Edit the file as needed and run this script.  Each time you add an assignment, you will add a line to this file.
+2. In that directory, you'll a copy of the  [build_course.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/build_course.sh), named ```BUILD_csci1200.sh``` and containing customizations for your course.  Edit the file as needed and run this script.  _NOTE: Each time you add an assignment, you must add a line to this file._
 
-  ``` INSTALL_csci1200.sh ```
+3. Each time you make changes to the ```BUILD_csci1200.sh``` file, you must run the script which copies the configuration and testing files to the different subdirectories (build, test_code, test_input, test_output, and config).  See XXX_SOME_OTHER_PAGE_XXX for more information on the course directory structure.
 
-3. Edit the config/class.json file for your course.  Each time you add an assignment, you will add an entry for that assignment.  Be sure to use the same names as in your INSTALL_csci1200.sh script.  See also _FILL IN NAME OF PAGE_ documentation for details.
-
-
-### Adding new assignment
-To add a new assignment, put it in _"$YourClass/code/hwconfig/$hwID"_, the test inputs into _"$YourClass/code/hwconfig/$hwID/test_input"_, and the test outputs into _"$YourClass/code/hwconfig/$hwID/test_output"_ and then run ```make all move CONFIG=$hwID```
-
-Make sure to also add an entry to _"csci1200/config/class.json"_
+3. Edit the config/class.json file for your course.  Each time you add an assignment, you will add an entry for that assignment.  Be sure to use the same id as in your BUILD_csci1200.sh script.  See also _FILL IN NAME OF PAGE_ documentation for more options on class configuration.
 
 ### Grading
 Submissions go to _"$YourClass/submissions/$hwID/$username/$SubmisionNumber"_
 Grades and outputs go to _"$YourClass/results/$hwID/$username/$SubmisionNumber"_
 
-#### Autograder
-To start the automatic grader, type (where bindir is the parent directory) ```sudo bindir/gradingcode/bashScript/grade_students.sh bindir to_be_graded```
 
 #### Re-grade
 Just run ```touch to_be_graded/$YourClass__$hwID__$username__$SubmisionNumber```
