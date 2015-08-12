@@ -1,11 +1,13 @@
 
 ## INSTRUCTOR: COURSE MANAGEMENT INSTRUCTIONS 
 
-1. As the instructor user for a specific course, go to the top level directory for that course.  For example:
+1. Login to the homework server.  _NOTE:  If you are a developer/admin, you will need to switch user to the instructor user for that specific course, e.g.:  ```sudo su smithj```
+
+2.  Go to the top level directory for that course.  For example:
 
   ``` cd /var/local/hss/courses/f15/csci1200/ ```
 
-2. In that directory, you'll a copy of the  [build_course.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/build_course.sh), named ```BUILD_csci1200.sh``` containing customizations for your course.  The configuration starts with a few sample courses from the repository.  
+3. In that directory, you'll a copy of the  [build_course.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/build_course.sh), named ```BUILD_csci1200.sh``` containing customizations for your course.  The configuration starts with a few sample courses from the repository.  
 
     Edit the file if desired and then run this script.  _NOTE: Each time you add an assignment, you will add a  ```build_homework``` command line to this file._
 
@@ -15,7 +17,7 @@
 
    NOTE:  The script copies your homework configuration and testing files to the different subdirectories (build, test_code, test_input, test_output, and config), and compiles the ```config.h``` file with the core grading code located in [/usr/local/hss/src/grading/](https://github.com/RCOS-Grading-Server/HWserver/tree/master/grading) to produce executables that will be used for grading each submission.  See XXX_SOME_OTHER_PAGE_XXX for more information on the course directory structure.
 
-3.  Edit the ```config/class.json``` file for your course.  Each time you add an assignment, you will add an entry for that assignment.  Be sure to use the same id as in your BUILD_csci1200.sh script.  See also _FILL IN NAME OF PAGE_ documentation for more options on class configuration.  FIXME:  We should automate the generation of this file...
+4.  Edit the ```config/class.json``` file for your course.  Each time you add an assignment, you will add an entry for that assignment.  Be sure to use the same id as in your BUILD_csci1200.sh script.  See also _FILL IN NAME OF PAGE_ documentation for more options on class configuration.  FIXME:  We should automate the generation of this file...
 
 
 ## INSTRUCTOR: TEST & DEBUG YOUR COURSE & ASSIGNMENT CONFIGURATIONS
