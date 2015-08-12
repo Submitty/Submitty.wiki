@@ -2,8 +2,9 @@
 
 1.  What is the Homework Submission Server URL for your course?  (Your instructor should provide this information.)  Load this URL in your favorite web browser.
 
-2.  Have your credentials ready.  (Again, your instructor should provide this information.)  If you have trouble authenticating/accessing the page, double check the URL and your username and password, and contact the instructor, TA, or system administrator as appropriate.
+_NOTE:  For the standalone virtual machine installation using the default configuration, the URL is XXXXXXXX._
 
+2.  Have your credentials ready.  (Again, your instructor should provide this information.)  If you have trouble authenticating/accessing the page, double check the URL and your username and password, and contact the instructor, TA, or system administrator as appropriate.
 
 ## Uploading a new submission
 
