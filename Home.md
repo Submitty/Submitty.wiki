@@ -114,7 +114,8 @@ Computer Science Labstaff is providing these documents to assist RCOS developmen
 
 6.  You may also want to use the [grading_done.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/grading_done.sh) to keep track of the progress in reprocessing a large set of submissions.
 
-    ```/usr/local/hss/bin/grading_done.sh```
+    ```/usr/local/hss/bin/grading_done.sh ```
+
 
 
 
