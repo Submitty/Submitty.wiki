@@ -13,8 +13,18 @@
      * directly accept a single file or a zip file contain one or more files / subdirectories, or 
      * submission via SVN version control
 
+    Prepare your files for submission.
+
+    _NOTE:  Some of the sample assignment configurations provided with this repository include sample submissions.  Look in this directory:
+[HSS_INSTALL_DIRECTORY/sample_files/sample_submissions](https://github.com/RCOS-Grading-Server/HWserver/tree/master/sample_files/sample_submissions)_
+
 2.  Use the pulldown menu at the top of the page to select the homework you would like to submit. 
 
+3.  (If your course is configured to directly accept the files -- NOT SVN) select the individual file or zip file in the browser.
+
+4.  Press Submit.
+
+5.  Wait patiently for your assignment to be graded.  The page will automatically refresh when grading is complete.  If the assignment is computationally intensive or if it is a busy submission time and your classmates are also using the server you may need to wait longer.
 
 ## Reviewing Previous Submissions
 
