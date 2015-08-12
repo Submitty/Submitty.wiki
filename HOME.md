@@ -12,7 +12,7 @@ As a developer, you'll need to first setup the system (requires sudo/root access
 
 1.  First, follow the instructions in the 
 
-     [ADMIN: SETUP/INSTALLATION INSTRUCTIONS](https://github.com/RCOS-Grading-Server/HWserver/wiki/QUICKSTART:-SYSTEM-ADMINISTRATOR)
+     [QUICKSTART: SYSTEM ADMINISTRATOR](https://github.com/RCOS-Grading-Server/HWserver/wiki/QUICKSTART:-SYSTEM-ADMINISTRATOR)
 
 2.  Then follow the instructions for each instructor to configure the course and configure and build the assignments.
 
