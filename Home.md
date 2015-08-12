@@ -1,4 +1,4 @@
-## ADMIN: SETUP/INSTALLATION INSTRUCTIONS (NEW! SUMMER 2015)
+## ADMIN: SETUP/INSTALLATION INSTRUCTIONS
 Computer Science Labstaff is providing these documents to assist RCOS development efforts.  This documentation is _in progress_.   The first two links are locked to read-only as a preventative measure against Internet vandalism.  Please contact labstaff over any questions/feedback.
 
 1. [VM Setup](https://docs.google.com/document/d/198CYDic6g3Wxofnr67toRETvSrSXXyePbWjxWEc_Qeo/edit?usp=sharing)
@@ -47,7 +47,7 @@ Computer Science Labstaff is providing these documents to assist RCOS developmen
 4.  Note that standard (non error) output of this script is discarded.  You will want to verify that the standard error output is logged or emailed to a responsible user, so problems can be properly addressed.
 
 
-## ADMIN: COURSE CREATION INSTRUCTIONS (NEW! SUMMER 2015)
+## ADMIN: COURSE CREATION INSTRUCTIONS 
 
 1. First, locate the [create_course.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/create_course.sh) in the ```bin``` directory of the installation (```/usr/local/hss/bin/create_course.sh``` by default).  _NOTE: This is a copy of the file in the repo with several key variables replaced by the installation script._
 
@@ -62,7 +62,7 @@ Computer Science Labstaff is providing these documents to assist RCOS developmen
   ```/var/local/hss/courses/f15/csci1200/ ```
 
 
-## INSTRUCTOR: COURSE MANAGEMENT INSTRUCTIONS (NEW! SUMMER 2015)
+## INSTRUCTOR: COURSE MANAGEMENT INSTRUCTIONS 
 
 1. As the instructor user (``` smithj ``` in the above example), go to the top level directory for that course.  For example:
 
@@ -74,38 +74,47 @@ Computer Science Labstaff is providing these documents to assist RCOS developmen
 
 3. Edit the config/class.json file for your course.  Each time you add an assignment, you will add an entry for that assignment.  Be sure to use the same id as in your BUILD_csci1200.sh script.  See also _FILL IN NAME OF PAGE_ documentation for more options on class configuration.
 
-### Grading
-Submissions go to _"$YourClass/submissions/$hwID/$username/$SubmisionNumber"_
-Grades and outputs go to _"$YourClass/results/$hwID/$username/$SubmisionNumber"_
+
+## INSTRUCTOR: TEST & DEBUG YOUR COURSE & ASSIGNMENT CONFIGURATIONS
+
+1. Go to the URL for your submission site, for example:
+
+    ```https://submit.cs.rpi.edu/index.php?semester=f15&course=csci1200```
+
+2. Enter your credentials
+
+3. Choose a homework, upload the files.  
+
+    _NOTE: You can confirm that the files were received by checking this directory: ```/var/local/hss/courses/f15/csci1200/submissions/__FILLIN_ASSIGNMENT_ID__/__FILLIN_USER_ID__/__FILLIN_VERSION__```.  In that directory you will also find a ```.submit.timestamp``` file.  This is the time of submission, not the time that automated grading started/finished._
+
+4. Wait for the results to appear on the webpage.  The page refreshes automatically every XX seconds.  (If it's a busy submission time or if the homework is computationally intensive this might take some time).
+
+    _NOTE: You can inspect some behind the scenes details of the automated grading by looking in this directory:
+
+```/var/local/hss/courses/f15/csci1200/results/__FILLIN_ASSIGNMENT_ID__/__FILLIN_USER_ID__/__FILLIN_VERSION__```.  In that directory you will also find log files for the compilation, runner, and validations components of automated grading that are helpful in debugging assignment configurations.  See also  XXXXX (another page) for more details.
 
 
-#### Re-grade
-Just run ```touch to_be_graded/$YourClass__$hwID__$username__$SubmisionNumber```
+## INSTRUCTOR: BATCH REGRADE PREVIOUSLY SUBMITTED ASSIGNMENTS
+
+1.  If you have made changes to the configuration for an assignment and want to reprocess your previous submissions, or an error in the assignment configuration was detected after students submitted homeworks, you can queue these previous submissions for regrading by using the [regrade.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/regrade.sh).
+
+2.  For example, to regrade student smithj's 5th submission for hw02, run this command:
+
+    ```/usr/local/hss/bin/regrade.sh /var/local/hss/courses/f15/csci1200/submissions/hw02/smithj/5 to_be_graded```
+
+3.  Instead to regrade every version of student smithj's hw02, run this command:
+
+    ```/usr/local/hss/bin/regrade.sh /var/local/hss/courses/f15/csci1200/submissions/hw02/smithj to_be_graded```
+
+4.  And to regrade all students submissions of hw02, run this command:
+
+    ```/usr/local/hss/bin/regrade.sh /var/local/hss/courses/f15/csci1200/submissions/hw02 to_be_graded```
+
+5.  Note that if the number of submissions matching the specified pattern is greater than 50, the script will require interactive confirmation before queueing those homework submissions for reprocessing.
+
+6.  You may also want to use the [grading_done.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/grading_done.sh) to keep track of the progress in reprocessing a large set of submissions.
+
+    ```/usr/local/hss/bin/grading_done.sh```
 
 
 
-## Modules
-### Myers Difference
-### Simple Difference
-A naive comparison between student and instructor output. Since this does a per character comparision, insertions or deletions will cause a shift in the indices being compared, so errors in the beginning will propagate and cause the entire output to be wrong. While useful for quick small output, not recommended for large bodies of text unless instructor desires to be strict on formatting of expected output.
-See [Naive Difference](https://github.com/JFrei86/HWserver/wiki/Naive-Difference)
-### Token Searching
-### Cleaning Text
-Used for formatting raw output from students and converting the format for various other modules. This module is a dependency for a majority of the modules in this library and will be required for creating custom grading modules. See the link below:
-See [Cleaning Text](https://github.com/JFrei86/HWserver/wiki/Cleaning-Text)
-### Text Masking
-### Custom Modules
-## Validation
-## Runner
-## Test Cases
-### Format
-### Filename Fields
-### Command
-### Checks
-## Site
-### Diff Viewer
-The diff viewer is used to display the difference between a student's solution and an instructor's solution on a webpage.
-
-It does this by taking in the student's answer, the instructor's answer, and a file describing the line and character differences (see [difference.json](difference-file)).
-
-See [diff viewer](diff-viewer)
