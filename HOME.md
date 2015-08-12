@@ -15,10 +15,22 @@ As a developer, you'll need to setup the full system on your own computer.  You 
 
     [QUICKSTART: INSTRUCTOR or COURSE MANAGER](https://github.com/RCOS-Grading-Server/HWserver/wiki/QUICKSTART:-INSTRUCTOR--or-COURSE-MANAGER)
 
-3.  To test the system:
+3.  To see how things work, or manually test the system:
+
+    [QUICKSTART: STUDENT SUBMITTER](https://github.com/RCOS-Grading-Server/HWserver/wiki/QUICKSTART:-STUDENT-HOMEWORK-SUBMITTER)
+
+    [QUICKSTART: GRADUATE TA](https://github.com/RCOS-Grading-Server/HWserver/wiki/QUICKSTART:-GRADUATE-TA)
+
+4.  Find a bug fix or new feature you would like to work on.  Check out the 
+
+    [ISSUES list](https://github.com/RCOS-Grading-Server/HWserver/issues)
+
+5.  After making a change to the code, you'll need to repeat some or all of the configuration, installation, and course/assignment configuration & build instructions above (as needed).   
+
+6.  After some manual testing to confirm that your change is working, run the full test suite:
 
     _FILLIN INSTRUCTIONS_
 
-4.  To contribute your changes back to this open-source project, follow these steps:
+7.  To contribute your changes back to this open-source project, follow these steps:
 
     _FILLIN INSTRUCTIONS_
