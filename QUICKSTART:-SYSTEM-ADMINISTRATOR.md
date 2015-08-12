@@ -1,3 +1,6 @@
+Labstaff intends to provide as thorough of explanation as possible, but some modicum of Linux server experience will be very helpful in utilizing this wiki.  **Homework Submission Server is currently supported by Labstaff _only_ on Ubuntu 14.04 (Trusty Tahr) Server**.  It may be possible to run HSS on other Linux distributions, but Labstaff cannot provide assistance.  HSS is not intended to run on Macintosh OS X.
+
+
 ## ADMIN: SETUP/INSTALLATION INSTRUCTIONS
 Computer Science Labstaff is providing these documents to assist RCOS development efforts.  This documentation is _in progress_.   The first two links are locked to read-only as a preventative measure against Internet vandalism.  Please contact labstaff over any questions/feedback.
 
