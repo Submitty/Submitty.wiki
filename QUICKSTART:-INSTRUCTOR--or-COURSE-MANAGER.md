@@ -7,7 +7,7 @@
 
   ``` cd /var/local/hss/courses/f15/csci1200/ ```
 
-3. In that directory, you'll a copy of the  [build_course.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/build_course.sh), named ```BUILD_csci1200.sh``` containing customizations for your course.  The configuration starts with a few sample courses from the repository.  
+3. In that directory, you'll find a copy of the  [build_course.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/build_course.sh), named ```BUILD_csci1200.sh``` containing customizations for your course.  The configuration starts with a few sample courses from the repository.  
 
     Edit the file if desired and then run this script.  _NOTE: Each time you add an assignment, you will add a  ```build_homework``` command line to this file._
 
