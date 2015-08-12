@@ -74,5 +74,10 @@ The system requires a background process that starts automatically and runs cont
   ```/var/local/hss/courses/f15/csci1200/ ```
 
 
+## BACKUPS
+
+On the production server it is important to backup the data directory regularly.  We suggest...
+
+_ FIXME:  FILLIN INSTRUCTIONS FOR BACKUP _
 
 
