@@ -1,7 +1,7 @@
 
 ## INSTRUCTOR: COURSE MANAGEMENT INSTRUCTIONS 
 
-1. Login to the homework server.  _NOTE:  If you are a developer/admin, you will need to switch user to the instructor user for that specific course, e.g.:  ```sudo su smithj```
+1. Login to the homework server.  _NOTE:  If you are a developer/admin, you will need to switch user to the instructor user for that specific course, e.g.:  ```sudo su smithj```_
 
 2.  Go to the top level directory for that course.  For example:
 
