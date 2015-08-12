@@ -24,7 +24,7 @@
 
 2.  You can confirm that the files were received by checking this directory: 
 
-    ```/var/local/hss/courses/f15/csci1200/submissions/ASSIGNMENT_ID/USER_ID/VERSION``` 
+    ```/var/local/hss/courses/f15/csci1200/submissions/ASSIGNMENT_ID/USER_ID/VERSION ``` 
 
     _NOTE: In that directory you will also find a ```.submit.timestamp``` file.  This is the time of submission, not the time that automated grading started/finished._
 
