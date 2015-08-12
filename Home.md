@@ -16,11 +16,11 @@ Computer Science Labstaff is providing these documents to assist RCOS developmen
 
 5. As root/sudo, run the INSTALL.sh script.  _NOTE: This is a copy of the [bin/INSTALL_template.sh] (https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/INSTALL_template.sh) script, with the key variables filled in._
 
- ``` .INSTALL.sh ```
+ ``` ./INSTALL.sh ```
 
   To first clean out any previous installation (code only, leaves data directory intact), run
 
- ``` .INSTALL.sh clean ```
+ ``` ./INSTALL.sh clean ```
 
 6. If there are existing courses in the data directory, it's a good idea to re-build all courses and all assignments.  Note: This does not delete any previously submitted assignments.
 
