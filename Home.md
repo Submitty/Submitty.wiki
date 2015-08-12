@@ -79,7 +79,7 @@ Computer Science Labstaff is providing these documents to assist RCOS developmen
 
 1. Go to the URL for your submission site, for example:
 
-    ```https://submit.cs.rpi.edu/index.php?semester=f15&course=csci1200```
+    ``` https://submit.cs.rpi.edu/index.php?semester=f15&course=csci1200 ```
 
 2. Enter your credentials
 
