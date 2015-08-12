@@ -44,7 +44,11 @@ Some Linux server experience will be helpful in utilizing this wiki.
 
 The system requires a background process that starts automatically and runs continuously, checking for new submissions and promptly grading them in chronological order.   This script must be run as the ```hwcron``` user.
 
-1.  As the ```hwcron``` user, open and edit that user's crontab file:
+1.  Switch to the ```hwcron`` user.  
+
+    ```sudo su hwcron ```
+
+2.  Next, open and edit the ```hwcron``` user's crontab file:
 
     ```crontab -e```
 
