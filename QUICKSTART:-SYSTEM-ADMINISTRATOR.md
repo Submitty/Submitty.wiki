@@ -1,27 +1,30 @@
-Labstaff intends to provide as thorough of explanation as possible, but some modicum of Linux server experience will be very helpful in utilizing this wiki.  **Homework Submission Server is currently supported by Labstaff _only_ on Ubuntu 14.04 (Trusty Tahr) Server**.  It may be possible to run HSS on other Linux distributions, but Labstaff cannot provide assistance.  HSS is not intended to run on Macintosh OS X.
-
-
 ## ADMIN: SETUP/INSTALLATION INSTRUCTIONS
-Computer Science Labstaff is providing these documents to assist RCOS development efforts.  This documentation is _in progress_.   The first two links are locked to read-only as a preventative measure against Internet vandalism.  Please contact labstaff over any questions/feedback.
 
-1. [VM Setup](https://docs.google.com/document/d/198CYDic6g3Wxofnr67toRETvSrSXXyePbWjxWEc_Qeo/edit?usp=sharing)
+The Homework Submission Server is currently supported _only_ on Ubuntu 14.04 (Trusty Tahr) Server.
+Some Linux server experience will be helpful in utilizing this wiki. 
+
+1. [Virtual Machine (VM) Setup](https://docs.google.com/document/d/198CYDic6g3Wxofnr67toRETvSrSXXyePbWjxWEc_Qeo/edit?usp=sharing)
+
+   _NOTE: This documentation is in progress by Labstaff.  It is currently read-only, but when the initial version is complete, maintenance of this document will be handed off to the authorized developers of this repository.  Contact labstaff AT cs.rpi.edu with questions/feedback on this document._
 
 2. [Server Install](https://docs.google.com/document/d/1IUJY4Six-EH28YFoqtN4Rsx1bHFYx9FuPyUVRraHspU/edit?usp=sharing)
 
-3. Clone the github repository to a directory on your local machine.  Checkout the desired branch/commit.
+   _NOTE: This documentation is in progress by Labstaff.  It is currently read-only, but when the initial version is complete, maintenance of this document will be handed off to the authorized developers of this repository.  Contact labstaff AT cs.rpi.edu with questions/feedback on this document._
+
+3. Clone the [GitHub HSS repository](https://github.com/RCOS-Grading-Server/HWserver) to a directory on your local machine.  Checkout the desired branch/commit.
   _NOTE: We suggest ``` /usr/local/hss/GIT_CHECKOUT_HWserver ```, but this is not required._
 
 4. In the top level of the checkout, you'll find the [CONFIGURE.sh] (https://github.com/RCOS-Grading-Server/HWserver/blob/master/CONFIGURE.sh) script.  Run this script. 
 
  ``` ./CONFIGURE.sh ```
 
-  _NOTE: Options for customization will be available in future versions.  The CONFIGURE.sh script creates an INSTALL.sh script, in the same directory._
+  _NOTE: Options for customization of various paths, etc. will be available in future versions.  The CONFIGURE.sh script creates an INSTALL.sh script, in the same directory._
 
 5. As root/sudo, run the INSTALL.sh script.  _NOTE: This is a copy of the [bin/INSTALL_template.sh] (https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/INSTALL_template.sh) script, with the key variables filled in._
 
  ``` ./INSTALL.sh ```
 
-  To first clean out any previous installation (code only, leaves data directory intact), run
+  To first clean out any previous installation (code only, leaves data directory with all course and assignment configurations and all student submissions intact), run
 
  ``` ./INSTALL.sh clean ```
 
@@ -29,9 +32,10 @@ Computer Science Labstaff is providing these documents to assist RCOS developmen
 
    _FIXME: FILLIN THIS INFORMATION_
 
-7.  And let the instructor's know in case they need to regrade any previously submitted assignments.
+7.  And let the instructors know and the system updates in case they need to regrade any previously submitted assignments or want to use new features for future homeworks.
 
    _FIXME: FILLIN THIS INFORMATION_
+
 
 ## ADMIN: CREATE THE CRON JOB
 
@@ -45,7 +49,7 @@ Computer Science Labstaff is providing these documents to assist RCOS developmen
 
      ```0,15,30,45  *  *   *   *     /usr/local/hss/bin/grade_students.sh to_be_graded > /dev/null```
 
-    This line will start a background process as the hwcron user every 15 minutes running the [grade_students.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/grade_students.sh).  If there are no homeworks to grade, this process sleeps and re-awakes repeatedly, then terminates after approximately 16 minutes.  If its a busy submission night, multiple processes will run in parallel.
+    This line will start a background process as the hwcron user every 15 minutes running the [grade_students.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/grade_students.sh).  If there are no homeworks to grade, this process sleeps and re-awakes repeatedly, then terminates after approximately 16 minutes.  If its a busy submission night, each process will run longer than 15 minutes and multiple processes will run in parallel.  Note that the ```grade_students.sh``` script checks for other processes and will terminate early if 
 
 4.  Note that standard (non error) output of this script is discarded.  You will want to verify that the standard error output is logged or emailed to a responsible user, so problems can be properly addressed.
 
