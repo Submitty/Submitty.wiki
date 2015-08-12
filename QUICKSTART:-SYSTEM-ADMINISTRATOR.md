@@ -29,7 +29,7 @@ Some Linux server experience will be helpful in utilizing this wiki.
 
  ``` ./INSTALL.sh clean ```
 
-  _NOTE: The ```INSTALL.sh`` script copies code from the repository to the appropriate locations on the system.  As necessary HSS system variables are replaced within these files.  After installation is complete, the git repository may be deleted (but we recommend you leave it around so system upgrades are incremental and fast!). 
+  _NOTE: The ```INSTALL.sh``` script copies code from the repository to the appropriate locations on the system.  As necessary HSS system variables are replaced within these files.  After installation is complete, the git repository may be deleted (but we recommend you leave it around so system upgrades are incremental and fast!). 
 
 6. If there are existing courses in the data directory, it's a good idea to re-build all courses and all assignments.  Note: This does not delete any previously submitted assignments.
 
@@ -78,10 +78,10 @@ The system requires a background process that starts automatically and runs cont
   ```/var/local/hss/courses/f15/csci1200/ ```
 
 
-## BACKUPS
+## ADMIN: SCHEDULE BACKUPS
 
 On the production server it is important to backup the data directory regularly.  We suggest...
 
-_ FIXME:  FILLIN INSTRUCTIONS FOR BACKUP _
+   _FIXME:  FILLIN INSTRUCTIONS FOR BACKUP_
 
 
