@@ -35,11 +35,19 @@ Some Linux server experience will be helpful in utilizing this wiki.
 
 8. Edit /root/bin/gen.middle to make sure $dir is set correctly, the AuthName reflects what you use, and that the "require group" line has the right group name for your course.  
 
-9. If there are existing courses in the data directory, it's a good idea to re-build all courses and all assignments.  Note: This does not delete any previously submitted assignments.
+9. copy Docs/sample_apache_config to /etc/apache2/sites-available/submit-ssl.conf  and update the ip address for the VirtualHost, ServerAdmin, ServerName, DocumentRoot, paths, and SSL key locations as needed.
+  
+10. Test apache config with:  
+apache2ctl -t  
+
+11. If everything looks ok, restart apache with:  
+service apache restart
+
+12. If there are existing courses in the data directory, it's a good idea to re-build all courses and all assignments.  Note: This does not delete any previously submitted assignments.
 
    _FIXME: FILLIN THIS INFORMATION_
 
-10.  And let the instructors know and the system updates in case they need to regrade any previously submitted assignments or want to use new features for future homeworks.
+13.  And let the instructors know and the system updates in case they need to regrade any previously submitted assignments or want to use new features for future homeworks.
 
    _FIXME: FILLIN THIS INFORMATION_
 
