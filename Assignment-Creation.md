@@ -1,8 +1,51 @@
-# Assigment Creation
-1. Populate a config.h file with the values defined in the example found in this repository
-2. Move the Sample_Files/Sample_CMakeLists.txt to the same directory:
-3. Calling the make file:  
-<code>CXX=/usr/bin/clang++ cmake . && make -j 2</code>
+# Course Management: Assignment Configuration Details
+
+Please first read:
+[QUICKSTART: INSTRUCTOR or COURSE MANAGER]
+(https://github.com/RCOS-Grading-Server/HWserver/wiki/QUICKSTART:-INSTRUCTOR--or-COURSE-MANAGER)
+
+## Assignment Configuration Repository
+
+1. To allow backups and re-use of assignment configurations, we strongly recommend that assignment configurations be prepared in a separate directory/repository.  Sample assignments are available in the 
+[sample_files/sample_assignment_config](https://github.com/RCOS-Grading-Server/HWserver/tree/master/sample_files/sample_assignment_config) directory.  
+
+2. Your assignment configuration may contain solution output or other data that should not be publicly available to students.  We recommend that you establish a private repository that may be shared with other instructors of the same course in future terms.
+
+## Configuration Directory & Files
+
+```
+csci_1200_hw01
+├── config.h
+├── test_input
+│   └── input_1.txt
+│   └── input_2.txt
+│   └── input_3.txt
+├── test_output
+│   └── output_1.txt
+│   └── output_2.txt
+│   └── output_3.txt
+├── test_code
+│   └── instructor_code_1.cpp
+│   └── instructor_code.h
+```
+
+1. Each assignment configuration will have a top level directory with a ```config.h``` file.  The master config.h file is provided here  _FIXME: insert link_  or you can copy this file from an existing assignment with similar testing and grading needs.
+
+_FILLIN: more details_
+
+2.  If the assignment relies on code provided by the instructor, create a ```test_code``` directory and place the necessary files (and any necessary directory structure) in this directory.  
+
+The system creates a temporary directory for compilation, copies the students files to this location, and then copies any files/directories from the ```test_code``` directory (thus instructors files will overwrite student files of the same name).  
+
+After compilation is completed, only the executable files are copied to the temporary directory for running/testing the code.
+
+3.  If running/testing the assignment requires input (text or similar) files, place them in a ```test_input``` directory.  After compilation is completed, these files will be copied into the temporary run/test directory.
+
+4.  If validation/grading the assignment requires output (text or similar) files, place them in a ```test_output``` directory.  After all tests have been run, these files will be copied into the temporary run/test directory.  
+
+5.  Add a line to the courses
+
+## Directory Structure
 
 The Directory structure for the instructor source and this repository in relation to csci1200 is shown below.
 ```
