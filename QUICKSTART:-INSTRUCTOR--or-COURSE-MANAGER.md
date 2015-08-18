@@ -15,7 +15,10 @@
 
    ```./BUILD_csci1200.sh ```
 
-   NOTE:  The script copies your homework configuration and testing files to the different subdirectories (build, test_code, test_input, test_output, and config), and compiles the ```config.h``` file with the core grading code located in [/usr/local/hss/src/grading/](https://github.com/RCOS-Grading-Server/HWserver/tree/master/grading) to produce executables that will be used for grading each submission.  See XXX_SOME_OTHER_PAGE_XXX for more information on the course directory structure.
+   NOTE:  The script copies your homework configuration and testing files to the different subdirectories (build, test_code, test_input, test_output, and config), and compiles the ```config.h``` file with the core grading code located in [/usr/local/hss/src/grading/](https://github.com/RCOS-Grading-Server/HWserver/tree/master/grading) to produce executables that will be used for grading each submission.  
+
+   For more details, please see:
+   [Course Management: Assignment Configuration Details](https://github.com/RCOS-Grading-Server/HWserver/wiki/Course-Management:-Assignment-Configuration-Details)
 
 4.  Edit the ```config/class.json``` file for your course.  Each time you add an assignment, you will add an entry for that assignment.  Be sure to use the same id as in your BUILD_csci1200.sh script.  See also _FILL IN NAME OF PAGE_ documentation for more options on class configuration.  FIXME:  We should automate the generation of this file...
 
