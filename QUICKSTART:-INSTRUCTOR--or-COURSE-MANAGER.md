@@ -44,6 +44,8 @@
    In this directory you will find the ```.submit.grade``` summary of the automated grading results, and STDOUT, STDERR, execution logfiles for each test case.   You will also find log files for the compilation, runner, and validation components of automated grading that are helpful in debugging assignment configurations.  See also  XXXXX (another page) for more details.
 
 
+
+
 ## INSTRUCTOR: BATCH REGRADE PREVIOUSLY SUBMITTED ASSIGNMENTS
 
 If you have made changes to the configuration for an assignment and want to reprocess your previous submissions, or an error in the assignment configuration was detected after students submitted homeworks, you can queue these previous submissions for regrading by using the [regrade.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/regrade.sh).
@@ -65,3 +67,29 @@ If you have made changes to the configuration for an assignment and want to repr
 5.  You may also want to use the [grading_done.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/grading_done.sh) to keep track of the progress in reprocessing a large set of submissions.
 
     ```/usr/local/hss/bin/grading_done.sh ```
+
+
+## INSTRUCTOR: OPEN ASSIGNMENT FOR STUDENT SUBMISSIONS
+
+_FIXME: fillin these instructions!_
+
+
+## INSTRUCTOR: PREPARE TA GRADING RUBRIC
+
+_FIXME: fillin these instructions!_
+
+
+## INSTRUCTOR: RELEASE TA GRADES FOR ONE ASSIGNMENT
+
+_FIXME: fillin these instructions!_
+
+
+## INSTRUCTOR: MANAGING COURSE GRADES
+
+_FIXME: fillin these instructions!_
+
+
+## INSTRUCTOR: POST OVERALL STUDENT GRADES
+
+_FIXME: fillin these instructions!_
+
