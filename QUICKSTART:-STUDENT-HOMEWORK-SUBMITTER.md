@@ -40,9 +40,9 @@
 
 4.  If the test case is configured to award automated grading points, a green, yellow, red, or gray token appears next to each test.  Green means full credit, yellow is partial credit, red is low or no credit.  The gray token appears if the test is extra credit or hidden. 
 
-5.  If more details are available for a specific test case, a "Details" link will appear on the right side.  You may click on this link or on the title of the test case to toggle expansion of these details.
+5.  If more details are available for a specific test case, a "Details" link will appear on the right side.  You may click on this link or on the title of the test case to toggle expansion of these details.  _NOTE: Additional details are intentionally not available for hidden test cases._
 
-## "Reverting" to an earlier Submission
+## Reverting to an earlier Submission
 
 1.  By default, the server marks as "Active" your most recent submission (with the highest version number).
 
