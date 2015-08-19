@@ -1,4 +1,4 @@
-## Accessing the Homework Submission Server
+### Accessing the Homework Submission Server
 
 1.  What is the Homework Submission Server URL for your course?  (Your instructor should provide this information.)  Load this URL in your favorite web browser.
 
@@ -7,7 +7,7 @@
 2.  Have your credentials ready.  (Again, your instructor should provide this information.)  If you have trouble authenticating/accessing the page, double check the URL and your username and password, and contact the instructor, TA, or system administrator as appropriate.
 
 
-## Uploading a new submission
+### Uploading a new submission
 
 1.  What should you submit?  Carefully read both your course syllabus & and any specific instructions for this assignment.  Your instructor has configured the submission site to either:
 
@@ -30,7 +30,7 @@
 
 6.  If you find an error or omission with your submission, you can repeat the steps above to upload a new version of the code.  
 
-## Reviewing Previous Submissions
+### Reviewing Previous Submissions
 
 1.  The server stores all uploaded files and all automated grading results for each of your submissions.
 
@@ -42,7 +42,7 @@
 
 5.  If more details are available for a specific test case, a "Details" link will appear on the right side.  You may click on this link or on the title of the test case to toggle expansion of these details.  _NOTE: Additional details are intentionally not available for hidden test cases._
 
-## Reverting to an earlier Submission
+### Reverting to an earlier Submission
 
 1.  By default, the server marks as "Active" your most recent submission (with the highest version number).
 
@@ -53,7 +53,7 @@
 4.  Note:  You may not change the "Active" version after TA grading has begun.
 
 
-## Accessing (Non-automated) TA Grades and Semester Averages
+### Accessing (Non-automated) TA Grades and Semester Averages
 
 1.  When the TA grading has been completed, and the instructor has released these grades, a summary report of the TA grading will appear below the summary of the automated grading.  
 
