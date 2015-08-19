@@ -14,7 +14,7 @@ Some Linux server experience will be helpful in utilizing this wiki.
 4. Clone the [GitHub HSS repository](https://github.com/RCOS-Grading-Server/HWserver) to a directory on your local machine.  Checkout the desired branch/commit.
   _NOTE: We suggest ``` /usr/local/hss/GIT_CHECKOUT_HWserver ```, but this is not required._
 
-5. In the top level of the checkout, you'll find the [CONFIGURE.sh] (https://github.com/RCOS-Grading-Server/HWserver/blob/master/CONFIGURE.sh) script.  Run this script. 
+5. In the top level of the checkout, you'll find the [CONFIGURE.sh] (https://github.com/RCOS-Grading-Server/HWserver/blob/master/CONFIGURE.sh) script.  Run this script.  You do not need to be root/sudo to run this script.
 
  ``` ./CONFIGURE.sh ```
 
@@ -23,11 +23,11 @@ Some Linux server experience will be helpful in utilizing this wiki.
 
 6. As root/sudo, run the INSTALL.sh script.  _NOTE: This is a copy of the [bin/INSTALL_template.sh] (https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/INSTALL_template.sh) script, with the key HSS system variables filled in._
 
- ``` ./INSTALL.sh ```
+ ``` sudo ./INSTALL.sh ```
 
   To first clean out any previous installation (code only, leaves data directory with all course and assignment configurations and all student submissions intact), run
 
- ``` ./INSTALL.sh clean ```
+ ``` sudo ./INSTALL.sh clean ```
 
   _NOTE: The ```INSTALL.sh``` script copies code from the repository to the appropriate locations on the system.  As necessary HSS system variables are replaced within these files.  After installation is complete, the git repository may be deleted (but we recommend you leave it around so system upgrades are incremental and fast!). 
 
