@@ -20,7 +20,6 @@ Some Linux server experience will be helpful in utilizing this wiki.
 
    We suggest you browse this script to see the different key HSS system variables and the hard-coded default values.  The written documentation for this project may assume you are using these default directory paths and names for special users & groups.   _NOTE: Options for customization of these variables through this script will be available in future releases.  The CONFIGURE.sh script creates an INSTALL.sh script, in the same directory._
 
-
 6. As root/sudo, run the INSTALL.sh script.  _NOTE: This is a copy of the [bin/INSTALL_template.sh] (https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/INSTALL_template.sh) script, with the key HSS system variables filled in._
 
  ``` sudo ./INSTALL.sh ```
@@ -31,23 +30,25 @@ Some Linux server experience will be helpful in utilizing this wiki.
 
   _NOTE: The ```INSTALL.sh``` script copies code from the repository to the appropriate locations on the system.  As necessary HSS system variables are replaced within these files.  After installation is complete, the git repository may be deleted (but we recommend you leave it around so system upgrades are incremental and fast!). 
 
-7. Edit /root/bin/top.txt and /root/bin/bottom.txt to make sure they are pointed at the right path, using the right SSL keys, and have any customizations you need.  
+7. Customize paths in Docs/sample_bin/admin_scripts_setup if needed and then run it to install the scripts used in account creation and apache configuration updates
 
-8. Edit /root/bin/gen.middle to make sure $dir is set correctly, the AuthName reflects what you use, and that the "require group" line has the right group name for your course.  
+8. Edit /root/bin/top.txt and /root/bin/bottom.txt to make sure they are pointed at the right path, using the right SSL keys, and have any customizations you need.  
 
-9. copy Docs/sample_apache_config to /etc/apache2/sites-available/submit-ssl.conf  and update the ip address for the VirtualHost, ServerAdmin, ServerName, DocumentRoot, paths, and SSL key locations as needed.
+9. Edit /root/bin/gen.middle to make sure $dir is set correctly, the AuthName reflects what you use, and that the "require group" line has the right group name for your course.  
+
+10. copy Docs/sample_apache_config to /etc/apache2/sites-available/submit-ssl.conf  and update the ip address for the VirtualHost, ServerAdmin, ServerName, DocumentRoot, paths, and SSL key locations as needed.
   
-10. Test apache config with:  
+11. Test apache config with:  
 apache2ctl -t  
 
-11. If everything looks ok, restart apache with:  
+12. If everything looks ok, restart apache with:  
 service apache restart
 
-12. If there are existing courses in the data directory, it's a good idea to re-build all courses and all assignments.  Note: This does not delete any previously submitted assignments.
+13. If there are existing courses in the data directory, it's a good idea to re-build all courses and all assignments.  Note: This does not delete any previously submitted assignments.
 
    _FIXME: FILLIN THIS INFORMATION_
 
-13.  And let the instructors know and the system updates in case they need to regrade any previously submitted assignments or want to use new features for future homeworks.
+14.  And let the instructors know and the system updates in case they need to regrade any previously submitted assignments or want to use new features for future homeworks.
 
    _FIXME: FILLIN THIS INFORMATION_
 
