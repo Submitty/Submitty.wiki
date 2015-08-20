@@ -30,7 +30,7 @@ Some Linux server experience will be helpful in utilizing this wiki.
 
   _NOTE: The ```INSTALL.sh``` script copies code from the repository to the appropriate locations on the system.  As necessary HSS system variables are replaced within these files.  After installation is complete, the git repository may be deleted (but we recommend you leave it around so system upgrades are incremental and fast!). 
 
-7. Customize paths in Docs/sample_bin/admin_scripts_setup if needed and then run it to install the scripts used in account creation and apache configuration updates
+7. Customize paths in Docs/sample_bin/admin_scripts_setup if you are not using the defaults and then run it to install the scripts used in account creation and apache configuration updates
 
 8. Edit /root/bin/top.txt and /root/bin/bottom.txt to make sure they are pointed at the right path, using the right SSL keys, and have any customizations you need.  
 
