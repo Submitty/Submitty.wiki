@@ -52,15 +52,15 @@ If you have made changes to the configuration for an assignment and want to repr
 
 1.  For example, to regrade student smithj's 5th submission for hw02, run this command:
 
-    ```/usr/local/hss/bin/regrade.sh /var/local/hss/courses/f15/csci1200/submissions/hw02/smithj/5 to_be_graded```
+    ```/usr/local/hss/bin/regrade.sh /var/local/hss/courses/f15/csci1200/submissions/hw02/smithj/5 ```
 
 2.  Instead to regrade every version of student smithj's hw02, run this command:
 
-    ```/usr/local/hss/bin/regrade.sh /var/local/hss/courses/f15/csci1200/submissions/hw02/smithj to_be_graded```
+    ```/usr/local/hss/bin/regrade.sh /var/local/hss/courses/f15/csci1200/submissions/hw02/smithj ```
 
 3.  And to regrade all students submissions of hw02, run this command:
 
-    ```/usr/local/hss/bin/regrade.sh /var/local/hss/courses/f15/csci1200/submissions/hw02 to_be_graded```
+    ```/usr/local/hss/bin/regrade.sh /var/local/hss/courses/f15/csci1200/submissions/hw02 ```
 
 4.  Note that if the number of submissions matching the specified pattern is greater than 50, the script will require interactive confirmation before queueing those homework submissions for reprocessing.
 
