@@ -93,4 +93,4 @@ The system requires a background process that starts automatically and runs cont
 
 ## ADMIN: SCHEDULE BACKUPS
 
-On the production server it is important to backup the data directory regularly.  Be sure to back up the student submissions (under ```/var/local/hss/courses/``` by default) and the subversion repository (under ```/var/lib/svn/``` by default)
+On the production server it is important to backup the data directory regularly.  Be sure to back up the student submissions (under ```/var/local/hss/courses/``` by default) and the subversion repository (under ```/var/lib/svn/``` by default).
