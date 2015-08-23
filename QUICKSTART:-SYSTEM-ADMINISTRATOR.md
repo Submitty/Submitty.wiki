@@ -84,7 +84,7 @@ The system requires a background process that starts automatically and runs cont
 
    ```sudo ./create_course.sh f15 csci1200 smithj course_csci1200_tas_www```
 
-   This creates a course for the Fall 2015 semester, with course ID ```csci1200```, head instructor ```smithj``` and TA group ```course_csci1200_tas_www```.  _Note: The TA group must contain the head instructor, any other instructors or head TAs who will help with configuration or builds of the homework, and the special users ```hwphp``` and ```hwcron```._
+   This creates a course for the Fall 2015 semester, with course ID ```csci1200```, head instructor ```smithj``` and TA group ```course_csci1200_tas_www```.  _Note: The TA group must contain the head instructor, any other instructors or head TAs who will help with configuration or builds of the homework, and the special users ```hwphp``` and ```hwcron```.  Also the instructor must be part of the ``instructors`` group._  
 
 3.  You can confirm that a directory has been created and populated with initial files in the data directory.  For this example (if you chose the default data directory location) the directory files will be here:
 
@@ -93,4 +93,4 @@ The system requires a background process that starts automatically and runs cont
 
 ## ADMIN: SCHEDULE BACKUPS
 
-On the production server it is important to backup the data directory regularly.  Be sure to back up the student submissions (under /var/local/hss/courses/ by default) and the subversion repository (under /var/lib/svn/ by default)
+On the production server it is important to backup the data directory regularly.  Be sure to back up the student submissions (under ```/var/local/hss/courses/``` by default) and the subversion repository (under ```/var/lib/svn/``` by default)
