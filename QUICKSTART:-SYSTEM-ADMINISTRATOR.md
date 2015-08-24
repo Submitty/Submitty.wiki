@@ -91,6 +91,46 @@ The system requires a background process that starts automatically and runs cont
   ```/var/local/hss/courses/f15/csci1200/ ```
 
 
+## ADMIN: PREPARE DATABASE FOR TA GRADING
+
+(draft)
+
+1.  Connect to the Postgres database as the database user (```hsdbu```)
+
+2.  For each course...
+
+3.  Create database for the class, using the standard name, course_id followed by the standardized 
+    string suffix ```_hwgrading``` (e.g. ```csci1200_hwgrading```).
+
+4.  Run the sql file for that course
+
+   _MATT WILL FILLIN LOCATION FOR THIS FILE:   tagrading/data/..._
+
+   NOTE: It should not be necessary, (we will make webforms for all necessary instructor changes, so it should not be necessary), give read/write permission to the tables to the instructor, head TA, etc.
+
+5.  Populate the users table
+
+    insert a row for instructor & each TA...  (instructor & head TA should be admin)
+        
+6.  Popluate the sections table.  Add the appropriate number of sections, one per lab, plus an extra section or two for students who drop as needed.
+
+   example:   ```insert into ....  ```
+
+7.  [ INSTRUCTOR SHOULD BE ABLE TO DO THIS ] add user relationships
+
+    _FILLIN we will add a page for this..._
+
+8.  [ INSTRUCTOR CAN DO THIS NOW! ]  populate the students table
+
+    Use upload classlist options
+
+9. [ INSTRUCTOR ] Add rubrics & specify hw grading assignments (if used)
+
+    add details....
+
+10.  adjust late days...
+
+
 ## ADMIN: SCHEDULE BACKUPS
 
 On the production server it is important to backup the data directory regularly.  Be sure to back up the student submissions (under ```/var/local/hss/courses/``` by default) and the subversion repository (under ```/var/lib/svn/``` by default).
