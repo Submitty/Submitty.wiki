@@ -7,20 +7,31 @@
 
   ``` cd /var/local/hss/courses/f15/csci1200/ ```
 
-3. In that directory, you'll find a copy of the  [build_course.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/build_course.sh), named ```BUILD_csci1200.sh``` containing customizations for your course.  The configuration starts with a few sample courses from the repository.  
+3. In that directory, you'll find a copy of the  [build_course.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/build_course.sh), named ```BUILD_csci1200.sh``` containing customizations for your course.  
 
-    Edit the file if desired and then run this script.  _NOTE: Each time you add an assignment, you will add a  ```build_homework``` command line to this file._
+   _NOTE: The configuration starts with a few sample assignment configurations from the repository that will help developers test the installation._  
 
-   Each time you make changes to the ```BUILD_csci1200.sh``` file, you must run the script.  
+4. If desired, add and/or comment out assignments in the ```BUILD_csci1200.sh``` script to customize your course.  
+  Each ```build_homework``` line in this file corresponds to an assignment configuration.
 
-   ```./BUILD_csci1200.sh ```
-
-   NOTE:  The script copies your homework configuration and testing files to the different subdirectories (build, test_code, test_input, test_output, and config), and compiles the ```config.h``` file with the core grading code located in [/usr/local/hss/src/grading/](https://github.com/RCOS-Grading-Server/HWserver/tree/master/grading) to produce executables that will be used for grading each submission.  
+5. As needed, create or modify the configurations for each assignment.  We recommend that you store your assignment configurations in either a share or private repository as appropriate.
 
    For more details, please see:
    [Course Management: Assignment Configuration Details](https://github.com/RCOS-Grading-Server/HWserver/wiki/Course-Management:-Assignment-Configuration-Details)
 
-4.  Edit the ```config/class.json``` file for your course.  Each time you add an assignment, you will add an entry for that assignment.  Be sure to use the same id as in your BUILD_csci1200.sh script.  See also _FILL IN NAME OF PAGE_ documentation for more options on class configuration.  FIXME:  We should automate the generation of this file...
+6. Edit the ```config/class.json``` file for your course.  Each time you add an assignment, you will add an entry for that assignment.  Be sure to use the same id as in your BUILD_csci1200.sh script.  
+
+  For more details, please see: _FIXME: FILL IN PAGE OF DOCUMENTATION ON CLASS CONFIGURATION_.
+
+  _FIXME:  We should automate the generation of this file..._
+
+
+7. Run the build_course script.  _NOTE: You will need to re-run this script each time you add or modify an assignment._
+
+   ```./BUILD_csci1200.sh ```
+
+   NOTE:  The script copies your homework configuration and testing files to the different subdirectories (```build```, ```test_code```, ```test_input```, ```test_output```, and ```config```), and compiles the ```config.h``` file with the core grading code located in [/usr/local/hss/src/grading/](https://github.com/RCOS-Grading-Server/HWserver/tree/master/grading) to produce executables (stored in the ```bin``` diretory) that will be used for grading each submission.  
+
 
 
 ## INSTRUCTOR: TEST & DEBUG YOUR COURSE & ASSIGNMENT CONFIGURATIONS
@@ -34,16 +45,22 @@
 
     ```/var/local/hss/courses/f15/csci1200/submissions/ASSIGNMENT_ID/USER_ID/VERSION ``` 
 
-    In addition to the submitted files, in that directory you will also find a ```.submit.timestamp``` file.  This is the time of submission, not the time that automated grading started/finished._
+    For direct file upload submissions (single file or .zip) this directory will contain all submitted files and any directory structure contained in the zip file.   In addition to the submitted files, in that directory you will also find a ```.submit.timestamp``` file.  This is the time of submission, not the time that automated grading started/finished.
+
+    For submission via SVN, this directory will only contain the ```.submit.timestamp``` file.  This timestamp will be used to retrieve the state of the repo at the time of submission.
 
 
-3.  You can inspect some behind the scenes details of the automated grading by looking in this directory:
+3.  Once automated testing & grading has completed, you can inspect some behind the scenes details of the automated grading by looking in this directory:
 
     ```/var/local/hss/courses/f15/csci1200/results/ASSIGNMENT_ID/USER_ID/VERSION ```
 
-   In this directory you will find the ```.submit.grade``` summary of the automated grading results, and STDOUT, STDERR, execution logfiles for each test case.   You will also find log files for the compilation, runner, and validation components of automated grading that are helpful in debugging assignment configurations.  See also  XXXXX (another page) for more details.
+   In this directory you will find the ```.submit.grade``` summary of the automated grading results, and STDOUT, STDERR, execution logfiles for each test case.   You will also find log files for the compilation, runner, and validation components of automated grading that are helpful in debugging assignment configurations.  
 
+   See also  XXXXX (another page) for more details.
 
+4.  For SVN submissions, you may also inspect an archive of the files/directory structure SVN repo at submission time in this directory:
+
+    ```/var/local/hss/courses/f15/csci1200/checkout/ASSIGNMENT_ID/USER_ID/VERSION ```
 
 
 ## INSTRUCTOR: BATCH REGRADE PREVIOUSLY SUBMITTED ASSIGNMENTS
