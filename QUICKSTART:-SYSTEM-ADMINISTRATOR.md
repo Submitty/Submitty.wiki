@@ -95,6 +95,8 @@ The system requires a background process that starts automatically and runs cont
 
 (draft)
 
+somewhere earlier....  install postgres & create the hsdu user
+
 1.  Connect to the Postgres database as the database user (```hsdbu```)
 
 2.  For each course...
@@ -104,21 +106,25 @@ The system requires a background process that starts automatically and runs cont
 
 4.  Run the sql file for that course
 
-   _MATT WILL FILLIN LOCATION FOR THIS FILE:   tagrading/data/..._
 
-   NOTE: It should not be necessary, (we will make webforms for all necessary instructor changes, so it should not be necessary), give read/write permission to the tables to the instructor, head TA, etc.
+   [sql file with database schema](https://github.com/RCOS-Grading-Server/HWserver/blob/master/TAGradingServer/data/tables.sql)
+
+
+   TEMPORARY:  GIVE INSTRUCTOR/HEAD TA read/write access to these tables...   But in future we will make webforms for all necessary instructor changes.
+
 
 5.  Populate the users table
 
     insert a row for instructor & each TA...  (instructor & head TA should be admin)
+
         
 6.  Popluate the sections table.  Add the appropriate number of sections, one per lab, plus an extra section or two for students who drop as needed.
 
    example:   ```insert into ....  ```
 
-7.  [ INSTRUCTOR SHOULD BE ABLE TO DO THIS ] add user relationships
+7.  [ INSTRUCTOR SHOULD BE ABLE TO DO THIS ] Populate ```relationships_users table```
 
-    _FILLIN we will add a page for this..._
+    _FILLIN we will add a webform for this..._
 
 8.  [ INSTRUCTOR CAN DO THIS NOW! ]  populate the students table
 
@@ -128,7 +134,9 @@ The system requires a background process that starts automatically and runs cont
 
     add details....
 
-10.  adjust late days...
+10.  [ INSTRUCTOR ]  adjust late days...
+
+     manual right now...   eventually replace with webform
 
 
 ## ADMIN: SCHEDULE BACKUPS
