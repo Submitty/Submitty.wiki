@@ -109,7 +109,8 @@ _NOTE:  Make sure we have instructions earlier for installation of postgres & cr
 
     2.  Run the sql file for that course
 
-       [sql file with database schema](https://github.com/RCOS-Grading-Server/HWserver/blob/master/TAGradingServer/data/tables.sql)
+       [sql file with database schema](https://github.com/RCOS-Grading-Server/HWserver/blob/master/TAGradingServer/data/tables.sql)  
+       [sql file with database inserts](https://github.com/RCOS-Grading-Server/HWserver/blob/master/TAGradingServer/data/inserts.sql)
 
        _FILLIN: command to run this file_
 
