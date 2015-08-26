@@ -99,13 +99,16 @@ _NOTE:  Make sure we have instructions earlier for installation of postgres & cr
 
 2.  For each course...
 
-    1.  Create database for the class, using the standard name, course_id followed by the standardized 
-    string suffix ```_hwgrading``` (e.g. ```csci1200_hwgrading```).
+    1.  Create database for the class, using the standard prefix, ```hss_```, followed by the course id.  
+        E.g.,  (e.g. ```csci1200_hwgrading```).
+
+        _FILLIN: command to create database_
 
     2.  Run the sql file for that course
 
        [sql file with database schema](https://github.com/RCOS-Grading-Server/HWserver/blob/master/TAGradingServer/data/tables.sql)
 
+       _FILLIN: command to run this file_
 
        _TEMPORARY:  GIVE INSTRUCTOR/HEAD TA read/write access to these tables...   
        But in future we will make webforms for all necessary instructor changes._
@@ -114,6 +117,8 @@ _NOTE:  Make sure we have instructions earlier for installation of postgres & cr
     3.  Populate the users table
 
         insert a row for instructor & each TA...  (instructor & head TA should be admin)
+
+        _FILLIN: example commands_
 
         
     4.  Populate the sections table.  Add the appropriate number of sections, one per lab, 
