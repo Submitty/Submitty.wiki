@@ -91,9 +91,27 @@ If you have made changes to the configuration for an assignment and want to repr
 _FIXME: fillin these instructions!_
 
 
-## INSTRUCTOR: PREPARE TA GRADING RUBRIC
+## INSTRUCTOR: PREPARE GRADING DATABASE INSTRUCTIONS
 
-_FIXME: fillin these instructions!_
+The database for your course will be named ```hss_csci1100``` (replace ```csci1100``` with your course id).  After the sysadmin has created the database, and populated the users table with the names of all instructors and teaching assistants for this course:
+
+1.  Populate ```relationships_users table```
+
+    _FILLIN we will add a webform for this..._
+
+2.  Populate the ```students``` table
+
+    Use upload classlist options
+
+    _FILLIN more details here...  format of this .csv file, etc._
+
+3.  Add rubrics & specify hw grading assignments (if used)
+
+    _FILLIN add details...._
+
+4.  Adjust late days for per student, per assignment extentions
+
+    _NOTE: manual right now...   eventually replace with webform_
 
 
 ## INSTRUCTOR: RELEASE TA GRADES FOR ONE ASSIGNMENT
