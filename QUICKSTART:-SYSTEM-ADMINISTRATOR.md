@@ -93,51 +93,37 @@ The system requires a background process that starts automatically and runs cont
 
 ## ADMIN: PREPARE DATABASE FOR TA GRADING
 
-(draft)
-
-somewhere earlier....  install postgres & create the hsdu user
+_NOTE:  Make sure we have instructions earlier for installation of postgres & creation of the hsdbu database user._
 
 1.  Connect to the Postgres database as the database user (```hsdbu```)
 
 2.  For each course...
 
-3.  Create database for the class, using the standard name, course_id followed by the standardized 
+    1.  Create database for the class, using the standard name, course_id followed by the standardized 
     string suffix ```_hwgrading``` (e.g. ```csci1200_hwgrading```).
 
-4.  Run the sql file for that course
+    2.  Run the sql file for that course
+
+       [sql file with database schema](https://github.com/RCOS-Grading-Server/HWserver/blob/master/TAGradingServer/data/tables.sql)
 
 
-   [sql file with database schema](https://github.com/RCOS-Grading-Server/HWserver/blob/master/TAGradingServer/data/tables.sql)
+       _TEMPORARY:  GIVE INSTRUCTOR/HEAD TA read/write access to these tables...   
+       But in future we will make webforms for all necessary instructor changes._
 
 
-   TEMPORARY:  GIVE INSTRUCTOR/HEAD TA read/write access to these tables...   But in future we will make webforms for all necessary instructor changes.
+    3.  Populate the users table
 
-
-5.  Populate the users table
-
-    insert a row for instructor & each TA...  (instructor & head TA should be admin)
+        insert a row for instructor & each TA...  (instructor & head TA should be admin)
 
         
-6.  Popluate the sections table.  Add the appropriate number of sections, one per lab, plus an extra section or two for students who drop as needed.
+    4.  Populate the sections table.  Add the appropriate number of sections, one per lab, 
+        plus an extra section or two for students who drop as needed.
 
-   example:   ```insert into ....  ```
+        example:   ```insert into ....  ```
 
-7.  [ INSTRUCTOR SHOULD BE ABLE TO DO THIS ] Populate ```relationships_users table```
 
-    _FILLIN we will add a webform for this..._
-
-8.  [ INSTRUCTOR CAN DO THIS NOW! ]  populate the students table
-
-    Use upload classlist options
-
-9. [ INSTRUCTOR ] Add rubrics & specify hw grading assignments (if used)
-
-    add details....
-
-10.  [ INSTRUCTOR ]  adjust late days...
-
-     manual right now...   eventually replace with webform
-
+    _Note: The instructions for database management continue on the [QUICKSTART: INSTRUCTOR or COURSE MANAGER](https://github.com/RCOS-Grading-Server/HWserver/wiki/QUICKSTART:-INSTRUCTOR--or-COURSE-MANAGER) page._
+   
 
 ## ADMIN: SCHEDULE BACKUPS
 
