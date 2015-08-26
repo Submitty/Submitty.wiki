@@ -14,13 +14,16 @@ Some Linux server experience will be helpful in utilizing this wiki.
 4. Clone the [GitHub HSS repository](https://github.com/RCOS-Grading-Server/HWserver) to a directory on your local machine.  Checkout the desired branch/commit.
   _NOTE: We suggest ``` /usr/local/hss/GIT_CHECKOUT_HWserver ```, but this is not required._
 
-5. In the top level of the checkout, you'll find the [CONFIGURE.sh] (https://github.com/RCOS-Grading-Server/HWserver/blob/master/CONFIGURE.sh) script.  Run this script.  You do not need to be root/sudo to run this script.
+5. In the top level of the checkout, you'll find the [CONFIGURE.sh] (https://github.com/RCOS-Grading-Server/HWserver/blob/master/CONFIGURE.sh) script.  Run this script.  You must be root/sudo to run this script.
 
  ``` ./CONFIGURE.sh ```
 
-   We suggest you browse this script to see the different key HSS system variables and the hard-coded default values.  The written documentation for this project may assume you are using these default directory paths and names for special users & groups.   _NOTE: Options for customization of these variables through this script will be available in future releases.  The CONFIGURE.sh script creates an INSTALL.sh script, in the same directory._
+This script is interactive and will ask for the password for the special database user ```hsdbu``` for the postgres database that stores the TA grades. 
 
-6. As root/sudo, run the INSTALL.sh script.  _NOTE: This is a copy of the [bin/INSTALL_template.sh] (https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/INSTALL_template.sh) script, with the key HSS system variables filled in._
+We suggest you browse this script to see the different key HSS system variables and the hard-coded default values.  The written documentation for this project may assume you are using these default directory paths and names for special users & groups.   _NOTE: Options for customization of these variables through this script will be available in future releases.  The CONFIGURE.sh script creates an INSTALL.sh script, in the same directory._
+
+
+6. As root/sudo, run the INSTALL.sh script.  _NOTE: This is a copy of the [bin/INSTALL_template.sh] (https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/INSTALL_template.sh) script, with the key HSS system variables filled in.  IMPORTANT:  This script is only readable by sudo/root because it stores in the database password._
 
  ``` sudo ./INSTALL.sh ```
 
