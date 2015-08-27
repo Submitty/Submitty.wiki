@@ -102,11 +102,11 @@ _NOTE:  Make sure we have instructions earlier for installation of postgres & cr
 
 2.  For each course...
 
-    1.  Create database for the class, using the standard prefix, ```hss_```, followed by the course id.  
-        E.g.,  (e.g. ```hss_csci1200```).
+    1.  Create database for the class, using the standard prefix, ```hss_```, followed by the course id and term.  
+        E.g.,  (e.g. ```hss_csci1200_f15```).
 
         create role hss_csci1200;  
-        create database hss_csci1200 with owner hss_csci1200;  
+        create database hss_csci1200_f15 with owner hss_csci1200;  
 
         Set membership of the group to include hsdbu and temporarily to include the instructor:  
         alter role hss_csci1200 with user hsdbu;  
@@ -117,7 +117,7 @@ _NOTE:  Make sure we have instructions earlier for installation of postgres & cr
        [sql file with database schema](https://github.com/RCOS-Grading-Server/HWserver/blob/master/TAGradingServer/data/tables.sql)  
        [sql file with database inserts](https://github.com/RCOS-Grading-Server/HWserver/blob/master/TAGradingServer/data/inserts.sql)
 
-        psql -h __DATABASE_HOST__ hss_csci1200 -U hsdbu -f tables.sql  
+        psql -h __DATABASE_HOST__ hss_csci1200_f15 -U hsdbu -f tables.sql  
 
        _TEMPORARY:  GIVE INSTRUCTOR/HEAD TA read/write access to these tables...   
        But in future we will make webforms for all necessary instructor changes._
