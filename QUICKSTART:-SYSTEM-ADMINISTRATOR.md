@@ -105,19 +105,19 @@ _NOTE:  Make sure we have instructions earlier for installation of postgres & cr
     1.  Create database for the class, using the standard prefix, ```hss_```, followed by the course id.  
         E.g.,  (e.g. ```hss_csci1200```).
 
-        create role hss_csci1200;
-        create database hss_csci1200 with owner hss_csci1200;
+        create role hss_csci1200;  
+        create database hss_csci1200 with owner hss_csci1200;  
 
-        Set membership of the group to include hsdbu and temporarily to include the instructor:
-        alter role hss_csci1200 with user hsdbu;
-        alter role hss_csci1200 with user _instructor_;
+        Set membership of the group to include hsdbu and temporarily to include the instructor:  
+        alter role hss_csci1200 with user hsdbu;  
+        alter role hss_csci1200 with user _instructor_;  
 
     2.  Run the sql file for that course
 
        [sql file with database schema](https://github.com/RCOS-Grading-Server/HWserver/blob/master/TAGradingServer/data/tables.sql)  
        [sql file with database inserts](https://github.com/RCOS-Grading-Server/HWserver/blob/master/TAGradingServer/data/inserts.sql)
 
-       _FILLIN: command to run this file_
+        psql -h __DATABASE_HOST__ hss_csci1200 -U hsdbu -f tables.sql  
 
        _TEMPORARY:  GIVE INSTRUCTOR/HEAD TA read/write access to these tables...   
        But in future we will make webforms for all necessary instructor changes._
@@ -127,13 +127,21 @@ _NOTE:  Make sure we have instructions earlier for installation of postgres & cr
 
         insert a row for instructor & each TA...  (instructor & head TA should be admin)
 
-        _FILLIN: example commands_
+        For an admin user:  
+insert into users (user_firstname,user_lastname,user_rcs,user_email,user_is_administrator) values ('First','Last','userid','email@domain',1);  
 
+        For a non-admin user:  
+insert into users (user_firstname,user_lastname,user_rcs,user_email,user_is_administrator) values ('First','Last','userid','email@domain',1);  
         
     4.  Populate the sections table.  Add the appropriate number of sections, one per lab, 
         plus an extra section or two for students who drop as needed.
 
-        example:   ```insert into ....  ```
+        active example:  
+insert into sections (section_title,section_is_enabled) values ('1',1);  
+
+        inactive example:  
+insert into sections (section_title,section_is_enabled) values ('2',0);  
+
 
 
     _Note: The instructions for database management continue on the [QUICKSTART: INSTRUCTOR or COURSE MANAGER](https://github.com/RCOS-Grading-Server/HWserver/wiki/QUICKSTART:-INSTRUCTOR--or-COURSE-MANAGER) page._
