@@ -128,3 +128,12 @@ _FIXME: fillin these instructions!_
 
 _FIXME: fillin these instructions!_
 
+## INSTRUCTOR: CREATING STUDENT ACCOUNTS  
+For courses requiring subversion repositories:  
+    edit /var/local/hss/instructors/svnlist to contain a list of new RCS userids to add (one per line)  
+    sudo /usr/local/hss/bin/new.svnuser.pl  
+        if there are no errors, sudo apache2ctl graceful 
+
+All other classes:  
+    edit /var/local/hss/instructors/rcslist to contain a list of new RCS userids to add (one per line)  
+    sudo /usr/local/hss/bin/rcsonly.pl  
