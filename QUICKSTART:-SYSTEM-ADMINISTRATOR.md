@@ -143,7 +143,6 @@ insert into sections (section_title,section_is_enabled) values ('1',1);
 insert into sections (section_title,section_is_enabled) values ('2',0);  
 
 
-
     _Note: The instructions for database management continue on the [QUICKSTART: INSTRUCTOR or COURSE MANAGER](https://github.com/RCOS-Grading-Server/HWserver/wiki/QUICKSTART:-INSTRUCTOR--or-COURSE-MANAGER) page._
    
 
