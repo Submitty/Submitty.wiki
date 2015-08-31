@@ -95,9 +95,10 @@ The system requires a background process that starts automatically and runs cont
 
 4. (Re)Create the database for the course 
     If you need to wipe out the old data, as a DB superuser
-        drop database hss_csci1200_s15;
-    Create the user (if needed)
-
+        ```drop database hss_csci1200_s15;```
+    Create the hsdbu user if it doesn't exist;
+        ```create user hsdbu;```
+    ```create database <name> with owner hsdbu;```
 
 ## ADMIN: PREPARE DATABASE FOR TA GRADING
 
@@ -124,10 +125,7 @@ _NOTE:  Make sure we have instructions earlier for installation of postgres & cr
 
         psql -h __DATABASE_HOST__ hss_csci1200_f15 -U hsdbu -f tables.sql  
 
-       _TEMPORARY:  GIVE INSTRUCTOR/HEAD TA read/write access to these tables...   
-       But in future we will make webforms for all necessary instructor changes._
-
-
+      
     3.  Populate the users table
 
         insert a row for instructor & each TA...  (instructor & head TA should be admin)
