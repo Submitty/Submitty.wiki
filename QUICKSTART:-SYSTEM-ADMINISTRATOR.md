@@ -136,7 +136,7 @@ _NOTE:  Make sure we have instructions earlier for installation of postgres & cr
 insert into users (user_firstname,user_lastname,user_rcs,user_email,user_is_administrator) values ('First','Last','userid','email@domain',1);  
 
         For a non-admin user:  
-insert into users (user_firstname,user_lastname,user_rcs,user_email,user_is_administrator) values ('First','Last','userid','email@domain',1);  
+insert into users (user_firstname,user_lastname,user_rcs,user_email,user_is_administrator) values ('First','Last','userid','email@domain',0);  
         
     4.  Populate the sections table.  Add the appropriate number of sections, one per lab, 
         plus an extra section or two for students who drop as needed.
