@@ -16,13 +16,14 @@ For manual setup, go to [the manual setup page](https://github.com/RCOS-Grading-
 
 ###Setting up
 
-1.  Make a directory in your home directory called _hwserver_ or something similar for quick reference, then use  `cd` to change into that new folder.
- * sudo chgrp -R www-data _hwserver_ (all web content is now group www-data for linux, for mac use www_)
- * sudo chmod -R go-rwx _hwserver_
- * sudo chmod -R g+rx _hwserver_
- * sudo chmod g+s _hwserver_
+1.  Make a directory in your home directory called _hwserver_ or something similar for quick reference.
+ * `sudo chgrp -R www-data hwserver` (all web content is now group www-data for linux, for mac use www_)
+ * `sudo chmod -R go-rwx hwserver`
+ * `sudo chmod -R g+rx hwserver`
+ * `sudo chmod g+s hwserver`
+1. Use  `cd` to change into that new folder
 1.  Download this file [setup.sh](https://raw.githubusercontent.com/RCOS-Grading-Server/HWserver/develop/setup.sh) into that directory
-1.  Now, you should have a file called ```setup.sh```. Give ```setup.sh``` the correct permissions by typing in: ```chmod +x setup.sh```
+1.  Now, you should have a file called ```setup.sh```. Give ```setup.sh``` the correct permissions by typing in: ```sudo chmod +x setup.sh```
 1.  In your terminal, type in: ```$./setup.sh```
 1.  You will now be prompted by several choices.  Follow the next few steps closely:
 1.  It will ask you whether or not you want to clone develop.  If you wish to develop for the homework server, type _y_.  Otherwise, then type _n_.
