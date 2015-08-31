@@ -94,11 +94,11 @@ The system requires a background process that starts automatically and runs cont
   ```/var/local/hss/courses/f15/csci1200/ ```
 
 4. (Re)Create the database for the course 
-    If you need to wipe out the old data, as a DB superuser
-        ```drop database hss_csci1200_s15;```
-    Create the hsdbu user if it doesn't exist;
-        ```create user hsdbu;```
-    ```create database <name> with owner hsdbu;```
+    If you need to wipe out the old data, as a DB superuser  
+        ```drop database hss_csci1200_s15;```  
+    Create the hsdbu user if it doesn't exist;  
+        ```create user hsdbu;```  
+    ```create database <name> with owner hsdbu;```  
 
 ## ADMIN: PREPARE DATABASE FOR TA GRADING
 
