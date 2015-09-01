@@ -96,10 +96,10 @@ _FIXME: fillin these instructions!_
 The database for your course will be named ```hss_csci1100``` (replace ```csci1100``` with your course id).  After the sysadmin has created the database, and populated the users table with the names of all instructors and teaching assistants for this course:
 
 1.  Populate ```relationships_users table```  
-    Determine the user_id of each person being added and the list of secion_id with:  
-        select * from users;  
+    Verify the section_id and determine the user_id of each person being added with:  
         select * from sections;  
-
+        select * from users;  
+        
     Add to relationships users with something along the lines of:  
         insert into relationships_users (user_id,section_id) values (3,6);  
 
