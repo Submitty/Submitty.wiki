@@ -114,9 +114,10 @@ _NOTE:  Make sure we have instructions earlier for installation of postgres & cr
     2.  Run the sql file for that course
 
        [sql file with database schema](https://github.com/RCOS-Grading-Server/HWserver/blob/master/TAGradingServer/data/tables.sql)  
-       [sql file with database inserts](https://github.com/RCOS-Grading-Server/HWserver/blob/master/TAGradingServer/data/inserts.sql)
-
         psql -h __DATABASE_HOST__ hss_csci1200_f15 -U hsdbu -f tables.sql  
+
+       [sql file with database inserts](https://github.com/RCOS-Grading-Server/HWserver/blob/master/TAGradingServer/data/inserts.sql)
+        psql -h __DATABASE_HOST__ hss_csci1200_f15 -U hsdbu -f inserts.sql  
 
       
     3.  Populate the users table
