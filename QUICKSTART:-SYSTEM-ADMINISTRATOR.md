@@ -109,12 +109,7 @@ _NOTE:  Make sure we have instructions earlier for installation of postgres & cr
     1.  Create database for the class, using the standard prefix, ```hss_```, followed by the course id and term.  
         E.g.,  (e.g. ```hss_csci1200_f15```).
 
-        create role hss_csci1200;  
-        create database hss_csci1200_f15 with owner hss_csci1200;  
-
-        Set membership of the group to include hsdbu and temporarily to include the instructor:  
-        alter role hss_csci1200 with user hsdbu;  
-        alter role hss_csci1200 with user _instructor_;  
+        create database hss_csci1200_f15 with owner hsdbu;  
 
     2.  Run the sql file for that course
 
