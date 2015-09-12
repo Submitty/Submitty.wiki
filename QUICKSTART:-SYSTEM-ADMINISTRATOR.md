@@ -125,19 +125,19 @@ _NOTE:  Make sure we have instructions earlier for installation of postgres & cr
         insert a row for instructor & each TA...  (instructor & head TA should be admin)
 
         For an admin user:  
-insert into users (user_firstname,user_lastname,user_rcs,user_email,user_is_administrator) values ('First','Last','userid','email@domain',1);  
+```insert into users (user_firstname,user_lastname,user_rcs,user_email,user_is_administrator) values ('First','Last','userid','email@domain',1);``` 
 
         For a non-admin user:  
-insert into users (user_firstname,user_lastname,user_rcs,user_email,user_is_administrator) values ('First','Last','userid','email@domain',0);  
+```insert into users (user_firstname,user_lastname,user_rcs,user_email,user_is_administrator) values ('First','Last','userid','email@domain',0);```
         
     4.  Populate the sections table.  Add the appropriate number of sections, one per lab, 
         plus an extra section or two for students who drop as needed.
 
         active example:  
-insert into sections (section_title,section_is_enabled) values ('1',1);  
+```insert into sections (section_title,section_is_enabled) values ('Section 1',1);```
 
         inactive example:  
-insert into sections (section_title,section_is_enabled) values ('2',0);  
+```insert into sections (section_title,section_is_enabled) values ('Section 2',0);```
 
 
     _Note: The instructions for database management continue on the [QUICKSTART: INSTRUCTOR or COURSE MANAGER](https://github.com/RCOS-Grading-Server/HWserver/wiki/QUICKSTART:-INSTRUCTOR--or-COURSE-MANAGER) page._
