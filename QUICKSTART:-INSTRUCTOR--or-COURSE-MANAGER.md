@@ -93,9 +93,11 @@ _FIXME: fillin these instructions!_
 
 ## INSTRUCTOR: PREPARE GRADING DATABASE INSTRUCTIONS
 
-The database for your course will be named ```hss_csci1100``` (replace ```csci1100``` with your course id).  After the sysadmin has created the database, and populated the users table with the names of all instructors and teaching assistants for this course:
+The database for your course will be named ```hss_csci1200_f15``` (replace ```csci1200``` and ```f15``` with your course id and term).  After the sysadmin has created the database, and populated the users table with the names of all instructors and teaching assistants for this course:
 
-1.  Populate ```relationships_users table```  
+1.  Configure site settings by navigating to the /account/admin-config.php. There hold several options to manage course name, default values, acceptable file extensions for submissions, etc. Configure them as desired.
+
+2.  Populate ```relationships_users table```  
     Verify the section_id and determine the user_id of each person being added with:  
         select * from sections;  
         select * from users;  
@@ -103,17 +105,15 @@ The database for your course will be named ```hss_csci1100``` (replace ```csci11
     Add to relationships users with something along the lines of:  
         insert into relationships_users (user_id,section_id) values (3,6);  
 
-2.  Populate the ```students``` table
+3.  Populate the ```students``` table
 
-    Use upload classlist options
+    When on the TAGrading site (as an administrator account), navigate to /account/admin-classlist.php and choose a CSV file that contains all students.
 
-    _FILLIN more details here...  format of this .csv file, etc._
-
-3.  Add rubrics & specify hw grading assignments (if used)
+4.  Add rubrics & specify hw grading assignments (if used)
 
     _FILLIN add details...._
 
-4.  Adjust late days for per student, per assignment extentions
+5.  Adjust late days for per student, per assignment extensions
 
     _NOTE: manual right now...   eventually replace with webform_
 
