@@ -5,16 +5,18 @@ Some Linux server experience will be helpful in utilizing this wiki.
 
 1. [Virtual Machine (VM) Setup](https://docs.google.com/document/d/198CYDic6g3Wxofnr67toRETvSrSXXyePbWjxWEc_Qeo/edit?usp=sharing)
 
-2. [Optional: Using SFTP With a Virtual Machine](https://docs.google.com/document/d/1vPGXimPvjxG0tZHwIPmVj_Jn-ro17EU8uVvIfmRU39I/edit?usp=sharing)
+2. [Installing Ubuntu 14.04 Server Edition] (https://github.com/RCOS-Grading-Server/HWserver/wiki/Installing-Ubuntu-14.04-server-edition)
 
-3. [Server Install](https://docs.google.com/document/d/1IUJY4Six-EH28YFoqtN4Rsx1bHFYx9FuPyUVRraHspU/edit?usp=sharing)
+3. [Optional: Using SFTP With a Virtual Machine](https://docs.google.com/document/d/1vPGXimPvjxG0tZHwIPmVj_Jn-ro17EU8uVvIfmRU39I/edit?usp=sharing)
+
+4. [Server Install](https://docs.google.com/document/d/1IUJY4Six-EH28YFoqtN4Rsx1bHFYx9FuPyUVRraHspU/edit?usp=sharing)
 
    _NOTE: The above documentation is in progress by Labstaff.  It is currently read-only, but when the initial version is complete, maintenance of this document will be handed off to the authorized developers of this repository.  Contact labstaff AT cs.rpi.edu with questions/feedback on this document._
 
-4. Clone the [GitHub HSS repository](https://github.com/RCOS-Grading-Server/HWserver) to a directory on your local machine.  Checkout the desired branch/commit.
+5. Clone the [GitHub HSS repository](https://github.com/RCOS-Grading-Server/HWserver) to a directory on your local machine.  Checkout the desired branch/commit.
   _NOTE: We suggest ``` /usr/local/hss/GIT_CHECKOUT_HWserver ```, but this is not required._
 
-5. In the top level of the checkout, you'll find the [CONFIGURE.sh] (https://github.com/RCOS-Grading-Server/HWserver/blob/master/CONFIGURE.sh) script.  Run this script.  You must be root/sudo to run this script.
+6. In the top level of the checkout, you'll find the [CONFIGURE.sh] (https://github.com/RCOS-Grading-Server/HWserver/blob/master/CONFIGURE.sh) script.  Run this script.  You must be root/sudo to run this script.
 
  ``` ./CONFIGURE.sh ```
 
@@ -23,7 +25,7 @@ This script is interactive and will ask for the password for the special databas
 We suggest you browse this script to see the different key HSS system variables and the hard-coded default values.  The written documentation for this project may assume you are using these default directory paths and names for special users & groups.   _NOTE: Options for customization of these variables through this script will be available in future releases.  The CONFIGURE.sh script creates an INSTALL.sh script, in the same directory._
 
 
-6. As root/sudo, run the INSTALL.sh script.  _NOTE: This is a copy of the [bin/INSTALL_template.sh] (https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/INSTALL_template.sh) script, with the key HSS system variables filled in.  IMPORTANT:  This script is only readable by sudo/root because it stores in the database password._
+7. As root/sudo, run the INSTALL.sh script.  _NOTE: This is a copy of the [bin/INSTALL_template.sh] (https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/INSTALL_template.sh) script, with the key HSS system variables filled in.  IMPORTANT:  This script is only readable by sudo/root because it stores in the database password._
 
  ``` sudo ./INSTALL.sh ```
 
@@ -33,25 +35,25 @@ We suggest you browse this script to see the different key HSS system variables 
 
   _NOTE: The ```INSTALL.sh``` script copies code from the repository to the appropriate locations on the system.  As necessary HSS system variables are replaced within these files.  After installation is complete, the git repository may be deleted (but we recommend you leave it around so system upgrades are incremental and fast!). 
 
-7. Customize paths in Docs/sample_bin/admin_scripts_setup if you are not using the defaults and then run it to install the scripts used in account creation and apache configuration updates
+8. Customize paths in Docs/sample_bin/admin_scripts_setup if you are not using the defaults and then run it to install the scripts used in account creation and apache configuration updates
 
-8. Edit /root/bin/top.txt and /root/bin/bottom.txt to make sure they are pointed at the right path, using the right SSL keys, and have any customizations you need.  
+9. Edit /root/bin/top.txt and /root/bin/bottom.txt to make sure they are pointed at the right path, using the right SSL keys, and have any customizations you need.  
 
-9. Edit /root/bin/gen.middle to make sure $dir is set correctly, the AuthName reflects what you use, and that the "require group" line has the right group name for your course.  
+10. Edit /root/bin/gen.middle to make sure $dir is set correctly, the AuthName reflects what you use, and that the "require group" line has the right group name for your course.  
 
-10. copy Docs/sample_apache_config to /etc/apache2/sites-available/submit-ssl.conf  and update the ip address for the VirtualHost, ServerAdmin, ServerName, DocumentRoot, paths, and SSL key locations as needed.
+11. copy Docs/sample_apache_config to /etc/apache2/sites-available/submit-ssl.conf  and update the ip address for the VirtualHost, ServerAdmin, ServerName, DocumentRoot, paths, and SSL key locations as needed.
   
-11. Test apache config with:  
+12. Test apache config with:  
 apache2ctl -t  
 
-12. If everything looks ok, restart apache with:  
+13. If everything looks ok, restart apache with:  
 service apache restart
 
-13. If there are existing courses in the data directory, it's a good idea to re-build all courses and all assignments.  Note: This does not delete any previously submitted assignments.
+14. If there are existing courses in the data directory, it's a good idea to re-build all courses and all assignments.  Note: This does not delete any previously submitted assignments.
 
    _FIXME: FILLIN THIS INFORMATION_
 
-14.  And let the instructors know and the system updates in case they need to regrade any previously submitted assignments or want to use new features for future homeworks.
+15.  And let the instructors know and the system updates in case they need to regrade any previously submitted assignments or want to use new features for future homeworks.
 
    _FIXME: FILLIN THIS INFORMATION_
 
