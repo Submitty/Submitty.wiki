@@ -125,8 +125,7 @@ _FIXME: fillin these instructions!_
 
 ## INSTRUCTOR: MANAGING COURSE GRADES
 
-_FIXME: fillin these instructions!_
-
+[Instructions for preparing "Rainbow Grades Chart"](https://github.com/RCOS-Grading-Server/HWserver/wiki/Rainbow-Grades-Chart)
 
 ## INSTRUCTOR: POST OVERALL STUDENT GRADES
 
