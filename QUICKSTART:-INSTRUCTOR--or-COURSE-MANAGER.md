@@ -88,13 +88,13 @@ If you have made changes to the configuration for an assignment and want to repr
 
 ## INSTRUCTOR: OPEN ASSIGNMENT FOR STUDENT SUBMISSIONS
 
-1.  To publish these files to the students, edit:
+1.  To release an assignment and accept submission from non-dev_team members, edit:
 
     ``/var/local/hss/courses/f15/csci1200/config/class.json``
 
     For the specific homework, set this flag to true:
 
-   "released":true,
+   ``"released":true,``
 
 
 ## INSTRUCTOR: PREPARE GRADING DATABASE INSTRUCTIONS
@@ -148,7 +148,7 @@ The database for your course will be named ```hss_csci1200_f15``` (replace ```cs
 
     For the specific homework, set this flag to true:
 
-   "ta_grade_released":true,
+    ``"ta_grade_released":true,``
 
 6.  The file should now be visible on the submission page for that assignment, just below the testing/autograde information.
 
