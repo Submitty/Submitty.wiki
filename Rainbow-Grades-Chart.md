@@ -47,18 +47,18 @@
        Make sure you provide enough total seats across all zones for your students.
 
 
-   4.  If you'd like to specify zone assignments, you may do so by preparing the file ``exam1_seating.txt`` file yourself.  The program will check that the assignment are valid zones and do not exceed the # of students per zone.  If you do not provide the seating file, students will be randomly assigned to zones.  If you do not assign all of the students in valid sections to a zone, the remaining students will be assigned.  NOTE: This seating file is overwritten to add any unassigned students.
+    4.  If you'd like to specify zone assignments, you may do so by preparing the file ``exam1_seating.txt`` file yourself.  The program will check that the assignment are valid zones and do not exceed the # of students per zone.  If you do not provide the seating file, students will be randomly assigned to zones.  If you do not assign all of the students in valid sections to a zone, the remaining students will be assigned.  NOTE: This seating file is overwritten to add any unassigned students.
 
        The format of each line of the seating file is:
 
        ``<lastname>  <firstname>  <username>  <building>  <room>  <zone>  <time>``
 
-     5. A zone will be assigned to each student in a valid section, who has a overall grade of at least 0.1.  Or you may specify your own minimum overall grade for zone assignment by adding this line to your ``customization.txt`` file:
+    5. A zone will be assigned to each student in a valid section, who has a overall grade of at least 0.1.  Or you may specify your own minimum overall grade for zone assignment by adding this line to your ``customization.txt`` file:
 
           ``min_overall_for_zone_assignment <MINIMUM GRADE>``
 
 
-7.  **Generate the reports**.  Run
+8.  **Generate the reports**.  Run
 
       ``make``
 
@@ -79,17 +79,17 @@
      Examine these files.  Change ```customization.txt``` & re-run ```make``` as needed.
 
 
-8.  **Upload the files to the server**.  Run:
+9.  **Upload the files to the server**.  Run:
 
       ```make push```
 
 
-9. Confirm the individual ``<username>_summary.html`` and ``<username>_message.html`` files have been copied here:
+10. Confirm the individual ``<username>_summary.html`` and ``<username>_message.html`` files have been copied here:
 
     ``/var/local/hss/courses/<semester>/<course>/reports/summary_html/``
 
 
-10.  Enable student viewing of these files.  Edit ```/var/local/hss/courses/<semester>/<course>/config/class.json```.  
+11.  Enable student viewing of these files.  Edit ```/var/local/hss/courses/<semester>/<course>/config/class.json```.  
 
       Change XXXXX to "true".
 
