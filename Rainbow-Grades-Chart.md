@@ -73,9 +73,9 @@
       ```make push```
 
 
-9. Confirm the individual username_summary.html and username_message.html files have been copied here:
+9. Confirm the individual ``<username>_summary.html`` and ``<username>_message.html`` files have been copied here:
 
-    ``/var/local/hss/courses/<semester>/<course>/reports/summary_html``
+    ``/var/local/hss/courses/<semester>/<course>/reports/summary_html/``
 
 
 10.  Enable student viewing of these files.  Edit ```/var/local/hss/courses/<semester>/<course>/config/class.json```.  
