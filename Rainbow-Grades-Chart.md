@@ -53,6 +53,10 @@
 
        ``<lastname>  <firstname>  <username>  <building>  <room>  <zone>  <time>``
 
+     5. A zone will be assigned to each student in a valid section, who has a overall grade of at least 0.1.  Or you may specify your own minimum overall grade for zone assignment by adding this line to your ``customization.txt`` file:
+
+          ``min_overall_for_zone_assignment <MINIMUM GRADE>``
+
 
 7.  **Generate the reports**.  Run
 
