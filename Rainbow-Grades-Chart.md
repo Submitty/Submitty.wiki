@@ -1,8 +1,6 @@
-DRAFT....
-
 ## INSTRUCTOR: Rainbow Grades Chart
 
-1. **Export the grades from the TA grading system / database.**    
+1. **Export the grades from the TA grading system / database**    
 
    Go to the TA grading website.  From the top menu, select "Grading Tools" -> "Generate Grade Summaries", then Click "Generate Grade Summaries".  After a brief pause you should get confirmation that it created the grade summary report for each student.  
 
@@ -13,23 +11,16 @@ DRAFT....
 
 2. **Obtain the Rainbow Grades Chart Software**
 
-    On your local computer (recommended so you can preview the results before posting), grab the software from:     
+    On your local computer (recommended so you can preview the results before posting), checkout this repository so you have access to the [Rainbow Grades code](https://github.com/RCOS-Grading-Server/HWserver/tree/master/RainbowGrades).
 
-    ``https://github.com/RCOS-Grading-Server/HWserver/tree/rainbow_grades/RainbowGrades``
 
-    (currently only available in the rainbow_grades branch)
+3.  **Make a directory for preparing the grades**  If you have a repository/dropbox for your course, put it there!  Copy the [SAMPLE_Makefile](https://github.com/RCOS-Grading-Server/HWserver/blob/master/RainbowGrades/SAMPLE_Makefile) and [SAMPLE_customization.txt](https://github.com/RCOS-Grading-Server/HWserver/blob/master/RainbowGrades/SAMPLE_customization.txt) to that new directory.  Change the names to ``Makefile`` & ``customization.txt``.
 
-    You'll need to edit the Makefile to insert the semester, course, & your username.
 
-3.  Make a directory to work in.  
+4.   **Edit the Makefile**, to set the variables at the top of the file (``USERNAME``, ``RAINBOW_GRADES_DIRECTORY``, ``HWSERVER``, ``REPORTS_DIRECTORY``)
 
-    Copy the [SAMPLE_customization.txt](https://github.com/RCOS-Grading-Server/HWserver/tree/rainbow_grades/RainbowGrades/SAMPLE_customization.txt) file to that directory, name it ``customization.txt``.  
 
-    Copy the [SAMPLE_Makefile.txt](https://github.com/RCOS-Grading-Server/HWserver/tree/rainbow_grades/RainbowGrades/SAMPLE_Makefile.txt) file to that directory, name it ``Makefile``.  
-
-4.   Edit the Makefile, to fix the variables at the top of the file (``USERNAME``, ``RAINBOW_GRADES_DIRECTORY``, ``HWSERVER``, ``REPORTS_DIRECTORY``)
-
-5. Obtain the per student grade summary text files from the server.  Run:
+5. **Download the per student grade summary text files from the server**  Run:
 
       ``make pull`` 
 
@@ -37,9 +28,11 @@ DRAFT....
 
       ``grades_summary/raw_data/<username>_summary.txt``
 
+
 6. **Customize**
 
     Modify the ```customization.txt``` file with the # of labs/hw/tests, max score per lab/hw/test, and optionally the minimum A/B/C/D cutoffs per gradeable item.  NOTE: If you do not specify the cutoffs, the system will use 90%/80%/70%/60% of the max grade.
+
 
 7.  If you'd like to assign zones for the upcoming exam:
 
@@ -68,14 +61,19 @@ DRAFT....
 
        ``grades_summary/individual_summary_html/<student>_summary.html``
 
-       ``grades_summary/individual_summary_html/<student>_priority.html``
+       ``grades_summary/individual_summary_html/<student>_message.html``
 
      Examine these files.  Change ```customization.txt``` & re-run ```make``` as needed.
+
 
 8.  **Upload the files to the server**.  Run:
 
       ```make push```
 
+
 9.  Enable student viewing of these files.  Edit ```/var/local/hss/courses/<semester>/<course>/config/class.json```.  
 
       Change XXXXX to "true".
+
+     (Hmm... maybe this setting went away and it's always enabled?)
+
