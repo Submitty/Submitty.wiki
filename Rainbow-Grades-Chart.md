@@ -73,7 +73,12 @@
       ```make push```
 
 
-9.  Enable student viewing of these files.  Edit ```/var/local/hss/courses/<semester>/<course>/config/class.json```.  
+9. Confirm the individual username_summary.html and username_message.html files have been copied here:
+
+    ``/var/local/hss/courses/f15/csci1200/reports/summary_html``
+
+
+10.  Enable student viewing of these files.  Edit ```/var/local/hss/courses/<semester>/<course>/config/class.json```.  
 
       Change XXXXX to "true".
 
