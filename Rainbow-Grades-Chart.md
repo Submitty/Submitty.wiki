@@ -38,11 +38,13 @@
 
    a.  uncomment the ``display exam_seating`` flag at the top of the file.  
 
-   b.  uncomment the ``exam_seating`` option below
+   b.  uncomment the ``exam_seating`` option below.  This line includes the names of two files, the zone counts file and the seating assignments file.  We'll use ``exam1_zone_counts.txt`` and ``exam1_seating.txt`` in this example.
 
    c.  specify the number of seats you will have per zone in the ``exam1_zone_counts.txt`` file.  Each line of this file should be this format:
 
         ``<ZONE LETTER> <BUILDING> <ROOM> <#>``
+
+   d.  if you'd like to specify zone assignments, you may do so by preparing the file ``exam1_seating.txt`` file yourself.  The program will check that the assignment are valid zones and do not exceed the # of students per zone.  If you do not provide the seating file, students will be randomly assigned to zones.  If you do not assign all of the students in valid sections to a zone, the remaining students will be assigned.  NOTE: This file is overwritten to add any unassigned students.
 
 
 7.  **Generate the reports**.  Run
@@ -76,4 +78,3 @@
       Change XXXXX to "true".
 
      (Hmm... maybe this setting went away and it's always enabled?)
-
