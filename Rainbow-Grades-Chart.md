@@ -14,7 +14,7 @@
     On your local computer (recommended so you can preview the results before posting), checkout this repository so you have access to the [Rainbow Grades code](https://github.com/RCOS-Grading-Server/HWserver/tree/master/RainbowGrades).
 
 
-3.  **Make a directory for preparing the grades**  If you have a repository/dropbox for your course, put it there!  Copy the [SAMPLE_Makefile](https://github.com/RCOS-Grading-Server/HWserver/blob/master/RainbowGrades/SAMPLE_Makefile) and [SAMPLE_customization.txt](https://github.com/RCOS-Grading-Server/HWserver/blob/master/RainbowGrades/SAMPLE_customization.txt) to that new directory.  Change the names to ``Makefile`` & ``customization.txt``.
+3.  **Make a directory for preparing the grades**  If you have a repository/dropbox for your course, put it there!  Copy the [SAMPLE_Makefile](https://github.com/RCOS-Grading-Server/HWserver/blob/master/RainbowGrades/SAMPLE_Makefile) and [SAMPLE_customization.txt](https://github.com/RCOS-Grading-Server/HWserver/blob/master/RainbowGrades/SAMPLE_customization.txt) to that new directory (we'll assume you call it ``grades_summary``).  Change the names to ``Makefile`` & ``customization.txt``.
 
 
 4.   **Edit the Makefile**, to set the variables at the top of the file (``USERNAME``, ``RAINBOW_GRADES_DIRECTORY``, ``HWSERVER``, ``REPORTS_DIRECTORY``)
@@ -36,15 +36,22 @@
 
 7.  If you'd like to assign zones for the upcoming exam:
 
-   a.  uncomment the ``display exam_seating`` flag at the top of the file.  
+    1.  Uncomment the ``display exam_seating`` flag at the top of the file.  
 
-   b.  uncomment the ``exam_seating`` option below.  This line includes the names of two files, the zone counts file and the seating assignments file.  We'll use ``exam1_zone_counts.txt`` and ``exam1_seating.txt`` in this example.
+    2.  Uncomment the ``exam_seating`` option below.  This line includes the names of two files, the zone counts file and the seating assignments file.  We'll use ``exam1_zone_counts.txt`` and ``exam1_seating.txt`` in this example.
 
-   c.  specify the number of seats you will have per zone in the ``exam1_zone_counts.txt`` file.  Each line of this file should be this format:
+    3.  Specify the number of seats you will have per zone in the ``exam1_zone_counts.txt`` file.  Each line of this file should be this format:
 
-        ``<ZONE LETTER> <BUILDING> <ROOM> <#>``
+        ``<ZONE> <BUILDING> <ROOM> <#>``
 
-   d.  if you'd like to specify zone assignments, you may do so by preparing the file ``exam1_seating.txt`` file yourself.  The program will check that the assignment are valid zones and do not exceed the # of students per zone.  If you do not provide the seating file, students will be randomly assigned to zones.  If you do not assign all of the students in valid sections to a zone, the remaining students will be assigned.  NOTE: This file is overwritten to add any unassigned students.
+       Make sure you provide enough total seats across all zones for your students.
+
+
+   4.  If you'd like to specify zone assignments, you may do so by preparing the file ``exam1_seating.txt`` file yourself.  The program will check that the assignment are valid zones and do not exceed the # of students per zone.  If you do not provide the seating file, students will be randomly assigned to zones.  If you do not assign all of the students in valid sections to a zone, the remaining students will be assigned.  NOTE: This seating file is overwritten to add any unassigned students.
+
+       The format of each line of the seating file is:
+
+       ``<lastname>  <firstname>  <username>  <building>  <room>  <zone>  <time>``
 
 
 7.  **Generate the reports**.  Run
