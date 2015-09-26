@@ -89,8 +89,4 @@
     ``/var/local/hss/courses/<semester>/<course>/reports/summary_html/``
 
 
-11.  Enable student viewing of these files.  Edit ```/var/local/hss/courses/<semester>/<course>/config/class.json```.  
-
-      Change XXXXX to "true".
-
-     (Hmm... maybe this setting went away and it's always enabled?)
+11.  View the student-facing submission site and confirm that the data in ``<username>_message.html`` and ``<username>_summary.html`` is presented to the student at the top & bottom of the page (respectively).
