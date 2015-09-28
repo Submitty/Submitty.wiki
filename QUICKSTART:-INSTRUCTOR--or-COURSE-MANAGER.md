@@ -14,7 +14,7 @@
 4. If desired, add and/or comment out assignments in the ```BUILD_csci1200.sh``` script to customize your course.  
   Each ```build_homework``` line in this file corresponds to an assignment configuration.
 
-5. As needed, create or modify the configurations for each assignment.  We recommend that you store your assignment configurations in either a share or private repository as appropriate.
+5. As needed, create or modify the configurations for each assignment.  We recommend that you store your assignment configurations in either a shared or private repository as appropriate.
 
    For more details, please see:
    [Course Management: Assignment Configuration Details](https://github.com/RCOS-Grading-Server/HWserver/wiki/Course-Management:-Assignment-Configuration-Details)
