@@ -34,6 +34,48 @@
 
 
 
+
+## INSTRUCTOR: CREATING STUDENT ACCOUNTS  
+
+For courses requiring subversion repositories:  
+
+ 1.  Edit ```/var/local/hss/instructors/svnlist``` to contain a list of new RCS userids to add (one per line)  
+
+ 2.  Execute:
+
+     ```sudo /usr/local/hss/bin/new.svnuser.pl ```
+
+    If there are no errors, 
+
+      ```sudo apache2ctl graceful```
+
+All other classes:  
+
+1.   Edit ```/var/local/hss/instructors/rcslist``` to contain a list of new RCS userids to add (one per line)  
+
+2.   Execute 
+
+     ```sudo /usr/local/hss/bin/rcsonly.pl```
+
+Add students to database
+
+1.   Get the .xlsx spreadsheet with student registration details for your course.  
+
+2.   Make sure it only contains the header row, and a row for each student in your class (don't delete the header row, don't delete any columns).
+
+     __FIXME: What columns are necessary?__
+
+     __FIXME: Make this work for other universities which have different student data spreadsheets.__
+
+     __FIXME: Make the code check for header row, etc.  Adapt to format of provided data.__
+
+3.   Save this file as a .csv file.
+
+4.   Log in to the hwgrading website.  (You must be an administrator for that course.)
+
+5.   upload classlist... FIXME: FILL IN...
+
+
 ## INSTRUCTOR: TEST & DEBUG YOUR COURSE & ASSIGNMENT CONFIGURATIONS
 
 1.  To manually test your course and assignment configurations, follow the student submitter instructions:
@@ -158,25 +200,3 @@ The database for your course will be named ```hss_csci1200_f15``` (replace ```cs
 ## INSTRUCTOR: MANAGING COURSE GRADES
 
 [Instructions for preparing "Rainbow Grades Chart"](https://github.com/RCOS-Grading-Server/HWserver/wiki/Rainbow-Grades-Chart)
-
-## INSTRUCTOR: CREATING STUDENT ACCOUNTS  
-
-For courses requiring subversion repositories:  
-
- 1.  Edit ```/var/local/hss/instructors/svnlist``` to contain a list of new RCS userids to add (one per line)  
-
- 2.  Execute:
-
-     ```sudo /usr/local/hss/bin/new.svnuser.pl ```
-
-    If there are no errors, 
-
-      ```sudo apache2ctl graceful```
-
-All other classes:  
-
-1.   Edit ```/var/local/hss/instructors/rcslist``` to contain a list of new RCS userids to add (one per line)  
-
-2.   Execute 
-
-     ```sudo /usr/local/hss/bin/rcsonly.pl```
