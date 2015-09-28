@@ -19,4 +19,4 @@ To run the tests:
 phpunit --configuration tests/phpunit.xml
 ```
 
-This will run through all unit tests and then all e2e tests (within Selenium) using Firefox only.
+This will run through all unit tests and then all e2e tests (within Selenium) using Firefox.
