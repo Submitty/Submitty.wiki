@@ -143,7 +143,7 @@ If you have made changes to the configuration for an assignment and want to repr
 
 The database for your course will be named ```hss_csci1200_f15``` (replace ```csci1200``` and ```f15``` with your course id and term).  After the sysadmin has created the database, and populated the users table with the names of all instructors and teaching assistants for this course:
 
-1.  Configure site settings by navigating to the /account/admin-config.php. There hold several options to manage course name, default values, acceptable file extensions for submissions, etc. Configure them as desired.
+1.  Configure site settings by navigating to the /account/admin-config.php (fore example, https://hwgrading/account/admin-config.php?course=csci1100). There are several options to manage course name, default values, acceptable file extensions for submissions, etc. Configure them as desired.
 
 2.  Populate ```relationships_users table```  
     Verify the section_id and determine the user_id of each person being added with:  
