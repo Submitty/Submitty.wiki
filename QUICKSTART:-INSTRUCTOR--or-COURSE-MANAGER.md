@@ -159,10 +159,6 @@ The database for your course will be named ```hss_csci1200_f15``` (replace ```cs
 
 [Instructions for preparing "Rainbow Grades Chart"](https://github.com/RCOS-Grading-Server/HWserver/wiki/Rainbow-Grades-Chart)
 
-## INSTRUCTOR: POST OVERALL STUDENT GRADES
-
-_FIXME: fillin these instructions!_
-
 ## INSTRUCTOR: CREATING STUDENT ACCOUNTS  
 
 For courses requiring subversion repositories:  
