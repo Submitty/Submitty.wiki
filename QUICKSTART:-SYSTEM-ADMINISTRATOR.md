@@ -47,7 +47,7 @@ We suggest you browse this script to see the different key HSS system variables 
 apache2ctl -t  
 
 13. If everything looks ok, restart apache with:  
-service apache restart
+service apache2 restart
 
 14. If there are existing courses in the data directory, it's a good idea to re-build all courses and all assignments.  Note: This does not delete any previously submitted assignments.
 
