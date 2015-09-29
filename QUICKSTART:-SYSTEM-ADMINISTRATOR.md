@@ -41,7 +41,7 @@ We suggest you browse this script to see the different key HSS system variables 
 
 10. Edit /root/bin/gen.middle to make sure $dir is set correctly, the AuthName reflects what you use, and that the "require group" line has the right group name for your course.  
 
-11. copy Docs/sample_apache_config to /etc/apache2/sites-available/submit-ssl.conf  and update the ip address for the VirtualHost, ServerAdmin, ServerName, DocumentRoot, paths, and SSL key locations as needed.
+11. From checked out GIT repository: copy Docs/sample_apache_config to /etc/apache2/sites-available/submit-ssl.conf and update the ip address for the VirtualHost, ServerAdmin, ServerName, DocumentRoot, paths, and SSL key locations as needed.
   
 12. Test apache config with:  
 apache2ctl -t  
