@@ -98,9 +98,10 @@ The system requires a background process that starts automatically and runs cont
   ```/var/local/hss/courses/f15/csci1200/ ```
 
 ## ADMIN: PREPARE DATABASE FOR TA GRADING
-    * Become a DB superuser: ```sudo su postgres```
-    * Enter PostgreSQL: ```psql```
-    * If this is a new install and hsdbu does not exist yet, ```create user hsdbu;```
+
+    * Become a DB superuser: ```sudo su postgres```  
+    * Enter PostgreSQL: ```psql```  
+    * If this is a new install and hsdbu does not exist yet, ```create user hsdbu;```  
     * If you need to wipe out the old course data drop the old database(s) with something like: ```drop database hss_csci1200_s15;```  
 
 For Each course:
