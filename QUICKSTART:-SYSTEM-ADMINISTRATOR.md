@@ -97,23 +97,14 @@ The system requires a background process that starts automatically and runs cont
 
   ```/var/local/hss/courses/f15/csci1200/ ```
 
-4. (Re)Create the database for the course.
+## ADMIN: PREPARE DATABASE FOR TA GRADING
     * Become a DB superuser: ```sudo su postgres```
     * Enter PostgreSQL: ```psql```
     * If this is a new install and hsdbu does not exist yet, ```create user hsdbu;```
-    * If you need to wipe out the old data: ```drop database hss_csci1200_s15;```  
-    * Create course DB: ```create database hss_csci1200_f15 with owner hsdbu;```
-    * Exit PostgreSQL: ```\q```
+    * If you need to wipe out the old course data drop the old database(s) with something like: ```drop database hss_csci1200_s15;```  
 
-## ADMIN: PREPARE DATABASE FOR TA GRADING
-
-_NOTE:  Make sure we have instructions earlier for installation of postgres & creation of the hsdbu database user._
-
-1.  Connect to the Postgres database as the database user (```hsdbu```)
-
-2.  For each course...
-
-    1.  Create database for the class, using the standard prefix, ```hss_```, followed by the course id and term.  
+For Each course:
+    1.  Create database using the standard prefix, ```hss_```, followed by the course id and term.  
         E.g.,  (e.g. ```hss_csci1200_f15```).
 
         create database hss_csci1200_f15 with owner hsdbu;  
