@@ -100,6 +100,7 @@ The system requires a background process that starts automatically and runs cont
 4. (Re)Create the database for the course.
     * Become a DB superuser: ```sudo su postgres```
     * Enter PostgreSQL: ```psql```
+    * If this is a new install and hsdub does not exist yet, ```create user hsdbu;```
     * If you need to wipe out the old data: ```drop database hss_csci1200_s15;```  
     * Create course DB: ```create database hss_csci1200_f15 with owner hsdbu;```
     * Exit PostgreSQL: ```\q```
