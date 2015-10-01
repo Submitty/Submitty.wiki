@@ -104,7 +104,8 @@ The system requires a background process that starts automatically and runs cont
     * If this is a new install and hsdbu does not exist yet, ```create user hsdbu;```  
     * If you need to wipe out the old course data drop the old database(s) with something like: ```drop database hss_csci1200_s15;```  
 
-For Each course:
+For Each course:  
+
     1.  Create database using the standard prefix, ```hss_```, followed by the course id and term.  
         E.g.,  (e.g. ```hss_csci1200_f15```).
 
