@@ -37,11 +37,13 @@ We suggest you browse this script to see the different key HSS system variables 
 
 8. Customize paths in Docs/sample_bin/admin_scripts_setup if you are not using the defaults and then run it to install the scripts used in account creation and apache configuration updates
 
-9. Edit /root/bin/top.txt and /root/bin/bottom.txt to make sure they are pointed at the right path, using the right SSL keys, and have any customizations you need.  
+9. Edit /root/bin/top.txt and /root/bin/bottom.txt to make sure they are pointed at the right path, using the right SSL keys, and have any customizations you need.  (edit SSLCertificateFile, SSLCertificateKeyFile, and comment out SSLCertificatChainFile in bottom.txt if you are using a snakeoil certificate)
 
 10. Edit /root/bin/gen.middle to make sure $dir is set correctly, the AuthName reflects what you use, and that the "require group" line has the right group name for your course.  
 
-11. From checked out GIT repository: copy Docs/sample_apache_config to /etc/apache2/sites-available/submit-ssl.conf and update the ip address for the VirtualHost, ServerAdmin, ServerName, DocumentRoot, paths, and SSL key locations as needed.
+11. From checked out GIT repository: copy Docs/sample_apache_config to /etc/apache2/sites-available/submit-ssl.conf and update the ip address for the VirtualHost, ServerAdmin, ServerName, DocumentRoot, paths, and SSL key locations as needed.  Use
+a2ensite submit-ssl
+to enable the configuration.
   
 12. Test apache config with:  
 apache2ctl -t  
