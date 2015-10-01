@@ -95,9 +95,9 @@ The system requires a background process that starts automatically and runs cont
 
 3.  You can confirm that a directory has been created and populated with initial files in the data directory.  For this example (if you chose the default data directory location) the directory files will be here:
 
-  ```/var/local/hss/courses/f15/csci1200/```  
+  ```/var/local/hss/courses/f15/csci1200/ ```  
 
-## ADMIN: PREPARE DATABASE FOR TA GRADING
+## ADMIN: PREPARE DATABASE FOR TA GRADING  
 
     * Become a DB superuser: ```sudo su postgres```  
     * Enter PostgreSQL: ```psql```  
