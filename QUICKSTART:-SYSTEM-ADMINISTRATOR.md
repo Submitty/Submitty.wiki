@@ -106,37 +106,37 @@ The system requires a background process that starts automatically and runs cont
 
 For Each course:  
 
-    1.  Create database using the standard prefix, ```hss_```, followed by the course id and term.  
-        E.g.,  (e.g. ```hss_csci1200_f15```).
+1.  Create database using the standard prefix, ```hss_```, followed by the course id and term.  
+    E.g.,  (e.g. ```hss_csci1200_f15```).
 
-        create database hss_csci1200_f15 with owner hsdbu;  
+    create database hss_csci1200_f15 with owner hsdbu;  
 
-    2.  Run the sql file for that course
+2.  Run the sql file for that course
 
-       [sql file with database schema](https://github.com/RCOS-Grading-Server/HWserver/blob/master/TAGradingServer/data/tables.sql)  
-        psql -h __DATABASE_HOST__ hss_csci1200_f15 -U hsdbu -f tables.sql  
+   [sql file with database schema](https://github.com/RCOS-Grading-Server/HWserver/blob/master/TAGradingServer/data/tables.sql)  
+    psql -h __DATABASE_HOST__ hss_csci1200_f15 -U hsdbu -f tables.sql  
 
-       [sql file with database inserts](https://github.com/RCOS-Grading-Server/HWserver/blob/master/TAGradingServer/data/inserts.sql)  
-        psql -h __DATABASE_HOST__ hss_csci1200_f15 -U hsdbu -f inserts.sql  
+   [sql file with database inserts](https://github.com/RCOS-Grading-Server/HWserver/blob/master/TAGradingServer/data/inserts.sql)  
+    psql -h __DATABASE_HOST__ hss_csci1200_f15 -U hsdbu -f inserts.sql  
 
       
-    3.  Populate the users table
+3.  Populate the users table
 
-        insert a row for instructor & each TA...  (instructor & head TA should be admin)
+    insert a row for instructor & each TA...  (instructor & head TA should be admin)
 
-        For an admin user:  
+    For an admin user:  
 ```insert into users (user_firstname,user_lastname,user_rcs,user_email,user_is_administrator) values ('First','Last','userid','email@domain',1);``` 
 
-        For a non-admin user:  
+    For a non-admin user:  
 ```insert into users (user_firstname,user_lastname,user_rcs,user_email,user_is_administrator) values ('First','Last','userid','email@domain',0);```
         
-    4.  Populate the sections table.  Add the appropriate number of sections, one per lab, 
+4.  Populate the sections table.  Add the appropriate number of sections, one per lab, 
         plus an extra section or two for students who drop as needed.
 
-        active example:  
+    active example:  
 ```insert into sections (section_title,section_is_enabled) values ('Section 1',1);```
 
-        inactive example:  
+    inactive example:  
 ```insert into sections (section_title,section_is_enabled) values ('Section 2',0);```
 
 
