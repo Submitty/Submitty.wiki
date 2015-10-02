@@ -44,6 +44,90 @@ csci_1200_hw01
 
 ## Customizing your ```config.h``` file
 
+This sample will demonstrate the basic structure of your config.h  **This section is a work in progress.**
+
+```
+#ifndef __CONFIG_H__
+#define __CONFIG_H__
+
+// ===================================================================================
+
+#define ASSIGNMENT_MESSAGE "Hello World!"
+
+// Grading parameters
+// IMPORTANT! Make sure TOTAL_POINTS matches the sum of points among all test cases.
+#define TOTAL_POINTS 20
+#define AUTO_POINTS 20
+#define TA_POINTS 0
+#define EXTRA_CREDIT_POINTS 0
+
+// ===================================================================================
+
+// Test cases
+std::vector<TestCase> testcases
+{
+/************* README AND COMPILATION TESTS *****************/
+    //TestCase::MakeFileExists() is for checking the existence of a file in a submission.
+    TestCase::MakeFileExists(
+        "README",            // Title of test
+        "README.txt",        // File student must submit.
+                             // Per issue #177, README.txt must be capitalized as shown here!
+        TestCasePoints(5)    // Points awarded for submission
+    ),
+
+    // TestCase::MakeCompilation() is for checking that submitted source code will successfully compile
+    // (and perhaps also link)
+    TestCase::MakeCompilation(
+        "Compilation",                                // Title of test
+        "/usr/bin/clang++ -Wall -o a.out -- *.cpp",   // Compilation command line
+        "a.out",                                      // Expected executable
+                                                      // (make sure it matches with command line)
+        TestCasePoints(5),                            // Points awarded for successful compilation
+        {
+            { RLIMIT_NPROC, 10 }                      // 10 additional process
+        }
+    ),
+
+    //Output test cases...
+    //You may have multiple TestCase::MakeTestCase objects for different input/output test cases  
+    TestCase::MakeTestCase(
+        "Output",           // Title of test case
+        "Details go here",  // Details of the test case (as shown by auto grader)
+        "./a.out",          // Command to start student's program.  		
+        TestCasePoints(10),
+        {
+            //For STDOUT output grading
+            new TestCaseComparison(&myersDiffbyLinebyChar,  // Comparison function (full list is shown below)
+            "STDOUT.txt",                                   // Output file
+            "Standard OUTPUT (STDOUT)",                     // Output file description
+            "test1_output.txt",                             // Text file of expected output
+            1.0),                                           // Grade Fraction - must be 1.0 for stdout tests 
+	   
+            //For STDERR output grading (note this is in the same TestCase::MakeTestCase object)
+            new TestCaseComparison(&warnIfNotEmpty,  // Warning function based on expected stderr
+            "STDERR.txt",                            // Output file
+            "Standard ERROR (STDERR)",               // Output file description
+            "",                                      // Text file of expected output
+                                                     // ("" means nothing expected) 
+            0.0)                                     // Grade Fraction - set to 0.0 for stderr.
+        }
+    )
+};
+#endif
+```
+
+List of STDOUT comparison functions:
+* ```myersDiffbyLinebyWord```
+* ```myersDiffbyLineNoWhite```
+* ```myersDiffbyLine```
+* ```myersDiffbyLinebyChar```
+* ```myersDiffbyLinebyCharExtraStudentOutputOK```
+
+List of STDERR warning functions:
+* ```warnIfNotEmpty```
+* ```errorIfNotEmpty```
+* ```errorIfEmpty```
+
 ## Directory Structure
 
 The Directory structure for the instructor source and this repository in relation to csci1200 is shown below.
