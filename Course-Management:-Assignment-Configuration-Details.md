@@ -88,13 +88,14 @@ std::vector<TestCase> testcases
         }
     ),
 
-    //Output test cases...
-    //You may have multiple TestCase::MakeTestCase objects for different input/output test cases  
+    // Output test cases...
+    // You may have multiple TestCase::MakeTestCase objects for different input/output test cases
+    // Text from input test file is sent to STDIN.  
     TestCase::MakeTestCase(
-        "Output",           // Title of test case
-        "Details go here",  // Details of the test case (as shown by auto grader)
-        "./a.out",          // Command to start student's program.  		
-        TestCasePoints(10),
+        "Output",                    // Title of test case
+        "Details go here",           // Details of the test case (as shown by auto grader)
+        "./a.out <test1_input.txt",  // Command to start student's program, with input text file.
+        TestCasePoints(10),          // Points awarded for correct stdout.
         {
             //For STDOUT output grading
             new TestCaseComparison(&myersDiffbyLinebyChar,  // Comparison function (full list is shown below)
