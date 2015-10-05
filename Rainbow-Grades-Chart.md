@@ -11,10 +11,16 @@
 
 2. **Obtain the Rainbow Grades Chart Software**
 
-    On your local computer (recommended so you can preview the results before posting), checkout this repository so you have access to the [Rainbow Grades code](https://github.com/RCOS-Grading-Server/HWserver/tree/master/RainbowGrades).
+    On your local computer (recommended so you can preview the results before posting), checkout this repository so you have access to the [Rainbow Grades code](https://github.com/RCOS-Grading-Server/HWserver/tree/master/RainbowGrades).  We recommend you put this in a convenient top level directory, separate from the materials for a specific course.
 
 
-3.  **Make a directory for preparing the grades**  If you have a repository/dropbox for your course, put it there!  Copy the [SAMPLE_Makefile](https://github.com/RCOS-Grading-Server/HWserver/blob/master/RainbowGrades/SAMPLE_Makefile) and [SAMPLE_customization.txt](https://github.com/RCOS-Grading-Server/HWserver/blob/master/RainbowGrades/SAMPLE_customization.txt) to that new directory (we'll assume you call it ``grades_summary``).  Change the names to ``Makefile`` & ``customization.txt``.
+3.  **Make a directory for preparing the grades**  
+
+    This should not be within the RCOS repository checkout above.
+
+    If you have a repository/dropbox for your course, put it there (and then you can backup the configuration files)
+
+    Copy the [SAMPLE_Makefile](https://github.com/RCOS-Grading-Server/HWserver/blob/master/RainbowGrades/SAMPLE_Makefile) and [SAMPLE_customization.txt](https://github.com/RCOS-Grading-Server/HWserver/blob/master/RainbowGrades/SAMPLE_customization.txt) to that new directory (in the instructions below we'll assume you called the directory ``grades_summary``).  Change the names to ``Makefile`` & ``customization.txt``.
 
 
 4.   **Edit the Makefile**, to set the variables at the top of the file (``USERNAME``, ``RAINBOW_GRADES_DIRECTORY``, ``HWSERVER``, ``REPORTS_DIRECTORY``)
@@ -31,7 +37,7 @@
 
 6. **Customize**
 
-    Modify the ```customization.txt``` file with the # of labs/hw/tests, max score per lab/hw/test, and optionally the minimum A/B/C/D cutoffs per gradeable item.  NOTE: If you do not specify the cutoffs, the system will use 90%/80%/70%/60% of the max grade.
+    Modify the ```customization.txt``` file with the # of labs/hw/tests, max score per lab/hw/test, and optionally the minimum A-/B-/C-/D cutoffs per gradeable item.  NOTE: If you do not specify the cutoffs, the system will use 90%/80%/70%/60% of the max grade.
 
 
 7.  If you'd like to assign zones for the upcoming exam:
