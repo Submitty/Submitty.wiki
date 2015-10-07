@@ -35,7 +35,7 @@ We suggest you browse this script to see the different key HSS system variables 
 
   _NOTE: The ```INSTALL.sh``` script copies code from the repository to the appropriate locations on the system.  As necessary HSS system variables are replaced within these files.  After installation is complete, the git repository may be deleted (but we recommend you leave it around so system upgrades are incremental and fast!). 
 
-8. Customize paths in Docs/sample_bin/admin_scripts_setup if you are not using the defaults and then run it to install the scripts used in account creation and apache configuration updates
+8. Customize paths in Docs/sample_bin/admin_scripts_setup if you are not using the defaults and then run ```Docs/sample_bin/admin_scripts_setup``` to install the scripts used in account creation and apache configuration updates
 
 9. Edit /root/bin/top.txt and /root/bin/bottom.txt to make sure they are pointed at the right path, using the right SSL keys, and have any customizations you need.  (edit SSLCertificateFile, SSLCertificateKeyFile, and comment out SSLCertificatChainFile in bottom.txt if you are using a snakeoil certificate)
 
