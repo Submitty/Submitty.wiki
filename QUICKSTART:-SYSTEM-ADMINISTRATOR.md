@@ -41,10 +41,14 @@ We suggest you browse this script to see the different key HSS system variables 
 
 10. Edit /root/bin/gen.middle to make sure $dir is set correctly, the AuthName reflects what you use, and that the "require group" line has the right group name for your course.  
 
-11. From checked out GIT repository: copy Docs/sample_apache_config to /etc/apache2/sites-available/submit-ssl.conf and update the ip address for the VirtualHost, ServerAdmin, ServerName, DocumentRoot, paths, and SSL key locations as needed.  Use
-a2ensite submit-ssl
-to enable the configuration.
-  
+11. From checked out GIT repository:  
+  ```cp Docs/sample_apache_config /etc/apache2/sites-available/submit-ssl.conf```  
+  ```cp Docs/hwgrading.conf /etc/apache2/sites-available/hwgrading.conf```  
+and update the ip address for the VirtualHost, ServerAdmin, ServerName, DocumentRoot, paths, and SSL key locations as needed.  Use
+```a2ensite submit-ssl```
+```a2ensite hwgrading```
+to enable the configurations.
+
 12. Test apache config with:  
 apache2ctl -t  
 
