@@ -44,7 +44,7 @@ We suggest you browse this script to see the different key HSS system variables 
 11. From checked out GIT repository:  
   ```cp Docs/sample_apache_config /etc/apache2/sites-available/submit-ssl.conf```  
   ```cp Docs/hwgrading.conf /etc/apache2/sites-available/hwgrading.conf```  
-and update the ip address for the VirtualHost, ServerAdmin, ServerName, DocumentRoot, paths, and SSL key locations as needed.  Use
+and update the ip address for the VirtualHost, ServerAdmin, ServerName, DocumentRoot, paths, and SSL key locations as needed.  Use  
 ```a2ensite submit-ssl```  
 ```a2ensite hwgrading```  
 to enable the configurations.
