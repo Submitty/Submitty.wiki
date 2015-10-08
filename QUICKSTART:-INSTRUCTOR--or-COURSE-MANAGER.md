@@ -73,7 +73,8 @@ Add students to database
 
 4.   Log in to the hwgrading website.  (You must be an administrator for that course.)
 
-5.   upload classlist... FIXME: FILL IN...
+5.   upload classlist  
+  Select System Management, Upload Classlist, and then Browse to select the file.
 
 
 ## INSTRUCTOR: TEST & DEBUG YOUR COURSE & ASSIGNMENT CONFIGURATIONS
