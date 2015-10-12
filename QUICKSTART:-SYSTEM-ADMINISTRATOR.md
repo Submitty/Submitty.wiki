@@ -16,13 +16,15 @@ Some Linux server experience will be helpful in utilizing this wiki.
 5. Clone the [GitHub HSS repository](https://github.com/RCOS-Grading-Server/HWserver) to a directory on your local machine.  Checkout the desired branch/commit.
   _NOTE: We suggest placing it in ``` /usr/local/hss/GIT_CHECKOUT_HWserver ```, but this is not required if you cutomize the paths in the install scripts._
 
+  `sudo git clone https://github.com/RCOS-Grading-Server/HWserver.wiki.git`
+
 6. In the top level of the checkout, you'll find the [CONFIGURE.sh] (https://github.com/RCOS-Grading-Server/HWserver/blob/master/CONFIGURE.sh) script.  Run this script.  You must be root/sudo to run this script.
 
- ``` ./CONFIGURE.sh ```
+ ```sudo ./CONFIGURE.sh ```
 
-This script is interactive and will ask for the password for the special database user ```hsdbu``` for the postgres database that stores the TA grades. 
+  This script is interactive and will ask for the password for the special database user ```hsdbu``` for the postgres database that stores the TA grades. 
 
-We suggest you browse this script to see the different key HSS system variables and the hard-coded default values.  The written documentation for this project may assume you are using these default directory paths and names for special users & groups.   _NOTE: Options for customization of these variables through this script will be available in future releases.  The CONFIGURE.sh script creates an INSTALL.sh script, in the same directory._
+  We suggest you browse this script to see the different key HSS system variables and the hard-coded default values.  The written documentation for this project may assume you are using these default directory paths and names for special users & groups.   _NOTE: Options for customization of these variables through this script will be available in future releases.  The CONFIGURE.sh script creates an INSTALL.sh script, in the same directory._
 
 
 7. As root/sudo, run the INSTALL.sh script.  _NOTE: This is a copy of the [bin/INSTALL_template.sh] (https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/INSTALL_template.sh) script, with the key HSS system variables filled in.  IMPORTANT:  This script is only readable by sudo/root because it stores in the database password._
@@ -33,7 +35,7 @@ We suggest you browse this script to see the different key HSS system variables 
 
  ``` sudo ./INSTALL.sh clean ```
 
-  _NOTE: The ```INSTALL.sh``` script copies code from the repository to the appropriate locations on the system.  As necessary HSS system variables are replaced within these files.  After installation is complete, the git repository may be deleted (but we recommend you leave it around so system upgrades are incremental and fast!). 
+  _NOTE: The ```INSTALL.sh``` script copies code from the repository to the appropriate locations on the system.  As necessary HSS system variables are replaced within these files.  After installation is complete, the git repository may be deleted (but we recommend you leave it around so system upgrades are incremental and fast!)._
 
 8. Customize paths in Docs/sample_bin/admin_scripts_setup if you are not using the defaults and then run ```Docs/sample_bin/admin_scripts_setup``` to install the scripts used in account creation and apache configuration updates
 
@@ -50,10 +52,10 @@ and update the ip address for the VirtualHost, ServerAdmin, ServerName, Document
 to enable the configurations.
 
 12. Test apache config with:  
-apache2ctl -t  
+`apache2ctl -t`
 
 13. If everything looks ok, restart apache with:  
-service apache2 restart
+`service apache2 restart`
 
 14. If there are existing courses in the data directory, it's a good idea to re-build all courses and all assignments.  Note: This does not delete any previously submitted assignments.
 
