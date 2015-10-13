@@ -46,7 +46,7 @@ csci_1200_hw01
 
 This sample will demonstrate the basic structure of your config.h  **This section is a work in progress.**
 
-```
+```C++
 #ifndef __CONFIG_H__
 #define __CONFIG_H__
 
