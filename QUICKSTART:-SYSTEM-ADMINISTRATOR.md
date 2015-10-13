@@ -16,7 +16,7 @@ Some Linux server experience will be helpful in utilizing this wiki.
 5. Clone the [GitHub HSS repository](https://github.com/RCOS-Grading-Server/HWserver) to a directory on your local machine.  Checkout the desired branch/commit.
   _NOTE: We suggest placing it in ``` /usr/local/hss/GIT_CHECKOUT_HWserver ```, but this is not required if you cutomize the paths in the install scripts._
 
-  `sudo git clone https://github.com/RCOS-Grading-Server/HWserver.wiki.git`
+  `sudo git clone https://github.com/RCOS-Grading-Server/HWserver.git`
 
 6. In the top level of the checkout, you'll find the [CONFIGURE.sh] (https://github.com/RCOS-Grading-Server/HWserver/blob/master/CONFIGURE.sh) script.  Run this script.  You must be root/sudo to run this script.
 
