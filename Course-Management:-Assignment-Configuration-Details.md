@@ -84,7 +84,7 @@ std::vector<TestCase> testcases
                                                       // (make sure it matches with command line)
         TestCasePoints(5),                            // Points awarded for successful compilation
         {
-            { RLIMIT_NPROC, 10 }                      // 10 additional process
+            { RLIMIT_NPROC, 10 }                      // RLIMITs specify bounds of auto grader
         }
     ),
 
@@ -115,6 +115,26 @@ std::vector<TestCase> testcases
     )
 };
 #endif
+```
+
+List of applicable RLIMIT properties and default settings
+```
+RLIMIT_CPU           10                  // 10 seconds per test
+RLIMIT_FSIZE         100*1000            // 100 KB created file size
+RLIMIT_DATA          500*1000*1000       // 500 MB heap
+RLIMIT_STACK         500*1000*1000       // 500 MB stack
+RLIMIT_CORE          0                   // Don't allow core files
+RLIMIT_RSS           RLIM_INFINITY       // Deprecated
+RLIMIT_NPROC         0                   // No additional processes
+RLIMIT_NOFILE        100                 // 100 file descriptors
+RLIMIT_MEMLOCK       500*1000*1000       // 500 MB RAM
+RLIMIT_AS            1*1000*1000*1000    // 1 GB virtual memory address space
+RLIMIT_LOCKS         100                 // 100 files open
+RLIMIT_SIGPENDING    0
+RLIMIT_MSGQUEUE      0
+RLIMIT_NICE          RLIM_INFINITY
+RLIMIT_RTPRIO        0
+RLIMIT_RTTIME        0
 ```
 
 List of STDOUT comparison functions:
