@@ -7,6 +7,8 @@
 
   ``` cd /var/local/hss/courses/f15/csci1200/ ```
 
+    _NOTE: If your course is cross-listed (e.g., 4000 level for undergraduates 6000 level for graduate students), you probably want to choose just one course number for the directory.  You can assign students to different sections ("lab sections") to help organize the rainbow grades chart._
+
 3. In that directory, you'll find a copy of the  [build_course.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/build_course.sh), named ```BUILD_csci1200.sh``` containing customizations for your course.  
 
    _NOTE: The configuration starts with a few sample assignment configurations from the repository that will help developers test the installation._  
