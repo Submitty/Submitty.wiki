@@ -151,40 +151,37 @@ List of STDERR warning functions:
 
 ## Directory Structure
 
-The Directory structure for the instructor source and this repository in relation to csci1200 is shown below.
+This is the server's directory structure for a course.  Directories/files listed in braces (e.g. ```{semesters}```) indicate a _set of_ directories/files, while those without braces are _specific_ directories/files.
+
 ```
-.
-├── bin
-│   ├── grade_students.sh
-│   └── untrusted_runscript
-├── courses
-│   └── s15
-│       └── csci1200
-│           ├── bin
-│           │   └── hw1
-│           │       ├── compile.out
-│           │       ├── configure.out
-│           │       ├── run.out
-│           │       └── validate.out
-│           ├── config
-│           │   ├── class.json
-│           │   └── hw1_assignment_config.json
-│           ├── hwconfig
-│           │   └── hw1
-│           │       ├── CMakeLists.txt
-│           │       ├── config.h
-│           │       ├── test_input
-│           │       └── test_output
-│           ├── submissions
-│           ├── test_input
-│           │   └── hw1
-│           │       ├── example.txt
-│           │       ├── gettysburg_address.txt
-│           │       └── long_word.txt
-│           └── test_output
-│               └── hw1
-├── gradingcode (Clone Repository here)
-├── public -> gradingcode/public
-├── setup.sh
-└── to_be_graded
+var
+└── local
+    └── hss
+        └── courses
+            └── {semesters}
+                └── {courses}
+                    ├── bin
+                    |   └── {course assignments}
+                    |       └── {autograder executables}
+                    ├── config
+                    |   └── {course and assignment json config files}
+                    ├── results
+                    |   └── {course assignments}
+                    |       └── {students}
+                    |           └── {submissions}
+                    |               └── {grades, logs, myers-diff data}
+                    ├── submissions
+                    |   └── {course assignments}
+                    |       └── {students}
+                    |           └── {submissions}
+                    |               └── {student source code, readme, timestamp}
+                    ├── test_code
+                    |   └── {course assignments}
+                    |       └── {instructor source code files used in assignment}
+                    ├── test_input
+                    |   └── {course assignments}
+                    |       └── {input text files used for grading}
+                    └── test_output
+                        └── {course assignments}
+                            └── {text files of expected outputs}
 ```
