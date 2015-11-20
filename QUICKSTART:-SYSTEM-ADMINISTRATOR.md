@@ -114,35 +114,50 @@ For Each course:
 1.  Create database using the standard prefix, ```hss_```, followed by the course id and term.  
     E.g.,  (e.g. ```hss_csci1200_f15```).
 
+    ```sql
     create database hss_csci1200_f15 with owner hsdbu;  
-
-2.  Run the sql file for that course
+    ```
+2.  Run the sql file for that course (replace ```{DATABASE_HOST}``` with database's hostname.  e.g. ```localhost```, ```csdb3.cs.rpi.edu```)
 
    [sql file with database schema](https://github.com/RCOS-Grading-Server/HWserver/blob/master/TAGradingServer/data/tables.sql)  
-    psql -h __DATABASE_HOST__ hss_csci1200_f15 -U hsdbu -f tables.sql  
-
+    ```
+    psql -h {DATABASE_HOST} hss_csci1200_f15 -U hsdbu -f tables.sql
+    ```
    [sql file with database inserts](https://github.com/RCOS-Grading-Server/HWserver/blob/master/TAGradingServer/data/inserts.sql)  
-    psql -h __DATABASE_HOST__ hss_csci1200_f15 -U hsdbu -f inserts.sql  
-
+    ```
+    psql -h {DATABASE_HOST} hss_csci1200_f15 -U hsdbu -f inserts.sql  
+    ```
       
 3.  Populate the users table
 
     insert a row for instructor & each TA...  (instructor & head TA should be admin)
 
     For an admin user:  
-```insert into users (user_firstname,user_lastname,user_rcs,user_email,user_is_administrator) values ('First','Last','userid','email@domain',1);``` 
+    ```sql
+    insert into users (user_firstname,user_lastname,user_rcs,user_email,user_is_administrator)
+    values ('First','Last','userid','email@domain',1);
+    ``` 
 
     For a non-admin user:  
-```insert into users (user_firstname,user_lastname,user_rcs,user_email,user_is_administrator) values ('First','Last','userid','email@domain',0);```
+    ```sql
+    insert into users (user_firstname,user_lastname,user_rcs,user_email,user_is_administrator)
+    values ('First','Last','userid','email@domain',0);
+    ```
         
 4.  Populate the sections table.  Add the appropriate number of sections, one per lab, 
         plus an extra section or two for students who drop as needed.
 
     active example:  
-```insert into sections (section_title,section_is_enabled) values ('Section 1',1);```
+    ```sql
+    insert into sections (section_title,section_is_enabled)
+    values ('Section 1',1);
+    ```
 
     inactive example:  
-```insert into sections (section_title,section_is_enabled) values ('Section 2',0);```
+    ```sql
+    insert into sections (section_title,section_is_enabled)
+    values ('Section 2',0);
+    ```
 
 
     _Note: The instructions for database management continue on the [QUICKSTART: INSTRUCTOR or COURSE MANAGER](https://github.com/RCOS-Grading-Server/HWserver/wiki/QUICKSTART:-INSTRUCTOR--or-COURSE-MANAGER) page._
