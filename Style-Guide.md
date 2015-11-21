@@ -8,6 +8,10 @@ The main languages that undergo style critiques on code contributions are C++, J
 ## PHP
 For PHP, please follow the PSR's as laid out by the language developers. Primarily of interest is [PSR-1](http://www.php-fig.org/psr/psr-1/) and [PSR-2](http://www.php-fig.org/psr/psr-2/), PSR-4 does lay down some useful info about Namespaces in conjunction with autoloading (which is necessary for any new classes added to the system to ensure proper autoloading).
 
+#### Variable Names
+Variable names should be all lowercase and have underscores for distinction between words in the variable.  
+```$this_is_variable ```
+
 ## Python
 For Python, please follow the guidelines laid out in [PEP-8](https://www.python.org/dev/peps/pep-0008/). Your code should pass through [Pylint](http://www.pylint.org/) without issue. 
 
