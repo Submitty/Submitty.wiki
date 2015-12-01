@@ -41,7 +41,7 @@ The `validation` directory contains author-provided files to be checked against 
 
 `__init__.py`
 -------------
-`__init__.py` defines the exact function of a test. A commented example of such a file is provided at http://github.com/RCOS-Grading-Server/HWserver/tests/integrationTests/tests/json/__init__.py.
+`__init__.py` defines the exact function of a test. A commented example of such a file is provided in `tests/integrationTests/tests/json/__init__.py`.
 
 Installing and Running Tests
 ----------------------------
