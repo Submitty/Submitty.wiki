@@ -69,14 +69,27 @@ Add students to database
     
         1. Do _not_ edit the class list spreadhseet as given to you by a department administrative assistant.
 
-        2. Do convert the spreadsheet to a CVS (comma delimited) using Microsoft Office Excel, Libre Office Calc, or other similar spreadsheet software.
+        2. Do convert the spreadsheet to a CSV file (comma delimited) using Microsoft Office Excel, Libre Office Calc, or other similar spreadsheet software.
 
-    * __Instructors at other Universities:__  Currently, the CSV expected is designed around RPI enrollment data.  To imitate: create a CSV, comma delimited, with 23 columns per row.  The first row can be all empty data (but the commas need to exist).  In the remaining rows (count 0 based):
+    * __Instructors at other Universities:__  Currently, the CSV file expected is designed around RPI's enrollment data.  To imitate:
 
-        1. Column 6: Student's enrolled section ID (Integer value)
+        1. Create a CSV, comma delimited, with 23 columns/fields per row.
 
+        2. The first row is header information.  It is skipped, but must exist.  Since it is skipped, each column/field of the first row can be all empty data.
 
-     __FIXME: What columns are necessary?__
+        3. In the remaining rows (__count 0 based__):
+
+            * Column 6: Student's enrolled section ID (integer value)
+
+            * Column 11: Student's last name
+
+            * Column 12: Student's first name
+
+            * Column 14: Student's university email address
+
+                * The student's e-mail address is used to determine the student's campus computer systems identification.  e.g. ```doej@anyuniversity.edu``` will imply ```doej``` as the student's campus computer systems identification.  __This column/field _cannot_ be empty.__
+
+            * The remaining columns/fields are ignored and can be empty.
 
      __FIXME: Make this work for other universities which have different student data spreadsheets.__
 
