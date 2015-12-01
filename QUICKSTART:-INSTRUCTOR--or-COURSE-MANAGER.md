@@ -67,9 +67,9 @@ Add students to database
 
     * __RPI Computer Science Instructors:__
     
-        1. Do _not_ edit the class list spreadhseet as given to you by a department administrative assistant.
+        * Do _not_ edit the class list spreadhseet as given to you by a department administrative assistant.
 
-        2. Do convert the spreadsheet to a CSV file (comma delimited) using Microsoft Office Excel, Libre Office Calc, or other similar spreadsheet software.
+        * Do convert the spreadsheet to a CSV file (comma delimited) using Microsoft Office Excel, Libre Office Calc, or other similar spreadsheet software.
 
     * __Instructors at other Universities:__  Currently, the CSV file expected is designed around RPI's enrollment data.  To imitate:
 
