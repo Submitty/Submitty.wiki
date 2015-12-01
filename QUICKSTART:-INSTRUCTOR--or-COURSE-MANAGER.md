@@ -65,17 +65,26 @@ Add students to database
 
 2.   Make sure it only contains the header row, and a row for each student in your class (don't delete the header row, don't delete any columns).
 
+    * __RPI Computer Science Instructors:__
+    
+        1. Do _not_ edit the class list spreadhseet as given to you by a department administrative assistant.
+
+        2. Do convert the spreadsheet to a CVS (comma delimited) using Microsoft Office Excel, Libre Office Calc, or other similar spreadsheet software.
+
+    * __Instructors at other Universities:__  Currently, the CSV expected is designed around RPI enrollment data.  To imitate: create a CSV, comma delimited, with 23 columns per row.  The first row can be all empty data (but the commas need to exist).  In the remaining rows (count 0 based):
+
+        1. Column 6: Student's enrolled section ID (Integer value)
+
+
      __FIXME: What columns are necessary?__
 
      __FIXME: Make this work for other universities which have different student data spreadsheets.__
 
      __FIXME: Make the code check for header row, etc.  Adapt to format of provided data.__
 
-3.   Save this file as a .csv file.
+3.   Log in to the hwgrading website.  (You must be an administrator for that course.)
 
-4.   Log in to the hwgrading website.  (You must be an administrator for that course.)
-
-5.   upload classlist  
+4.   upload classlist  
   Select System Management, Upload Classlist, and then Browse to select the file.
 
 
