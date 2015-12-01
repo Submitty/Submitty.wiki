@@ -91,9 +91,7 @@ Add students to database
 
             * The remaining columns/fields are ignored and can be empty.
 
-     __FIXME: Make this work for other universities which have different student data spreadsheets.__
-
-     __FIXME: Make the code check for header row, etc.  Adapt to format of provided data.__
+            * [Issue #239](https://github.com/RCOS-Grading-Server/HWserver/issues/239) is open to address this.
 
 3.   Log in to the hwgrading website.  (You must be an administrator for that course.)
 
