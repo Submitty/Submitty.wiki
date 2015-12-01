@@ -87,7 +87,7 @@ Add students to database
 
             * Column 14: Student's university email address
 
-                * The student's e-mail address is used to determine the student's campus computer systems identification.  e.g. ```doej@anyuniversity.edu``` will imply ```doej``` as the student's campus computer systems identification.  __This column/field _cannot_ be empty.__
+                * The student's e-mail address is used to determine the student's campus computer systems identification.  e.g. ```doej@anyuniversity.edu``` will imply ```doej``` as the student's campus computer systems identification.  This information is currently used to authenticate a student's login to the system.  Therefore, __This column/field _cannot_ be empty.__
 
             * The remaining columns/fields are ignored and can be empty.
 
