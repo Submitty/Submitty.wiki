@@ -7,7 +7,7 @@ Run the automated portion of the install
 `cd /usr/local/hss/GIT_CHECKOUT_HWserver`  
 `./.setup/install_system.sh`  
 
-Install your ssl certificates and update the apache configs in /etc/apache2/sites-available/ to point to them  
+Install your ssl certificates and update the apache configs in /etc/apache2/sites-available/ to use them  
 
 edit /etc/pam.d/common-passwd to set your password requirements  
 
