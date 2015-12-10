@@ -21,10 +21,10 @@ If all valid users already have an account on the machine, one way to do this is
 'adduser instructor course01_tas_www'  
 
 1. Give limited sudo to instructors  
-update the sudoers file using `visudo` and add an entry at the end:  
-%course_builders	ALL=(ALL:ALL) /usr/local/hss/bin/new.svnuser.pl,/usr/local/hss/bin/rcsonly.pl,/usr/sbin/apache2ctl,/usr/local/hss/bin/validate.svn.pl,/usr/local/hss/bin/validate.rcs.pl
+  update the sudoers file using `visudo` and add an entry at the end:  
+%course_builders	ALL=(ALL:ALL) /usr/local/hss/bin/new.svnuser.pl,/usr/local/hss/bin/rcsonly.pl,/usr/sbin/apache2ctl,/usr/local/hss/bin/validate.svn.pl,/usr/local/hss/bin/validate.rcs.pl  
 
-add the instructor(s) to the course_builders group  
+  add the instructor(s) to the course_builders group  
 
 1. set up ssh keys for hwcron to be able to connect to the subversion server without a password  
 `su hwcron`  
