@@ -3,7 +3,7 @@
 The Homework Submission Server is currently supported _only_ on Ubuntu 14.04 (Trusty Tahr) Server.
 Some Linux server experience will be helpful in utilizing this wiki. 
 
-1. Virtual Machine (VM) Setup
+1. Virtual Machine (VM) Setup  
   [Using Virtual Box](https://docs.google.com/document/d/198CYDic6g3Wxofnr67toRETvSrSXXyePbWjxWEc_Qeo/edit?usp=sharing)  
 
 2. [Installing Ubuntu 14.04 Server Edition] (https://github.com/RCOS-Grading-Server/HWserver/wiki/Installing-Ubuntu-14.04-server-edition)
