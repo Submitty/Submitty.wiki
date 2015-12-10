@@ -15,7 +15,7 @@ populate **/var/local/hss/instructors/valid** with a list of valid userids
 
 populate groups with authorized users  
 
-update the sudoers file using **visudo**  
+update the sudoers file using `visudo`  
 
 set up ssh keys for hwcron to be able to connect to the subversion server without a password  
 
