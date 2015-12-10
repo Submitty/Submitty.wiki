@@ -8,3 +8,4 @@
 
 5. `vagrant up`  
 
+6. The VM is ready to use in an isolated development environment.  See .setup/install_system.sh for details of userid and password combinations.  
