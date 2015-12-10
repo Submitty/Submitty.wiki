@@ -4,7 +4,7 @@
 
 3. Clone [the repository](https://github.com/RCOS-Grading-Server/HWserver.git /usr/local/hss/GIT_CHECKOUT_HWserver)  
 
-4. cd /usr/local/hss/GIT_CHECKOUT_HWserver  
+4. `cd /usr/local/hss/GIT_CHECKOUT_HWserver`  
 
-5. vagrant up  
+5. `vagrant up`  
 
