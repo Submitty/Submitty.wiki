@@ -17,8 +17,8 @@ If all valid users already have an account on the machine, one way to do this is
 `ls /home > /var/local/instructors/valid`
 
 1. populate groups with authorized users as appropriate, along the lines of:  
-'adduser instructor course01'  
-'adduser instructor course01_tas_www'  
+`adduser instructor course01`  
+`adduser instructor course01_tas_www`  
 
 1. Give limited sudo to instructors  
   update the sudoers file using `visudo` and add an entry at the end:  
