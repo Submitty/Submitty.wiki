@@ -1,12 +1,10 @@
 1. After installing the operating system, clone the git repository:  
 `mkdir -p /usr/local/hss`  
-
-`git clone https://github.com/RCOS-Grading-Server/HWserver.git /usr/local/hss/GIT_CHECKOUT_HWserver`  
+`git clone https://github.com/RCOS-Grading-Server/HWserver.git /usr/local/hss/GIT_CHECKOUT_HWserver`
 
 2. Run the automated portion of the install  
 `cd /usr/local/hss/GIT_CHECKOUT_HWserver`  
-
-`./.setup/install_system.sh`  
+`./.setup/install_system.sh`
 
 3. Install your ssl certificates and update the apache configs in /etc/apache2/sites-available/ to use them  
 
