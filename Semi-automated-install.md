@@ -32,4 +32,4 @@ If all valid users already have an account on the machine, one way to do this is
 `ssh-copy-id hwcron@`_dbhost_    
 
 1. add postgres to the shadow group on your database machine so that it can access the system file for authentication  
-`adduser postgres shadow'  
+`adduser postgres shadow`  
