@@ -3,12 +3,12 @@
 
 `git clone https://github.com/RCOS-Grading-Server/HWserver.git /usr/local/hss/GIT_CHECKOUT_HWserver`  
 
-1. Run the automated portion of the install  
+2. Run the automated portion of the install  
 `cd /usr/local/hss/GIT_CHECKOUT_HWserver`  
 
 `./.setup/install_system.sh`  
 
-1. Install your ssl certificates and update the apache configs in /etc/apache2/sites-available/ to use them  
+3. Install your ssl certificates and update the apache configs in /etc/apache2/sites-available/ to use them  
 
 1. edit **/etc/pam.d/common-passwd** to set your password requirements  
 
