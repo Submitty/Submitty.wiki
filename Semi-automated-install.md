@@ -1,4 +1,3 @@
-# Semi-automated install  
 After installing the operating system, clone the git repository:  
 `mkdir -p /usr/local/hss`  
 `git clone https://github.com/RCOS-Grading-Server/HWserver.git /usr/local/hss/GIT_CHECKOUT_HWserver`  
