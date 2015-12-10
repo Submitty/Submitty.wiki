@@ -9,9 +9,9 @@ Run the automated portion of the install
 
 Install your ssl certificates and update the apache configs in /etc/apache2/sites-available/ to use them  
 
-edit /etc/pam.d/common-passwd to set your password requirements  
+edit **/etc/pam.d/common-passwd** to set your password requirements  
 
-populate VALID with a list of valid users  
+populate **/var/local/hss/instructors/valid** with a list of valid userids  
 
 populate groups with authorized users  
 
