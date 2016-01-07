@@ -124,11 +124,11 @@ For Each course:
     ```
 2.  Run the sql file for that course (replace ```{DATABASE_HOST}``` with database's hostname.  e.g. ```localhost```, ```csdb3.cs.rpi.edu```)
 
-   [sql file with database schema](https://github.com/RCOS-Grading-Server/HWserver/blob/master/TAGradingServer/data/tables.sql)  
+   [sql file with database schema](https://github.com/RCOS-Grading-Server/HWserver/blob/master/TAGradingServer/data/tables.sql) (in /usr/local/hss/GIT_CHECKOUT_HWserver/TAGradingServer/data by default)  
     ```
     psql -h {DATABASE_HOST} hss_csci1200_f15 -U hsdbu -f tables.sql
     ```
-   [sql file with database inserts](https://github.com/RCOS-Grading-Server/HWserver/blob/master/TAGradingServer/data/inserts.sql)   (in /usr/local/hss/GIT_CHECKOUT_HWserver/TAGradingServer/data by default)
+   [sql file with database inserts](https://github.com/RCOS-Grading-Server/HWserver/blob/master/TAGradingServer/data/inserts.sql) (in /usr/local/hss/GIT_CHECKOUT_HWserver/TAGradingServer/data by default)  
     ```
     psql -h {DATABASE_HOST} hss_csci1200_f15 -U hsdbu -f inserts.sql  
     ```
