@@ -128,7 +128,7 @@ For Each course:
     ```
     psql -h {DATABASE_HOST} hss_csci1200_f15 -U hsdbu -f tables.sql
     ```
-   [sql file with database inserts](https://github.com/RCOS-Grading-Server/HWserver/blob/master/TAGradingServer/data/inserts.sql)  
+   [sql file with database inserts](https://github.com/RCOS-Grading-Server/HWserver/blob/master/TAGradingServer/data/inserts.sql)   (in /usr/local/hss/GIT_CHECKOUT_HWserver/TAGradingServer/data by default)
     ```
     psql -h {DATABASE_HOST} hss_csci1200_f15 -U hsdbu -f inserts.sql  
     ```
