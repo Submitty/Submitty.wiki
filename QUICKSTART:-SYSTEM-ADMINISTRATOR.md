@@ -71,27 +71,12 @@ to enable the configurations.
    _FIXME: FILLIN THIS INFORMATION_
 
 
-## ADMIN: CREATE THE CRON JOB
+## ADMIN: CREATE THE CRON JOB  
 
 The system requires a background process that starts automatically and runs continuously, checking for new submissions and promptly grading them in chronological order.   This script must be run as the ```hwcron``` user.
+The INSTALL.sh script automatically creates the cron jobs, but if they do not suit your needs, you may need to modify them.  
 
-1.  Switch to the ```hwcron``` user.  
-
-    ```sudo su hwcron ```
-
-2.  Next, open and edit the ```hwcron``` user's crontab file:
-
-    ```crontab -e```
-
-2.  Add a line to this file, for example:
-
-     ```0,15,30,45  *  *   *   *     /usr/local/hss/bin/grade_students.sh > /dev/null```
-
-    This line will start a background process as the hwcron user every 15 minutes running the [grade_students.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/grade_students.sh).  If there are no homeworks to grade, this process sleeps and re-awakens repeatedly, then terminates after approximately 16 minutes.  
-
-     If it's a busy submission night, each process will run longer than 15 minutes and multiple processes will run in parallel.  Note that the ```grade_students.sh``` script checks for other processes and will terminate early if more than 5 are running simultaneously.   _FIXME:  These constants should be adjustable depending on the specs of the hardware._
-
-3.  Note that standard (non error) output of this script is discarded.  You will want to verify that the standard error output is logged and/or emailed to the appropriate admin/developer, so problems can be promptly addressed.
+Note that standard (non error) output of this script is discarded.  You will want to verify that the standard error output is logged and/or emailed to the appropriate admin/developer, so problems can be promptly addressed.
 
 
 ## ADMIN: COURSE CREATION INSTRUCTIONS 
