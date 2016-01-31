@@ -21,7 +21,13 @@
    For more details, please see:
    [Course Management: Assignment Configuration Details](https://github.com/RCOS-Grading-Server/HWserver/wiki/Course-Management:-Assignment-Configuration-Details)
 
-6. Edit the ```config/class.json``` file for your course.  Each time you add an assignment, you will add an entry for that assignment.  Be sure to use the same id as in your BUILD_csci1200.sh script.  
+6. Edit the ```config/class.json``` file for your course.  
+
+  First, you'll want to add yourself and other instructors/TAs to the ```dev_team``` list.  
+
+  ```"dev_team": [ "smithj", "jonesa", "brownt" ],```
+
+  Each time you add an assignment, you will add an entry for that assignment.  Be sure to use the same id as in your BUILD_csci1200.sh script.  
 
   For more details, please see: _FIXME: FILL IN PAGE OF DOCUMENTATION ON CLASS CONFIGURATION_.
 
