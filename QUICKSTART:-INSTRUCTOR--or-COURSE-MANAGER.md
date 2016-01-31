@@ -45,9 +45,15 @@
 
 ## INSTRUCTOR: CREATING STUDENT ACCOUNTS  
 
+The instructions below will grant access to students in your course to the homework submission site.  
+
+_Note:  When you need to add a few late add students to your course, you only need to put the userids for the new accounts in this file.  All previously added accounts are unchanged.  Similarly, if you include the userid of a student who already has an account, it will not change that account._
+
+When finished creating accounts, delete all of the names from the file, so it is ready for the next instructor to add their students.
+
 For courses requiring subversion repositories:  
 
- 1.  Edit ```/var/local/hss/instructors/svnlist``` to contain a list of new RCS userids to add (one per line)  
+ 1.  Edit ```/var/local/hss/instructors/svnlist``` to contain a list of new RCS userids to add (one per line).   
 
  2.  Execute:
 
