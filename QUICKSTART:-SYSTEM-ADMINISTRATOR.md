@@ -42,13 +42,13 @@ Some Linux server experience will be helpful in utilizing this wiki.
 
   _NOTE: The ```INSTALL.sh``` script copies code from the repository to the appropriate locations on the system.  As necessary HSS system variables are replaced within these files.  After installation is complete, the git repository may be deleted (but we recommend you leave it around so system upgrades are incremental and fast!)._
 
-8. ``` sudo ./bin/setcsvfields W X Y Z ```
+8. ` sudo ./bin/setcsvfields W X Y Z `
 
-  Professors and TAs will upload either an XLSX or CSV spreadsheet of their student classlist.  This command will set what fields from the spreadsheet represent students' `first name (W)`, `last name (X)`, `campus e-mail (Y)`, and `lab Section ID (Z)`.
+  Professors and TAs will upload either an XLSX or CSV spreadsheet of their student classlist.  This command will set what fields from the spreadsheet represent students' `first name (W)`, `last name (X)`, `campus e-mail (Y)`, and `lab Section ID (Z)`.  __Be careful that campus my change this format between semesters, and in that case, this command will need to be re-run.__
 
-  Be careful that campus my change this format between semesters, and this command will need to be re-run in that case.
+  _For example:  If the students' first name is column 13, last name is column 12, e-mail is column 15, and section ID is column 7, then the command is_
 
-  For example:  If the students' first name is column 13, last name is column 12, e-mail is column 15, and section ID is column 7, then the command is `sudo ./bin/setcsvfields 13 12 15 7`
+  ` sudo ./bin/setcsvfields 13 12 15 7 `
 
 9. Customize paths in Docs/sample_bin/admin_scripts_setup if you are not using the defaults and then run ```Docs/sample_bin/admin_scripts_setup``` to install the scripts used in account creation and apache configuration updates
 
