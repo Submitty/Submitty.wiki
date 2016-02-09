@@ -5,7 +5,7 @@ The Homework Submission Server system allows students to electronically submit p
 
 # Developer / Contributor
 
-As a developer, you'll need to setup the full system on your own computer.  You can do this either as a native install on a dedicated Ubuntu GNU/Linux computer or within a virtual machine on a computer (any operating system) that you use for other purposes.  You will need sudo/root access to setup the system. Below are the steps needed to install and configure the system as necessary on a server (whether an actual machine or a VM). If you want to quickly spin up a VM, look into the instructions for using our [Vagrantfile](https://github.com/RCOS-Grading-Server/HWserver/wiki/VM Install Using Vagrant)
+As a developer, you'll need to setup the full system on your own computer.  You can do this either as a native install on a dedicated Ubuntu GNU/Linux computer or within a virtual machine on a computer (any operating system) that you use for other purposes.  You will need sudo/root access to setup the system. Below are the steps needed to install and configure the system as necessary on a server (whether an actual machine or a VM). If you want to quickly spin up a VM, look into the instructions for using our [Vagrantfile](https://github.com/RCOS-Grading-Server/HWserver/wiki/VM Install Using Vagrant).
 
 1.  First, follow the instructions in the:
 
