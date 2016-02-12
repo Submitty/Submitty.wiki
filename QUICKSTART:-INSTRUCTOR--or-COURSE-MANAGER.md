@@ -81,30 +81,10 @@ Add students to database
     
         * Do _not_ edit the class list spreadhseet as given to you by a department administrative assistant.
 
-        * Do convert the spreadsheet to a CSV file (comma delimited) using Microsoft Office Excel, Libre Office Calc, or other similar spreadsheet software.
+        * You may upload the XLSX spreadsheet as is.  A CSV conversion of the unedited spreadsheet is also acceptable, but not mandatory.
 
-    * __Instructors at other Universities:__  Currently, the CSV file expected is designed around RPI's enrollment data.  To imitate:
-
-        1. Create a CSV, comma delimited, with 23 columns/fields per row.
-
-        2. The first row is header information.  It is skipped, but must exist.  Since it is skipped, each column/field of the first row can be all empty data.
-
-        3. In the remaining rows (__count 0 based__):
-
-            * Column 6: Student's enrolled section ID (integer value)
-
-            * Column 11: Student's last name
-
-            * Column 12: Student's first name
-
-            * Column 14: Student's university email address
-
-                * The student's e-mail address is used to determine the student's campus computer systems identification.  e.g. ```doej@anyuniversity.edu``` will imply ```doej``` as the student's campus computer systems identification.  This information is currently used to authenticate a student's login to the system.  Therefore, __This column/field _cannot_ be empty.__
-
-            * The remaining columns/fields are ignored and can be empty.
-
-            * [Issue #239](https://github.com/RCOS-Grading-Server/HWserver/issues/239) is open to address this.
-
+    * __Instructors at other Universities:__  Your sysadmin can now configure the HSS grading system as to what columns of your class list represent the _students' enrolled section ID_, _students' first name_, _student's last name_, and _students' university e-mail account_ (currently how the computer systems login ID is determined).  Please contact your dept. sysadmin if you are having problems with uploading your spreadsheet.
+     
 3.   Log in to the hwgrading website.  (You must be an administrator for that course.)
 
 4.   upload classlist  
