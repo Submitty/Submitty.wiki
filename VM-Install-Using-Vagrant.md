@@ -2,7 +2,7 @@
 
    These version combinations have been tested (preliminary)  
    On Mac 10.11.3:  VirtualBox 5.0.3 and Vagrant 1.8.1  
-   On Fedora 22:  VirtualBox 4.3 and Vagrant 1.7.2 
+   On Fedora 22:  VirtualBox 4.3 and Vagrant 1.7.2 (networking to host didn't work... might be conflict w/ vmware?)
 
 2. Clone [the repository](https://github.com/RCOS-Grading-Server/HWserver) to somewhere on your OS.
 
