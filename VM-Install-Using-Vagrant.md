@@ -26,14 +26,15 @@ vagrant, postgres, and hsdbu all have database accounts (using same passwords as
 
 The following urls can be used to access the system:
 
-1. https://192.168.56.101 (submission)  
-   https://192.168.56.101/index.php?course=csci1100&semester=f15  (submit to this specific course)   
+1. https://192.168.56.101 (submission)    
 2. https://192.168.56.102 (svn)  
 3. https://192.168.56.103 (grading)
 
 The VM has the following three courses by default and they are all part of semester `f15`:
 
-1. csci1100
+1. csci1100  
+https://192.168.56.101/index.php?course=csci1100&semester=f15
+https://192.168.56.103/index.php?course=csci1100
 2. csci1200
 3. csci2600
 
