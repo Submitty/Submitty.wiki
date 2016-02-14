@@ -12,7 +12,7 @@
 
    Type `vagrant destroy` if you want to discard the whole VM (and then start over with a fresh from scratch VM with another `vagrant up`).  
 
-5. When the VM is "up", you can  Type `vagrant ssh` (from the repository directory) to connect to the VM. You will connect to the VM as user `vagrant` initially.
+5. When the VM is "up", you can type `vagrant ssh` (from the repository directory) to connect to the VM. You will connect to the VM as user `vagrant` initially.
 
 6. When the VM is "up", the following urls can be used to access the system:
 
@@ -20,7 +20,7 @@
       * https://192.168.56.102 (svn)  
       * https://192.168.56.103 (grading)
 
-   From a a web browser on the host machine go to this url:
+   From a web browser on the host machine go to this url:
 
       https://192.168.56.101/index.php?semester=f15&course=csci1100  (submit to this specific semester/course)   
 
