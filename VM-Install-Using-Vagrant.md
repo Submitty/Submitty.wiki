@@ -1,7 +1,7 @@
 1. Download and install [Virtual Box](https://www.virtualbox.org/) and [Vagrant](https://www.vagrantup.com) if you do not have them installed on your computer.  
 
-   These version combinations have been tested (preliminary)
-   On Mac 10.11.3:  VirtualBox 5.0.3 and Vagrant 1.8.1
+   These version combinations have been tested (preliminary)  
+   On Mac 10.11.3:  VirtualBox 5.0.3 and Vagrant 1.8.1  
    On Fedora 22:  VirtualBox 4.3 and Vagrant 1.7.2 
 
 2. Clone [the repository](https://github.com/RCOS-Grading-Server/HWserver) to somewhere on your OS.
