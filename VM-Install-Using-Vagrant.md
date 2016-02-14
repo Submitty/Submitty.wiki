@@ -27,7 +27,7 @@ vagrant, postgres, and hsdbu all have database accounts (using same passwords as
 The following urls can be used to access the system:
 
 1. https://192.168.56.101 (submission)  
-   https://192.168.56.101/index.php?course=csci1100  (submit to this specific course)   
+   https://192.168.56.101/index.php?course=csci1100&semester=f15  (submit to this specific course)   
 2. https://192.168.56.102 (svn)  
 3. https://192.168.56.103 (grading)
 
