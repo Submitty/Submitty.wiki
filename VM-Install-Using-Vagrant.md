@@ -1,5 +1,9 @@
 1. Download and install [Virtual Box](https://www.virtualbox.org/) and [Vagrant](https://www.vagrantup.com) if you do not have them installed on your computer.  
 
+   These version combinations have been tested (preliminary)
+   On Mac 10.11.3:  VirtualBox 5.0.3 and Vagrant 1.8.1
+   On Fedora 22:  VirtualBox 4.3 and Vagrant 1.7.2 
+
 2. Clone [the repository](https://github.com/RCOS-Grading-Server/HWserver) to somewhere on your OS.
 
 3. Navigate to that directory on your computer in a shell/terminal
@@ -20,14 +24,14 @@
       * https://192.168.56.102 (svn)  
       * https://192.168.56.103 (grading)
 
-   From a web browser on the host machine go to this url:
+   To test submissions to a specific semester & course, open a web browser on the host machine go to this url:
 
-      https://192.168.56.101/index.php?semester=f15&course=csci1100  (submit to this specific semester/course)   
+      https://192.168.56.101/index.php?semester=f15&course=csci1100  
 
    Note, you will probably be warned that this is a security risk, that "Your connection is not private".
-   On Chrome, you will override this check by clicking on "Advanced" and then "Proceed to 192.168.0.101(unsafe).
+   On Chrome, you will override this check by clicking on "Advanced" and then "Proceed to 192.168.0.101(unsafe)".
 
-   Sample files for submission are located in this directory:
+   Sample files for submission to the sample homework configurations are located in this directory:
 
    https://github.com/RCOS-Grading-Server/HWserver/tree/master/sample_files/sample_submissions
 
