@@ -136,12 +136,16 @@ For Each course:
     values ('First','Last','userid','email@domain',1);
     ``` 
 
+    NOTE:  The admin user has extra options from the web interface, to create homework rubrics and prepare labs/tests/quizzes/other gradeables for data entry.  It is recommended to have just one person doing this.  Either an instructor or a head TA.  Admin users see all students for data entry to it can be more confusing for routine grading.
+
     For a non-admin user:  
     ```sql
     insert into users (user_firstname,user_lastname,user_rcs,user_email,user_is_administrator)
     values ('First','Last','userid','email@domain',0);
     ```
         
+    NOTE: Most TAs should be non-admin users. 
+
 4.  Populate the sections table.  Add the appropriate number of sections, one per lab, 
         plus an extra section or two for students who drop as needed.
 
@@ -156,6 +160,14 @@ For Each course:
     insert into sections (section_title,section_is_enabled)
     values ('Section 2',0);
     ```
+
+5.  Populate the relationships_users table
+
+    FIXME: add sql commands...
+
+    each non admin user has one line for each lab section they are assigned to.
+
+    for lab data entry (and also test/quiz/other data entry?) non admin users are only shown the students in their sections 
 
 
     _Note: The instructions for database management continue on the [QUICKSTART: INSTRUCTOR or COURSE MANAGER](https://github.com/RCOS-Grading-Server/HWserver/wiki/QUICKSTART:-INSTRUCTOR--or-COURSE-MANAGER) page._
