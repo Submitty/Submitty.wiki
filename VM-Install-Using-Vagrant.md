@@ -28,8 +28,11 @@
 
       https://192.168.56.101/index.php?semester=f15&course=csci1100  
 
-   Note, you will probably be warned that this is a security risk, that "Your connection is not private".
-   On Chrome, you will override this check by clicking on "Advanced" and then "Proceed to 192.168.0.101(unsafe)".
+   Note, you will probably be warned that this is a security risk.  
+
+   On Chrome it will say something like "Your connection is not private".  You can override this check by clicking on "Advanced" and then "Proceed to 192.168.0.101(unsafe)".
+
+   On Firefox, it will say something like "Your connection is untrusted".  You can override this check by clicking on "I understand the risks" and then "Add Exception" and "Confirm Security Exception".
 
    Sample files for submission to the sample homework configurations are located in this directory:
 
