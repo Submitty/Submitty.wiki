@@ -160,23 +160,15 @@ The database for your course will be named ```hss_csci1200_f15``` (replace ```cs
 
 1.  Configure site settings by navigating to the /account/admin-config.php (for example, https://hwgrading/account/admin-config.php?course=csci1100). There are several options to manage course name, default values, acceptable file extensions for submissions, etc. Configure them as desired.
 
-2.  Populate ```relationships_users table```  
-    Verify the section_id and determine the user_id of each person being added with:  
-        select * from sections;  
-        select * from users;  
-        
-    Add to relationships users with something along the lines of:  
-        insert into relationships_users (user_id,section_id) values (3,6);  
-
-3.  Populate the ```students``` table
+2.  Populate the ```students``` table
 
     When on the TAGrading site (as an administrator account), navigate to /account/admin-classlist.php and choose a CSV file that contains all students.
 
-4.  Add rubrics & specify hw grading assignments (if used)
+3.  Add rubrics & specify hw grading assignments (if used)
 
     _FILLIN add details...._
 
-5.  Adjust late days for per student, per assignment extensions
+4.  Adjust late days for per student, per assignment extensions
 
     _NOTE: manual right now...   eventually replace with webform_
 
