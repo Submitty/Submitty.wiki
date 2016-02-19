@@ -74,10 +74,11 @@ to enable the configurations.
 
    _FIXME: FILLIN THIS INFORMATION_
 
-16.  And let the instructors know and the system updates in case they need to regrade any previously submitted assignments or want to use new features for future homeworks.
+16.  Let the instructors know when the system updates in case they need to regrade any previously submitted assignments or want to use new features for future homeworks.
 
    _FIXME: FILLIN THIS INFORMATION_
 
+17. OPTIONAL: It is a good idea to create a dummy student account for each instructor for testing purposes (such as doej-stu)
 
 ## ADMIN: CREATE THE CRON JOB  
 
