@@ -8,7 +8,7 @@
 
 3. Navigate to that directory on your computer in a shell/terminal
 
-4. Type `vagrant up` into the terminal window. Allow this to run for some amount of time (~30 minutes generally).
+4. Type `vagrant up` into the terminal window. Allow this to run for some amount of time (maybe 30 minutes to a few hours depending on your Internet connection speed).
 
    When this command finishes, your VM is ready to use.
 
