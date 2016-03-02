@@ -57,7 +57,7 @@ For courses requiring subversion repositories:
 
  2.  Execute:
 
-     ```sudo /usr/local/hss/bin/new.svnuser.pl ```
+     ```sudo /var/local/hss/bin/new.svnuser.pl ```
 
     If there are no errors, 
 
@@ -69,7 +69,7 @@ All other classes:
 
 2.   Execute 
 
-     ```sudo /usr/local/hss/bin/rcsonly.pl```
+     ```sudo /var/local/hss/bin/rcsonly.pl```
 
 Add students to database
 
