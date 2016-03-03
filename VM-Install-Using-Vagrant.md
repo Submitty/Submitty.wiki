@@ -12,7 +12,7 @@
 
    When this command finishes, your VM is ready to use.
 
-   Type `vagrant suspend` (to RAM, faster restart) or `vagrant down` (to disk, slower restart) when you're finished working.  
+   Type `vagrant suspend` (to RAM, faster restart) or `vagrant halt` (to disk, slower restart) when you're finished working.  
 
    Type `vagrant destroy` if you want to discard the whole VM (and then start over with a fresh from scratch VM with another `vagrant up`).  
 
