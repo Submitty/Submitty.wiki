@@ -1,8 +1,9 @@
 1. Download and install [Virtual Box](https://www.virtualbox.org/) and [Vagrant](https://www.vagrantup.com) if you do not have them installed on your computer.  
 
-   These version combinations have been tested (preliminary)  
-   On Mac 10.11.3:  VirtualBox 5.0.3 and Vagrant 1.8.1  
-   On Fedora 22:  VirtualBox 4.3 and Vagrant 1.7.2 (networking to host didn't work... might be conflict w/ vmware?)
+   These version combinations have been tested (preliminary)
+  * On Mac 10.9.5:  VirtualBox 4.3.34 and Vagrant 1.8.1  
+  * On Mac 10.11.3:  VirtualBox 5.0.3 and Vagrant 1.8.1
+  * On Fedora 22:  VirtualBox 4.3 and Vagrant 1.7.2 (networking to host didn't work... might be conflict w/ vmware?)
 
 2. Clone [the repository](https://github.com/RCOS-Grading-Server/HWserver) to somewhere on your OS.
 
@@ -12,13 +13,16 @@
 
    When this command finishes, your VM is ready to use.
 
-   Type `vagrant suspend` (to RAM, faster restart) or `vagrant halt` (to disk, slower restart) when you're finished working.  
+5. When you are finished working:
+  * Type `vagrant suspend` (to RAM, faster restart) or `vagrant halt` (to disk, slower restart).
+  * To resume working, use `vagrant resume` (if you had previously used `vagrant suspend`) or `vagrant up` (if you had previously used `vagrant halt`).
+  * NOTE: when resuming work with `vagrant up`, you may see several warnings, "_default: Warning: Remote connection disconnect. Retrying..._"  These warnings are not harmful and can be ignored.
 
-   Type `vagrant destroy` if you want to discard the whole VM (and then start over with a fresh from scratch VM with another `vagrant up`).  
+6. Type `vagrant destroy` if you want to discard the whole VM (and then start over with a fresh from scratch VM with another `vagrant up`).  
 
-5. When the VM is "up", you can type `vagrant ssh` (from the repository directory) to connect to the VM. You will connect to the VM as user `vagrant` initially.
+7. When the VM is "up", you can type `vagrant ssh` (from the repository directory) to connect to the VM. You will connect to the VM as user `vagrant` initially.
 
-6. When the VM is "up", the following urls can be used to access the system:
+8. When the VM is "up", the following urls can be used to access the system:
 
       * https://192.168.56.101 (submission)  
       * https://192.168.56.102 (svn)  
@@ -39,7 +43,7 @@
    https://github.com/RCOS-Grading-Server/HWserver/tree/master/sample_files/sample_submissions
 
 
-7.  The following additional users exist on the VM:
+9.  The following additional users exist on the VM:
 
     | user | password |
     |------|----------|
@@ -54,14 +58,14 @@
     | postgres | postgres |
 
 
-7.  The VM has the following three courses by default and they are all part of semester `f15`:
+10.  The VM has the following three courses by default and they are all part of semester `f15`:
 
     * csci1100
     * csci1200
     * csci2600
 
 
-8. Things that currently need to be done manually on Vagrant VM:
+11. Things that currently need to be done manually on Vagrant VM:
 
     * Setup SVN for one of the courses
     * Add users to the grading database for the courses
