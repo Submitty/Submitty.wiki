@@ -13,8 +13,8 @@
 
    When this command finishes, your VM is ready to use.
 
-5. When you are finished working:
-  * Type `vagrant suspend` (to RAM, faster restart) or `vagrant halt` (to disk, slower restart).
+5. To stop and restart the VM:
+  * When you are finished working, type `vagrant suspend` (to RAM, faster restart) or `vagrant halt` (to disk, slower restart).
   * To resume working, use `vagrant resume` (if you had previously used `vagrant suspend`) or `vagrant up` (if you had previously used `vagrant halt`).
   * NOTE: when resuming work with `vagrant up`, you may see several warnings, "_default: Warning: Remote connection disconnect. Retrying..._"  These warnings are not harmful and can be ignored.
 
