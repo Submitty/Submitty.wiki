@@ -53,7 +53,7 @@ When finished creating accounts, delete all of the names from the file, so it is
 
 For courses requiring subversion repositories:  
 
- 1.  Edit ```/var/local/hss/instructors/svnlist``` to contain a list of new RCS userids to add (one per line).   
+ 1.  Edit ```/var/local/hss/instructors/svnlist``` to contain a list of new userids to add (one per line).   
 
  2.  Execute:
 
@@ -65,11 +65,11 @@ For courses requiring subversion repositories:
 
 All other classes:  
 
-1.   Edit ```/var/local/hss/instructors/rcslist``` to contain a list of new RCS userids to add (one per line)  
+1.   Edit ```/var/local/hss/instructors/authlist``` to contain a list of new userids to add (one per line)  
 
 2.   Execute 
 
-     ```sudo /var/local/hss/bin/rcsonly.pl```
+     ```sudo /var/local/hss/bin/authonly.pl```
 
 Add students to database
 
