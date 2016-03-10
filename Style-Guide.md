@@ -6,7 +6,21 @@ To maintain a concise and consistent code base, we'll be trying to adopt a codin
 The main languages that undergo style critiques on code contributions are C++, Java, PHP, and Python. At some point in the future, for all languages, an appropriate linter (-Xlint for Java, Pylint for Python, etc.) may be added to ensure proper style on contributions.
 
 ## PHP
-For PHP, please follow the PSR's as laid out by the language developers. Primarily of interest is [PSR-1](http://www.php-fig.org/psr/psr-1/) and [PSR-2](http://www.php-fig.org/psr/psr-2/), PSR-4 does lay down some useful info about Namespaces in conjunction with autoloading (which is necessary for any new classes added to the system to ensure proper autoloading).
+For PHP, please follow the PSR's as laid out by the language developers, except for the cases listed below. Primarily of interest is [PSR-1](http://www.php-fig.org/psr/psr-1/) and [PSR-2](http://www.php-fig.org/psr/psr-2/), though [PSR-4](http://www.php-fig.org/psr/psr-4/) does lay down some useful info about Namespaces in conjunction with autoloading (which is necessary for any new classes added to the system to ensure proper autoloading).
+
+#### if-elseif-else blocks
+Each control function should begin on their own line and have one space between the conditional and the opening bracket
+```
+if ($a) {
+    // stuff
+}
+elseif ($b) {
+    // stuff
+}
+else {
+    // stuff
+}
+```
 
 #### Variable Names
 Variable names should be all lowercase and have underscores for distinction between words in the variable.  
@@ -35,9 +49,8 @@ When contributing to the homework server keep the following guidelines in mind.
 
 ### Commenting
 
-* At the top of every file, put the project license
 * Declaration comments describe use of the function; comments at the definition of a function describe operation.
-* Comments should generally be less than 60 characters
+* Non-function/non-class comments that describe some functionality of a block of code should be less than 60 characters
 
 ### Naming
 
