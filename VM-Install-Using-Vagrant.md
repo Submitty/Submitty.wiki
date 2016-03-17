@@ -1,26 +1,26 @@
 1. Download and install [Virtual Box](https://www.virtualbox.org/) and [Vagrant](https://www.vagrantup.com) if you do not have them installed on your computer.  
 
    These version combinations have been tested (preliminary)
-  * On Mac 10.9.5:  VirtualBox 4.3.34 and Vagrant 1.8.1  
+  * On Mac 10.9.5:  VirtualBox 4.3.36 and Vagrant 1.8.1  
   * On Mac 10.11.3:  VirtualBox 5.0.3 and Vagrant 1.8.1
   * On Fedora 22:  VirtualBox 4.3 and Vagrant 1.7.2 (networking to host didn't work... might be conflict w/ vmware?)
 
-2. Clone [the repository](https://github.com/RCOS-Grading-Server/HWserver) to somewhere on your OS.
+2. Clone [the repository](https://github.com/RCOS-Grading-Server/HWserver) to somewhere on your computer.
 
 3. Navigate to that directory on your computer in a shell/terminal
 
-4. Type `vagrant up` into the terminal window. Allow this to run for some amount of time (maybe 30 minutes to a few hours depending on your Internet connection speed).
+4. Type `vagrant up` into the terminal window.  Vagrant will build your VM.  Allow this to run for some amount of time (maybe 30 minutes to a few hours depending on your Internet connection speed).
 
    When this command finishes, your VM is ready to use.
 
 5. To stop and restart the VM:
   * When you are finished working, type `vagrant suspend` (to RAM, faster restart) or `vagrant halt` (to disk, slower restart).
-  * To resume working, use `vagrant resume` (if you had previously used `vagrant suspend`) or `vagrant up` (if you had previously used `vagrant halt`).
-  * NOTE: when resuming work with `vagrant up`, you may see several warnings, "_default: Warning: Remote connection disconnect. Retrying..._"  These warnings are not harmful and can be ignored.
+  * To resume working, type `vagrant up --no-provision`.  The `--no-provision` argument is required so that Vagrant doesn't try to rebuild the whole VM from scratch, which is not needed in most cases.
+  * NOTE: when resuming work, you may see this warning several times, `default: Warning: Remote connection disconnect. Retrying...`  These warnings are not harmful and can be ignored.
 
 6. Type `vagrant destroy` if you want to discard the whole VM (and then start over with a fresh from scratch VM with another `vagrant up`).  
 
-7. When the VM is "up", you can type `vagrant ssh` (from the repository directory) to connect to the VM. You will connect to the VM as user `vagrant` initially.
+7. When the VM is "up", you can type `vagrant ssh` (from the repository directory) to connect to the VM. You will connect to the VM as user `vagrant` initially.  Windows users will need additional SSH software.
 
 8. When the VM is "up", the following urls can be used to access the system:
 
@@ -32,7 +32,7 @@
 
       https://192.168.56.101/index.php?semester=f15&course=csci1100  
 
-   Note, you will probably be warned that this is a security risk.  
+   Note, you will probably be warned that this is a security risk.
 
    On Chrome it will say something like "Your connection is not private".  You can override this check by clicking on "Advanced" and then "Proceed to 192.168.0.101(unsafe)".
 
