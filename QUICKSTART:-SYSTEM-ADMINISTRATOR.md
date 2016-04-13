@@ -4,17 +4,18 @@ The Homework Submission Server is currently supported _only_ on Ubuntu 14.04 (Tr
 Some Linux server experience will be helpful in utilizing this wiki. 
 
 1. Virtual Machine (VM) Setup  
-  [Manually Using Virtual Box](https://docs.google.com/document/d/198CYDic6g3Wxofnr67toRETvSrSXXyePbWjxWEc_Qeo/edit?usp=sharing)  
-  [Automated Using Vagrant With Virtual Box](https://github.com/RCOS-Grading-Server/HWserver/wiki/VM-Install-Using-Vagrant)  
+  * [Automated Using Vagrant With Virtual Box](https://github.com/RCOS-Grading-Server/HWserver/wiki/VM-Install-Using-Vagrant)  
+    OR  
+  * [Manually Using Virtual Box](https://docs.google.com/document/d/198CYDic6g3Wxofnr67toRETvSrSXXyePbWjxWEc_Qeo/edit?usp=sharing)  
 
 2. [Installing Ubuntu 14.04 Server Edition] (https://github.com/RCOS-Grading-Server/HWserver/wiki/Installing-Ubuntu-14.04-server-edition)
 
 3. [Optional: Using SFTP With a Virtual Machine](https://docs.google.com/document/d/1vPGXimPvjxG0tZHwIPmVj_Jn-ro17EU8uVvIfmRU39I/edit?usp=sharing)
 
 4. Server install  
-   [Semi-automated Instructions](https://github.com/RCOS-Grading-Server/HWserver/wiki/Semi-automated-install)  
-
-   [Fully Manual Instructions](https://docs.google.com/document/d/1IUJY4Six-EH28YFoqtN4Rsx1bHFYx9FuPyUVRraHspU/edit?usp=sharing)
+   * [Semi-automated Instructions](https://github.com/RCOS-Grading-Server/HWserver/wiki/Semi-automated-install)  
+    OR  
+   * [Fully Manual Instructions](https://docs.google.com/document/d/1IUJY4Six-EH28YFoqtN4Rsx1bHFYx9FuPyUVRraHspU/edit?usp=sharing)
 
    _NOTE: The above documentation is in progress by Labstaff.  It is currently read-only, but when the initial version is complete, maintenance of this document will be handed off to the authorized developers of this repository.  Contact labstaff AT cs.rpi.edu with questions/feedback on this document._  
 
