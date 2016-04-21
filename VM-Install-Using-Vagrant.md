@@ -29,9 +29,10 @@
       * https://192.168.56.102 (svn)  
       * https://192.168.56.103 (grading)
 
-   To test submissions to a specific semester & course, open a web browser on the host machine go to this url:
+   For the submission url, you need to specify a semester and course while for the grading url you just need to specify a course. To access the CSCI1100 course the two urls would be:
 
-      https://192.168.56.101/index.php?semester=f15&course=csci1100  
+      * https://192.168.56.101/index.php?semester=f15&course=csci1100  
+      * https://192.168.56.103/index.php?course=csci1100
 
    Note, you will probably be warned that this is a security risk.
 
