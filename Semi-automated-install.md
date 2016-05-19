@@ -8,7 +8,7 @@
 
 1. Install your ssl certificates and update the apache configs in /etc/apache2/sites-available/ to use them  
 
-1. edit **/etc/pam.d/common-passwd** to set your password requirements  
+1. edit **/etc/pam.d/common-password** to set your password requirements  
 On the first line of the "Primary" block, use something along the lines of:  
 `password requisite pam_passwdqc.so min=disabled,disabled,15,12,12 similar=deny enforce=everyone retry=3`  
 
