@@ -29,7 +29,7 @@ If all valid users already have an account on the machine, one way to do this is
 1. set up ssh keys for hwcron to be able to connect to the subversion server without a password  
 `su hwcron`  
 `ssh-keygen -t rsa -b 4096  `  
-`ssh-copy-id hwcron@`_dbhost_    
+`ssh-copy-id hwcron@`_svnhost_    
 
 1. add postgres to the shadow group on your database machine so that it can access the system file for authentication  
 `adduser postgres shadow`  
