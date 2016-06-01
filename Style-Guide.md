@@ -65,25 +65,9 @@ Type or class names should begin with a capital letter and have every word after
 
 #### Function Names
 
-Global functions should be camel cased.
+All functions should be camel cased with the first letter being lowercase.
 
 ```void getJesseSushi();```
-
-Member functions should be camel cased unless the access a private variable, in which case they can be the variable name
-```
-class GroupBreaker{
-public:
-	GroupBreaker();
-
-	void attemptBreak();
-
-	int number_of_breaks() const;
-
-private:
-	int _number_of_breaks;
-
-}
-```
 
 #### Variable Names
 
