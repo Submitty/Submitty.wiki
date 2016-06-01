@@ -26,6 +26,9 @@ else {
 Variable names should be all lowercase and have underscores for distinction between words in the variable.  
 ```$this_is_variable ```
 
+## Javascript
+We will follow the jQuery style guide for styling our code. All the Javascript code will be minified when in production so readability is the main goal so things like liberal use of spacing and the like are preferred.
+
 ## Python
 For Python, please follow the guidelines laid out in [PEP-8](https://www.python.org/dev/peps/pep-0008/). Your code should pass through [Pylint](http://www.pylint.org/) without issue. 
 
