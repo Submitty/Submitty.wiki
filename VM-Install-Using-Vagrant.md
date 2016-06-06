@@ -2,6 +2,7 @@
 
    These version combinations have been tested (preliminary)
   * On Windows 7 SP1:  Virtualbox 4.3.36 and Vagrant 1.8.1
+  * On Windows 10 (*version?*): Virtualbox *FILLIN VERSION* and Vagrant *FILLIN VERSION*  Note: Make sure to enable virtualization on the host machine *FILLIN INSTRUCTIONS OR LINK TO INSTRUCTIONS*
   * On Mac 10.9.5:  VirtualBox 4.3.36 and Vagrant 1.8.1  
   * On Mac 10.11.3:  VirtualBox 5.0.3 and Vagrant 1.8.1
   * On Fedora 22:  VirtualBox 4.3 and Vagrant 1.7.2 (networking to host didn't work... might be conflict w/ vmware?)
