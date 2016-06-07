@@ -16,7 +16,7 @@
 ### [INSTRUCTOR] (https://github.com/Submitty/Submitty/wiki/INSTRUCTOR)
 - [Create Student Accounts](https://github.com/Submitty/Submitty/wiki/Create-Student-Accounts)
 - [Directory Structure](https://github.com/Submitty/Submitty/wiki/Directory-Structure)
-- [Assignment Configuration](https://github.com/Submitty/Submitty/wiki/Course-Management:-Assignment-Configuration-Details)
+- [Assignment Configuration](https://github.com/Submitty/Submitty/wiki/Assignment-Configuration)
 - [Test Cases] (https://github.com/Submitty/Submitty/wiki/TestCase)
 - [Batch Regrade Homework](https://github.com/Submitty/Submitty/wiki/Batch-Regrade-Homework)
 - [Iris (Rainbow Grades)] (https://github.com/Submitty/Submitty/wiki/Iris-(Rainbow-Grades))

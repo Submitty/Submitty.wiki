@@ -16,7 +16,7 @@
 5. As needed, create or modify the configurations for each assignment.  We recommend that you store your assignment configurations in either a shared or private repository as appropriate.
 
    For more details, please see:
-   [Course Management: Assignment Configuration Details](https://github.com/Submitty/Submitty/wiki/Course-Management:-Assignment-Configuration-Details)
+   [Course Management: Assignment Configuration Details](https://github.com/Submitty/Submitty/wiki/Assignment-Configuration)
 
 6. Edit the ```config/class.json``` file for your course.  
 
