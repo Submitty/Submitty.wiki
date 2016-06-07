@@ -1,12 +1,26 @@
-## INSTRUCTOR: CREATING STUDENT ACCOUNTS  
+The instructions below will grant access to students in your course to
+the homework submission site.
 
-The instructions below will grant access to students in your course to the homework submission site.  
+_Note: When you need to add a few late add students to your course,
+you only need to put the userids for the new accounts in this file.
+All previously added accounts are unchanged.  Similarly, if you
+include the userid of a student who already has an account, it will
+not change that account._
 
-_Note:  When you need to add a few late add students to your course, you only need to put the userids for the new accounts in this file.  All previously added accounts are unchanged.  Similarly, if you include the userid of a student who already has an account, it will not change that account._
+When finished creating accounts, delete all of the names from the
+file, so it is ready for the next instructor to add their students.
 
-When finished creating accounts, delete all of the names from the file, so it is ready for the next instructor to add their students.
+***For course NOT REQUIRING subversion repositories:
 
-For courses requiring subversion repositories:  
+1.   Edit ```/var/local/hss/instructors/authlist``` to contain a list of new userids to add (one per line)  
+
+2.   Execute 
+
+     ```sudo /var/local/hss/bin/authonly.pl```
+
+
+
+***For courses REQUIRING subversion repositories:***  
 
  1.  Edit ```/var/local/hss/instructors/svnlist``` to contain a list of new userids to add (one per line).   
 
@@ -18,15 +32,9 @@ For courses requiring subversion repositories:
 
       ```sudo apache2ctl graceful```
 
-All other classes:  
 
-1.   Edit ```/var/local/hss/instructors/authlist``` to contain a list of new userids to add (one per line)  
 
-2.   Execute 
-
-     ```sudo /var/local/hss/bin/authonly.pl```
-
-Add students to database
+***Add students to database (allows TA grading)***
 
 1.   Get the .xlsx spreadsheet with student registration details for your course.  
 
