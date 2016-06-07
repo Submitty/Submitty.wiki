@@ -12,7 +12,7 @@
 ### [INSTRUCTORS and COURSE MANAGERS] (https://github.com/Submitty/Submitty/wiki/QUICKSTART:-INSTRUCTOR--or-COURSE-MANAGER)
 - [Assignment Configuration](https://github.com/Submitty/Submitty/wiki/Course-Management:-Assignment-Configuration-Details)
 - [Test Cases] (https://github.com/Submitty/Submitty/wiki/TestCase)
-- [Instructor: Using Iris (Rainbow Grades)] (https://github.com/Submitty/Submitty/wiki/Rainbow-Grades-Chart)
+- [Iris (Rainbow Grades)] (https://github.com/Submitty/Submitty/wiki/Rainbow-Grades-Chart)
 
 
 ### [STUDENT SUBMITTER] (https://github.com/Submitty/Submitty/wiki/QUICKSTART:-STUDENT-HOMEWORK-SUBMITTER)

@@ -1,4 +1,4 @@
-## INSTRUCTOR: Rainbow Grades Chart
+<header>Iris: Rainbow Grades Chart</header>
 
 1. **Export the grades from the TA grading system / database**    
 
