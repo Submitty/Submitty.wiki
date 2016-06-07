@@ -25,4 +25,4 @@
 ### [STUDENT SUBMITTER] (https://github.com/Submitty/Submitty/wiki/STUDENT-SUBMITTER)
 
 
-### [TA / GRADER] (https://github.com/Submitty/Submitty/wiki/TA-GRADER)
+### [TA or GRADER] (https://github.com/Submitty/Submitty/wiki/TA-or-GRADER)

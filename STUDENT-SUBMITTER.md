@@ -1,24 +1,26 @@
 ### Accessing the Homework Submission Server
 
-1.  What is the Homework Submission Server URL for your course?  (Your instructor should provide this information.)  Load this URL in your favorite web browser.
+1.  What is the Homework Submission Server URL for your course?  (Your
+instructor should provide this information.)  Load this URL in your
+favorite web browser.
 
-    _NOTE:  For the standalone virtual machine installation using the default configuration, the URL is ```https://192.168.56.101/index.php?course=csci1200``` (replace ```csci1200``` with the name of your course)._
-
-2.  Have your credentials ready.  (Again, your instructor should provide this information.)  If you have trouble authenticating/accessing the page, double check the URL and your username and password, and contact the instructor, TA, or system administrator as appropriate.
+2.  Have your credentials ready.  (Again, your instructor should
+provide this information.)  If you have trouble
+authenticating/accessing the page, double check the URL and your
+username and password, and contact the instructor, TA, or system
+administrator as appropriate.
 
 
 ### Uploading a new submission
 
-1.  What should you submit?  Carefully read both your course syllabus & and any specific instructions for this assignment.  Your instructor has configured the submission site to either:
+1.  What should you submit?  Carefully read both your course syllabus
+& and any specific instructions for this assignment.  Your instructor
+has configured the submission site to either:
 
      * directly accept a single file or a zip file contain one or more files / subdirectories, or 
      * accept submissions via SVN (Subversion version control)
 
     Collect the necessary files for submission. 
-
-    _NOTE:  Some of the sample assignment configurations provided with this repository include a variety of sample submissions that will demonstrate different automated grading results:_
-
-    _[HSS_INSTALL_DIRECTORY/sample_files/sample_submissions](https://github.com/Submitty/Submitty/tree/master/sample_files/sample_submissions)_
 
 2.  Use the pulldown menu at the top of the page to select the homework you would like to submit. 
 
