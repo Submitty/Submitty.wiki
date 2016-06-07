@@ -4,31 +4,31 @@
 
 ---
 
-[QUICKSTART: SYSTEM ADMINISTRATOR]
+[DEVELOPERS and SYSTEM ADMINISTRATORS]
 (https://github.com/Submitty/Submitty/wiki/QUICKSTART:-SYSTEM-ADMINISTRATOR)
 
-[Developer: Local System Install using Vagrant]
-(https://github.com/Submitty/Submitty/wiki/VM-Install-Using-Vagrant.md)
+[VM Install using Vagrant]
+(https://github.com/Submitty/Submitty/wiki/VM-Install-Using-Vagrant)
 
-[semi-automated install]
-(https://github.com/Submitty/Submitty/wiki/Semi-automated-install.md)
+[Semi-Automated Install]
+(https://github.com/Submitty/Submitty/wiki/Semi-automated-install)
 
-[style guide]
-(https://github.com/Submitty/Submitty/wiki/Style-Guide.md)
+[Code Style Guide]
+(https://github.com/Submitty/Submitty/wiki/Style-Guide)
 
-[testing]
-(https://github.com/Submitty/Submitty/wiki/Testing.md)
+[Test Suite]
+(https://github.com/Submitty/Submitty/wiki/Testing)
 
 ---
 
-[QUICKSTART: INSTRUCTOR or COURSE MANAGER]
+[INSTRUCTORS and COURSE MANAGERS]
 (https://github.com/Submitty/Submitty/wiki/QUICKSTART:-INSTRUCTOR--or-COURSE-MANAGER)
 
-[assignment configuration]
-(https://github.com/Submitty/Submitty/wiki/Course-Management:-Assignment-Configuration-Details.md)
+[Assignment Configuration]
+(https://github.com/Submitty/Submitty/wiki/Course-Management:-Assignment-Configuration-Details)
 
-[test cases]
-(https://github.com/Submitty/Submitty/wiki/TestCase.md)
+[Test Cases]
+(https://github.com/Submitty/Submitty/wiki/TestCase)
 
 [Instructor: Using Iris (Rainbow Grades)]
 (https://github.com/Submitty/Submitty/wiki/Rainbow-Grades-Chart)
