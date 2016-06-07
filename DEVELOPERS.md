@@ -1,7 +1,3 @@
-
-
-## Developer / Contributor
-
 As a developer, you'll need to setup the full system on your own
 computer.  You can do this either on a dedicated computer running
 Ubuntu Server or within a virtual machine on any computer that you use
