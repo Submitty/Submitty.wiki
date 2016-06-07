@@ -2,11 +2,14 @@
 (https://github.com/Submitty/Submitty/wiki/HOME)
 
 
-### [DEVELOPERS and SYSTEM ADMINISTRATORS] (https://github.com/Submitty/Submitty/wiki/QUICKSTART:-SYSTEM-ADMINISTRATOR)
+### [DEVELOPERS]  (https://github.com/Submitty/Submitty/wiki/DEVELOPERS)
 - [VM Install using Vagrant] (https://github.com/Submitty/Submitty/wiki/VM-Install-Using-Vagrant)
-- [Semi-Automated Install]  (https://github.com/Submitty/Submitty/wiki/Semi-automated-install)
 - [Code Style Guide]  (https://github.com/Submitty/Submitty/wiki/Style-Guide)
 - [Test Suite]  (https://github.com/Submitty/Submitty/wiki/Testing)
+
+
+### [SYSTEM ADMINISTRATORS] (https://github.com/Submitty/Submitty/wiki/QUICKSTART:-SYSTEM-ADMINISTRATOR)
+- [Semi-Automated Install]  (https://github.com/Submitty/Submitty/wiki/Semi-automated-install)
 
 
 ### [INSTRUCTORS and COURSE MANAGERS] (https://github.com/Submitty/Submitty/wiki/QUICKSTART:-INSTRUCTOR--or-COURSE-MANAGER)
