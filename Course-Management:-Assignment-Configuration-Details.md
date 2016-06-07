@@ -1,8 +1,8 @@
 # Course Management: Assignment Configuration Details
 
 Please first read:
-[QUICKSTART: INSTRUCTOR or COURSE MANAGER]
-(https://github.com/Submitty/Submitty/wiki/QUICKSTART:-INSTRUCTOR--or-COURSE-MANAGER)
+[INSTRUCTOR]
+(https://github.com/Submitty/Submitty/wiki/INSTRUCTOR)
 
 ## Assignment Configuration Repository
 

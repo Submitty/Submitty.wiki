@@ -172,7 +172,7 @@ For Each course:
     for lab data entry (and also test/quiz/other data entry?) non admin users are only shown the students in their sections 
 
 
-    _Note: The instructions for database management continue on the [QUICKSTART: INSTRUCTOR or COURSE MANAGER](https://github.com/Submitty/Submitty/wiki/QUICKSTART:-INSTRUCTOR--or-COURSE-MANAGER) page._
+    _Note: The instructions for database management continue on the [INSTRUCTOR](https://github.com/Submitty/Submitty/wiki/INSTRUCTOR) page._
    
 
 ## ADMIN: SCHEDULE BACKUPS

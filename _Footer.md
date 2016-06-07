@@ -1,1 +1,1 @@
-A Pizza Powered [RCOS](http://rcos.rpi.edu) Project; 2014
+A Pizza Powered [RCOS](https://rcos.io/) Project; 2014

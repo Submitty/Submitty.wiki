@@ -95,7 +95,7 @@ Add students to database
 
 1.  To manually test your course and assignment configurations, follow the student submitter instructions:
 
-    [QUICKSTART: STUDENT HOMEWORK SUBMITTER](https://github.com/Submitty/Submitty/wiki/QUICKSTART:-STUDENT-HOMEWORK-SUBMITTER)
+    [STUDENT SUBMITTER](https://github.com/Submitty/Submitty/wiki/STUDENT-SUBMITTER)
 
 
 2.  You can confirm that the files were received by checking this directory: 
