@@ -1,4 +1,4 @@
-<header>Iris: Rainbow Grades Chart</header>
+
 
 ![](http://submitty.org/images/iris.png)
 
