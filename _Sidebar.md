@@ -14,6 +14,7 @@
 
 
 ### [INSTRUCTOR] (https://github.com/Submitty/Submitty/wiki/INSTRUCTOR)
+- [Create Student Accounts](https://github.com/Submitty/Submitty/wiki/Create-Student-Accounts)
 - [Assignment Configuration](https://github.com/Submitty/Submitty/wiki/Course-Management:-Assignment-Configuration-Details)
 - [Test Cases] (https://github.com/Submitty/Submitty/wiki/TestCase)
 - [Iris (Rainbow Grades)] (https://github.com/Submitty/Submitty/wiki/Rainbow-Grades-Chart)
