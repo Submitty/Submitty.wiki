@@ -1,5 +1,10 @@
 ### Accessing the Homework Submission Server
 
+![](http://submitty.org/images/choose_hw.png)
+![](http://submitty.org/images/student_ui_progression.png)
+![](http://submitty.org/images/student_ui_details.png)
+
+
 1.  What is the Homework Submission Server URL for your course?  (Your instructor should provide this information.)  Load this URL in your favorite web browser.
 
     _NOTE:  For the standalone virtual machine installation using the default configuration, the URL is ```https://192.168.56.101/index.php?course=csci1200``` (replace ```csci1200``` with the name of your course)._
