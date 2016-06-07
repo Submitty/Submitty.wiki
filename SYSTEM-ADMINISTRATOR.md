@@ -5,26 +5,22 @@ Some Linux server experience will be helpful in utilizing this wiki.
 
 1. Virtual Machine (VM) Setup  
   * [Automated Using Vagrant With Virtual Box](https://github.com/Submitty/Submitty/wiki/VM-Install-Using-Vagrant)  
-    OR  
-  * [Manually Using Virtual Box](https://docs.google.com/document/d/198CYDic6g3Wxofnr67toRETvSrSXXyePbWjxWEc_Qeo/edit?usp=sharing)  
+
+
 
 2. [Installing Ubuntu 14.04 Server Edition] (https://github.com/Submitty/Submitty/wiki/Installing-Ubuntu-14.04-server-edition)
 
-3. [Optional: Using SFTP With a Virtual Machine](https://docs.google.com/document/d/1vPGXimPvjxG0tZHwIPmVj_Jn-ro17EU8uVvIfmRU39I/edit?usp=sharing)
 
-4. Server install  
+3. Server install  
    * [Semi-automated Instructions](https://github.com/Submitty/Submitty/wiki/Semi-automated-install)  
-    OR  
-   * [Fully Manual Instructions](https://docs.google.com/document/d/1IUJY4Six-EH28YFoqtN4Rsx1bHFYx9FuPyUVRraHspU/edit?usp=sharing)
 
-   _NOTE: The above documentation is in progress by Labstaff.  It is currently read-only, but when the initial version is complete, maintenance of this document will be handed off to the authorized developers of this repository.  Contact labstaff AT cs.rpi.edu with questions/feedback on this document._  
 
-5. Clone the [GitHub HSS repository](https://github.com/Submitty/Submitty) to a directory on your local machine.  Checkout the desired branch/commit.
+4. Clone the [GitHub HSS repository](https://github.com/Submitty/Submitty) to a directory on your local machine.  Checkout the desired branch/commit.
   _NOTE: We suggest placing it in ``` /usr/local/hss/GIT_CHECKOUT_HWserver ```, but this is not required if you cutomize the paths in the install scripts._
 
   `sudo git clone https://github.com/Submitty/Submitty.git`
 
-6. In the top level of the checkout, you'll find the [CONFIGURE.sh] (https://github.com/Submitty/Submitty/blob/master/CONFIGURE.sh) script.  Run this script.  You must be root/sudo to run this script.
+5. In the top level of the checkout, you'll find the [CONFIGURE.sh] (https://github.com/Submitty/Submitty/blob/master/CONFIGURE.sh) script.  Run this script.  You must be root/sudo to run this script.
 
  ```sudo ./CONFIGURE.sh ```
 
@@ -71,22 +67,23 @@ to enable the configurations.
 14. If everything looks ok, restart apache with:  
 `service apache2 restart`
 
-15. If there are existing courses in the data directory, it's a good idea to re-build all courses and all assignments.  Note: This does not delete any previously submitted assignments.
+15. OPTIONAL: It is a good idea to create a dummy student account for
+    each instructor for testing purposes (such as doej-stu)
 
-   _FIXME: FILLIN THIS INFORMATION_
-
-16.  Let the instructors know when the system updates in case they need to regrade any previously submitted assignments or want to use new features for future homeworks.
-
-   _FIXME: FILLIN THIS INFORMATION_
-
-17. OPTIONAL: It is a good idea to create a dummy student account for each instructor for testing purposes (such as doej-stu)
 
 ## ADMIN: CREATE THE CRON JOB  
 
-The system requires a background process that starts automatically and runs continuously, checking for new submissions and promptly grading them in chronological order.   This script must be run as the ```hwcron``` user.
-The INSTALL.sh script automatically creates the cron jobs, but if they do not suit your needs, you may need to modify them.  
+The system requires a background process that starts automatically and
+runs continuously, checking for new submissions and promptly grading
+them in chronological order.  This script must be run as the
+```hwcron``` user.  The INSTALL.sh script automatically creates the
+cron jobs, but if they do not suit your needs, you may need to modify
+them.
 
-Note that standard (non error) output of this script is discarded.  You will want to verify that the standard error output is logged and/or emailed to the appropriate admin/developer, so problems can be promptly addressed.
+Note that standard (non error) output of this script is discarded.
+You will want to verify that the standard error output is logged
+and/or emailed to the appropriate admin/developer, so problems can be
+promptly addressed.
 
 
 ## ADMIN: COURSE CREATION INSTRUCTIONS 
@@ -177,4 +174,7 @@ For Each course:
 
 ## ADMIN: SCHEDULE BACKUPS
 
-On the production server it is important to backup the data directory regularly.  Be sure to back up the student submissions (under ```/var/local/hss/courses/``` by default) and the subversion repository (under ```/var/lib/svn/``` by default).
+On the production server it is important to backup the data directory
+regularly.  Be sure to back up the student submissions (under
+```/var/local/hss/courses/``` by default) and the subversion
+repository (under ```/var/lib/svn/``` by default).
