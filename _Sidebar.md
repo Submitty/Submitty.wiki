@@ -5,7 +5,7 @@
 ### [DEVELOPER]  (https://github.com/Submitty/Submitty/wiki/DEVELOPER)
 - [VM Install using Vagrant] (https://github.com/Submitty/Submitty/wiki/VM-Install-Using-Vagrant)
 - [Coding Style Guide]  (https://github.com/Submitty/Submitty/wiki/Coding-Style-Guide)
-- [Test Suite]  (https://github.com/Submitty/Submitty/wiki/Testing)
+- [Test Suite]  (https://github.com/Submitty/Submitty/wiki/Test-Suite)
 
 
 ### [SYSTEM ADMINISTRATOR] (https://github.com/Submitty/Submitty/wiki/SYSTEM-ADMINISTRATOR)
