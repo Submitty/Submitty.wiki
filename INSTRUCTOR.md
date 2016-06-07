@@ -135,8 +135,3 @@ The database for your course will be named ```hss_csci1200_f15``` (replace ```cs
 6.  The file should now be visible on the submission page for that assignment, just below the testing/autograde information.
 
 7.  If a TA regrades a student to change the grade or comments to the student, the new grade won't be visible until the reports are re-generated.
-
-
-## INSTRUCTOR: MANAGING COURSE GRADES
-
-[Instructions for preparing "Rainbow Grades Chart"](https://github.com/Submitty/Submitty/wiki/Rainbow-Grades-Chart)

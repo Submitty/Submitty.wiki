@@ -1,10 +1,5 @@
 ### Accessing the Homework Submission Server
 
-![](http://submitty.org/images/choose_hw.png)
-![](http://submitty.org/images/student_ui_progression.png)
-![](http://submitty.org/images/student_ui_details.png)
-
-
 1.  What is the Homework Submission Server URL for your course?  (Your instructor should provide this information.)  Load this URL in your favorite web browser.
 
     _NOTE:  For the standalone virtual machine installation using the default configuration, the URL is ```https://192.168.56.101/index.php?course=csci1200``` (replace ```csci1200``` with the name of your course)._
@@ -27,6 +22,11 @@
 
 2.  Use the pulldown menu at the top of the page to select the homework you would like to submit. 
 
+
+![](http://submitty.org/images/choose_hw.png)
+
+
+
 3.  If your course is configured to directly accept the files _(not through SVN)_ select the individual file or zip file location on your local machine.
 
 4.  Press Submit.
@@ -34,6 +34,9 @@
 5.  Wait patiently for your assignment to be graded.  The page will automatically refresh when grading is complete.  If the assignment is computationally intensive or if it is a busy submission time and your classmates are also using the server you may need to wait longer.
 
 6.  If you find an error or omission with your submission, you can repeat the steps above to upload a new version of the code.  
+
+![](http://submitty.org/images/student_ui_progression.png)
+
 
 ### Reviewing Previous Submissions
 
@@ -46,6 +49,9 @@
 4.  If the test case is configured to award automated grading points, a green, yellow, red, or gray token appears next to each test.  Green means full credit, yellow is partial credit, red is low or no credit.  The gray token appears if the test is extra credit or hidden. 
 
 5.  If more details are available for a specific test case, a "Details" link will appear on the right side.  You may click on this link or on the title of the test case to toggle expansion of these details.  _NOTE: Additional details are intentionally not available for hidden test cases._
+
+![](http://submitty.org/images/student_ui_details.png)
+
 
 ### Reverting to an earlier Submission
 
