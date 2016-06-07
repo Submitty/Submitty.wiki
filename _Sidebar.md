@@ -18,7 +18,7 @@
 - [Assignment Configuration](https://github.com/Submitty/Submitty/wiki/Course-Management:-Assignment-Configuration-Details)
 - [Test Cases] (https://github.com/Submitty/Submitty/wiki/TestCase)
 - [Batch Regrade Homework](https://github.com/Submitty/Submitty/wiki/Batch-Regrade-Homework)
-- [Iris (Rainbow Grades)] (https://github.com/Submitty/Submitty/wiki/Rainbow-Grades-Chart)
+- [Iris (Rainbow Grades)] (https://github.com/Submitty/Submitty/wiki/Iris-(Rainbow-Grades))
 
 
 ### [STUDENT SUBMITTER] (https://github.com/Submitty/Submitty/wiki/STUDENT-SUBMITTER)
