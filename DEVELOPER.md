@@ -2,12 +2,14 @@ As a developer, you'll need to setup the full system on your own
 computer.  The easiest method is to run the system within a virtual
 machine (VM):
        
-       [Virtual Machine Installation using Vagrant](https://github.com/Submitty/Submitty/wiki/VM Install Using Vagrant)
+*  [Virtual Machine Installation using Vagrant](https://github.com/Submitty/Submitty/wiki/VM Install Using Vagrant)
 
 Alternately, you can install the system natively on a dedicated
 computer and allow outside access (which requires more steps to set up
-networking, SSL/https, etc.) by following the instructions for the
-[SYSTEM ADMINISTRATOR](https://github.com/Submitty/Submitty/wiki/SYSTEM-ADMINISTRATOR).
+networking, SSL/https, etc.) by following these instructions:
+
+
+*  [SYSTEM ADMINISTRATOR](https://github.com/Submitty/Submitty/wiki/SYSTEM-ADMINISTRATOR).
 
 
 Once installed, you can manually test your installation by uploading
@@ -18,7 +20,7 @@ directory.
 
 Please contribute by adding bugs or feature requests:
 
-       [ISSUES list](https://github.com/Submitty/Submitty/issues)
+*  [ISSUES list](https://github.com/Submitty/Submitty/issues)
 
 
 To contribute your changes back to this open-source project, follow
