@@ -9,6 +9,7 @@
 
 
 ### [SYSTEM ADMINISTRATOR] (https://github.com/Submitty/Submitty/wiki/SYSTEM-ADMINISTRATOR)
+- [Ubuntu 14.04 server edition]  (https://github.com/Submitty/Submitty/wiki/Installing-Ubuntu-14.04-server-edition)
 - [Semi-Automated Install]  (https://github.com/Submitty/Submitty/wiki/Semi-automated-install)
 
 
