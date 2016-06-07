@@ -10,20 +10,25 @@
 [Developer: Local System Install using Vagrant]
 (https://github.com/Submitty/Submitty/wiki/VM-Install-Using-Vagrant.md)
 
-Semi-automated-install.md
+[semi-automated install]
+(https://github.com/Submitty/Submitty/wiki/Semi-automated-install.md)
 
-Style-Guide.md
+[style guide]
+(https://github.com/Submitty/Submitty/wiki/Style-Guide.md)
 
-Testing.md
+[testing]
+(https://github.com/Submitty/Submitty/wiki/Testing.md)
 
 ---
 
 [QUICKSTART: INSTRUCTOR or COURSE MANAGER]
 (https://github.com/Submitty/Submitty/wiki/QUICKSTART:-INSTRUCTOR--or-COURSE-MANAGER)
 
-Course-Management:-Assignment-Configuration-Details.md
+[assignment configuration]
+(https://github.com/Submitty/Submitty/wiki/Course-Management:-Assignment-Configuration-Details.md)
 
-TestCase.md
+[test cases]
+(https://github.com/Submitty/Submitty/wiki/TestCase.md)
 
 [Instructor: Using Iris (Rainbow Grades)]
 (https://github.com/Submitty/Submitty/wiki/Rainbow-Grades-Chart)
