@@ -23,12 +23,13 @@ Please contribute by adding bugs or feature requests:
 *  [ISSUES list](https://github.com/Submitty/Submitty/issues)
 
 
-To contribute your changes back to this open-source project, follow
+To contribute your software changes back to this open-source project, follow
 these steps:
 
   1. Run the [TEST SUITE](https://github.com/Submitty/Submitty/wiki/TEST-SUITE) locally.
 
   2. Push your work to an appropriately named new branch on github.
 
-  3. Make a pull request to master.
+  3. If your code has passed all the test cases, you can make a pull
+     request to master.
 
