@@ -2,27 +2,22 @@
 (https://github.com/Submitty/Submitty/wiki/HOME)
 
 
----
+### [DEVELOPERS and SYSTEM ADMINISTRATORS] (https://github.com/Submitty/Submitty/wiki/QUICKSTART:-SYSTEM-ADMINISTRATOR)
 
-[DEVELOPERS and SYSTEM ADMINISTRATORS]
-(https://github.com/Submitty/Submitty/wiki/QUICKSTART:-SYSTEM-ADMINISTRATOR)
+- [VM Install using Vagrant]
+  (https://github.com/Submitty/Submitty/wiki/VM-Install-Using-Vagrant)
 
-[VM Install using Vagrant]
-(https://github.com/Submitty/Submitty/wiki/VM-Install-Using-Vagrant)
+- [Semi-Automated Install]
+  (https://github.com/Submitty/Submitty/wiki/Semi-automated-install)
 
-[Semi-Automated Install]
-(https://github.com/Submitty/Submitty/wiki/Semi-automated-install)
+- [Code Style Guide]
+  (https://github.com/Submitty/Submitty/wiki/Style-Guide)
 
-[Code Style Guide]
-(https://github.com/Submitty/Submitty/wiki/Style-Guide)
+- [Test Suite]
+  (https://github.com/Submitty/Submitty/wiki/Testing)
 
-[Test Suite]
-(https://github.com/Submitty/Submitty/wiki/Testing)
 
----
-
-[INSTRUCTORS and COURSE MANAGERS]
-(https://github.com/Submitty/Submitty/wiki/QUICKSTART:-INSTRUCTOR--or-COURSE-MANAGER)
+###[INSTRUCTORS and COURSE MANAGERS] (https://github.com/Submitty/Submitty/wiki/QUICKSTART:-INSTRUCTOR--or-COURSE-MANAGER)
 
 [Assignment Configuration]
 (https://github.com/Submitty/Submitty/wiki/Course-Management:-Assignment-Configuration-Details)
