@@ -1,5 +1,7 @@
 <header>Iris: Rainbow Grades Chart</header>
 
+![](http://submitty.org/images/iris.png)
+
 1. **Export the grades from the TA grading system / database**    
 
    Go to the TA grading website.  From the top menu, select "Grading Tools" -> "Generate Grade Summaries", then Click "Generate Grade Summaries".  After a brief pause you should get confirmation that it created the grade summary report for each student.  
