@@ -1,3 +1,5 @@
+NOTE: You will need administrative / root access to setup the system.
+
 1. Download and install [Virtual Box](https://www.virtualbox.org/) and [Vagrant](https://www.vagrantup.com) if you do not have them installed on your computer.  
 
    These version combinations have been tested (preliminary)

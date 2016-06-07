@@ -1,23 +1,32 @@
 As a developer, you'll need to setup the full system on your own
-computer.  You can do this either on a dedicated computer running
-Ubuntu Server or within a virtual machine on any computer that you use
-for other purposes.  You will need administrative / root access to
-setup the system.
+computer.  The easiest method is to run the system within a virtual
+machine (VM):
+       
+       [Virtual Machine Installation using Vagrant](https://github.com/Submitty/Submitty/wiki/VM Install Using Vagrant)
 
-**Creating a VM with Vagrant is easiest and instructions are provided below**.  To manually create the VM, follow the instructions written for _sysadmins_, at the bottom.
-
-*  [How to use Vagrant](https://github.com/Submitty/Submitty/wiki/VM Install Using Vagrant)
-*  [ISSUES list](https://github.com/Submitty/Submitty/issues)
-
-After making any changes to the code, you'll need to repeat some or all of the configuration, installation, and course/assignment configuration & build instructions above (as needed).   
-
-After some manual testing to confirm that your change is working, run the full test suite:
-
-    _FILLIN INSTRUCTIONS_
-
-To contribute your changes back to this open-source project, follow these steps:
-
-    _FILLIN INSTRUCTIONS_
+Alternately, you can install the system natively on a dedicated
+computer and allow outside access (which requires more steps to set up
+networking, SSL/https, etc.) by following the instructions for the
+[SYSTEM ADMINISTRATOR](https://github.com/Submitty/Submitty/wiki/SYSTEM-ADMINISTRATOR).
 
 
+Once installed, you can manually test your installation by uploading
+files from the
+[sample_submissions](https://github.com/Submitty/Submitty/tree/master/sample_files/sample_submissions)
+directory.
+
+
+Please contribute by adding bugs or feature requests:
+
+       [ISSUES list](https://github.com/Submitty/Submitty/issues)
+
+
+To contribute your changes back to this open-source project, follow
+these steps:
+
+  1. Run the [TEST SUITE](https://github.com/Submitty/Submitty/wiki/TEST-SUITE) locally.
+
+  2. Push your work to an appropriately named new branch on github.
+
+  3. Make a pull request to master.
 
