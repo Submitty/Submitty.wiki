@@ -9,7 +9,7 @@
 
     _NOTE: If your course is cross-listed (e.g., 4000 level for undergraduates 6000 level for graduate students), you probably want to choose just one course number for the directory.  You can assign students to different sections ("lab sections") to help organize the rainbow grades chart._
 
-3. In that directory, you'll find a copy of the  [build_course.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/build_course.sh), named ```BUILD_csci1200.sh``` containing customizations for your course.  
+3. In that directory, you'll find a copy of the  [build_course.sh script](https://github.com/Submitty/Submitty/blob/master/bin/build_course.sh), named ```BUILD_csci1200.sh``` containing customizations for your course.  
 
    _NOTE: The configuration starts with a few sample assignment configurations from the repository that will help developers test the installation._  
 
@@ -19,7 +19,7 @@
 5. As needed, create or modify the configurations for each assignment.  We recommend that you store your assignment configurations in either a shared or private repository as appropriate.
 
    For more details, please see:
-   [Course Management: Assignment Configuration Details](https://github.com/RCOS-Grading-Server/HWserver/wiki/Course-Management:-Assignment-Configuration-Details)
+   [Course Management: Assignment Configuration Details](https://github.com/Submitty/Submitty/wiki/Course-Management:-Assignment-Configuration-Details)
 
 6. Edit the ```config/class.json``` file for your course.  
 
@@ -38,7 +38,7 @@
 
    ```./BUILD_csci1200.sh ```
 
-   NOTE:  The script copies your homework configuration and testing files to the different subdirectories (```build```, ```test_code```, ```test_input```, ```test_output```, and ```config```), and compiles the ```config.h``` file with the core grading code located in [/usr/local/hss/src/grading/](https://github.com/RCOS-Grading-Server/HWserver/tree/master/grading) to produce executables (stored in the ```bin``` diretory) that will be used for grading each submission.  
+   NOTE:  The script copies your homework configuration and testing files to the different subdirectories (```build```, ```test_code```, ```test_input```, ```test_output```, and ```config```), and compiles the ```config.h``` file with the core grading code located in [/usr/local/hss/src/grading/](https://github.com/Submitty/Submitty/tree/master/grading) to produce executables (stored in the ```bin``` diretory) that will be used for grading each submission.  
 
 
 
@@ -95,7 +95,7 @@ Add students to database
 
 1.  To manually test your course and assignment configurations, follow the student submitter instructions:
 
-    [QUICKSTART: STUDENT HOMEWORK SUBMITTER](https://github.com/RCOS-Grading-Server/HWserver/wiki/QUICKSTART:-STUDENT-HOMEWORK-SUBMITTER)
+    [QUICKSTART: STUDENT HOMEWORK SUBMITTER](https://github.com/Submitty/Submitty/wiki/QUICKSTART:-STUDENT-HOMEWORK-SUBMITTER)
 
 
 2.  You can confirm that the files were received by checking this directory: 
@@ -122,7 +122,7 @@ Add students to database
 
 ## INSTRUCTOR: BATCH REGRADE PREVIOUSLY SUBMITTED ASSIGNMENTS
 
-If you have made changes to the configuration for an assignment and want to reprocess your previous submissions, or an error in the assignment configuration was detected after students submitted homeworks, you can queue these previous submissions for regrading by using the [regrade.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/regrade.sh).
+If you have made changes to the configuration for an assignment and want to reprocess your previous submissions, or an error in the assignment configuration was detected after students submitted homeworks, you can queue these previous submissions for regrading by using the [regrade.sh script](https://github.com/Submitty/Submitty/blob/master/bin/regrade.sh).
 
 1.  For example, to regrade student smithj's 5th submission for hw02, run this command:
 
@@ -138,7 +138,7 @@ If you have made changes to the configuration for an assignment and want to repr
 
 4.  Note that if the number of submissions matching the specified pattern is greater than 50, the script will require interactive confirmation before queueing those homework submissions for reprocessing.
 
-5.  You may also want to use the [grading_done.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/grading_done.sh) to keep track of the progress in reprocessing a large set of submissions.
+5.  You may also want to use the [grading_done.sh script](https://github.com/Submitty/Submitty/blob/master/bin/grading_done.sh) to keep track of the progress in reprocessing a large set of submissions.
 
     ```/usr/local/hss/bin/grading_done.sh ```
 
@@ -206,4 +206,4 @@ The database for your course will be named ```hss_csci1200_f15``` (replace ```cs
 
 ## INSTRUCTOR: MANAGING COURSE GRADES
 
-[Instructions for preparing "Rainbow Grades Chart"](https://github.com/RCOS-Grading-Server/HWserver/wiki/Rainbow-Grades-Chart)
+[Instructions for preparing "Rainbow Grades Chart"](https://github.com/Submitty/Submitty/wiki/Rainbow-Grades-Chart)

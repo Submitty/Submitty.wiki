@@ -12,7 +12,7 @@ In order to successfully complete the quick start, you will need either a Linux 
 * valgrind: ```$ sudo apt-get install valgrind```
 
 
-For manual setup, go to [the manual setup page](https://github.com/RCOS-Grading-Server/HWserver/wiki/Manual-Setup).
+For manual setup, go to [the manual setup page](https://github.com/Submitty/Submitty/wiki/Manual-Setup).
 
 ###Setting up
 
@@ -22,7 +22,7 @@ For manual setup, go to [the manual setup page](https://github.com/RCOS-Grading-
  * `sudo chmod -R g+rx hwserver`
  * `sudo chmod g+s hwserver`
 1. Use  `cd` to change into that new folder
-1.  Download this file [setup.sh](https://raw.githubusercontent.com/RCOS-Grading-Server/HWserver/develop/setup.sh) into that directory
+1.  Download this file [setup.sh](https://raw.githubusercontent.com/Submitty/Submitty/develop/setup.sh) into that directory
 1.  Now, you should have a file called ```setup.sh```. Give ```setup.sh``` the correct permissions by typing in: ```sudo chmod +x setup.sh```
 1.  In your terminal, type in: ```$./setup.sh```
 1.  You will now be prompted by several choices.  Follow the next few steps closely:
@@ -36,11 +36,11 @@ For manual setup, go to [the manual setup page](https://github.com/RCOS-Grading-
 15. When asked to add a symlink, just type _n_.
 16. Type _n_ to not enter the bash grader script
 
-Now you will have to configure apache to run your own local version of the homework server.  Go to the [Local Server Setup](https://github.com/RCOS-Grading-Server/HWserver/wiki/Local-Server-Setup) to follow the steps to configuring apache.
+Now you will have to configure apache to run your own local version of the homework server.  Go to the [Local Server Setup](https://github.com/Submitty/Submitty/wiki/Local-Server-Setup) to follow the steps to configuring apache.
 
 Once you have set this up, you can access your course by appending `?course=<your course name>` to the end of the url, i.e. `http://hwserver.local/?course=csci1200`.
 
-Download the most up to date version of this gist at (for develop): [Setup.sh](https://raw.githubusercontent.com/RCOS-Grading-Server/HWserver/develop/setup.sh)
+Download the most up to date version of this gist at (for develop): [Setup.sh](https://raw.githubusercontent.com/Submitty/Submitty/develop/setup.sh)
 
 Some references on getting Apache permissions set up:
 Mac OSX: http://stackoverflow.com/questions/2001881/correct-owner-group-permissions-for-apache-2-site-files-folders-under-mac-os-x

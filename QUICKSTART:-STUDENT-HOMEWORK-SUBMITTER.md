@@ -18,7 +18,7 @@
 
     _NOTE:  Some of the sample assignment configurations provided with this repository include a variety of sample submissions that will demonstrate different automated grading results:_
 
-    _[HSS_INSTALL_DIRECTORY/sample_files/sample_submissions](https://github.com/RCOS-Grading-Server/HWserver/tree/master/sample_files/sample_submissions)_
+    _[HSS_INSTALL_DIRECTORY/sample_files/sample_submissions](https://github.com/Submitty/Submitty/tree/master/sample_files/sample_submissions)_
 
 2.  Use the pulldown menu at the top of the page to select the homework you would like to submit. 
 

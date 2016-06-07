@@ -4,27 +4,27 @@ The Homework Submission Server is currently supported _only_ on Ubuntu 14.04 (Tr
 Some Linux server experience will be helpful in utilizing this wiki. 
 
 1. Virtual Machine (VM) Setup  
-  * [Automated Using Vagrant With Virtual Box](https://github.com/RCOS-Grading-Server/HWserver/wiki/VM-Install-Using-Vagrant)  
+  * [Automated Using Vagrant With Virtual Box](https://github.com/Submitty/Submitty/wiki/VM-Install-Using-Vagrant)  
     OR  
   * [Manually Using Virtual Box](https://docs.google.com/document/d/198CYDic6g3Wxofnr67toRETvSrSXXyePbWjxWEc_Qeo/edit?usp=sharing)  
 
-2. [Installing Ubuntu 14.04 Server Edition] (https://github.com/RCOS-Grading-Server/HWserver/wiki/Installing-Ubuntu-14.04-server-edition)
+2. [Installing Ubuntu 14.04 Server Edition] (https://github.com/Submitty/Submitty/wiki/Installing-Ubuntu-14.04-server-edition)
 
 3. [Optional: Using SFTP With a Virtual Machine](https://docs.google.com/document/d/1vPGXimPvjxG0tZHwIPmVj_Jn-ro17EU8uVvIfmRU39I/edit?usp=sharing)
 
 4. Server install  
-   * [Semi-automated Instructions](https://github.com/RCOS-Grading-Server/HWserver/wiki/Semi-automated-install)  
+   * [Semi-automated Instructions](https://github.com/Submitty/Submitty/wiki/Semi-automated-install)  
     OR  
    * [Fully Manual Instructions](https://docs.google.com/document/d/1IUJY4Six-EH28YFoqtN4Rsx1bHFYx9FuPyUVRraHspU/edit?usp=sharing)
 
    _NOTE: The above documentation is in progress by Labstaff.  It is currently read-only, but when the initial version is complete, maintenance of this document will be handed off to the authorized developers of this repository.  Contact labstaff AT cs.rpi.edu with questions/feedback on this document._  
 
-5. Clone the [GitHub HSS repository](https://github.com/RCOS-Grading-Server/HWserver) to a directory on your local machine.  Checkout the desired branch/commit.
+5. Clone the [GitHub HSS repository](https://github.com/Submitty/Submitty) to a directory on your local machine.  Checkout the desired branch/commit.
   _NOTE: We suggest placing it in ``` /usr/local/hss/GIT_CHECKOUT_HWserver ```, but this is not required if you cutomize the paths in the install scripts._
 
-  `sudo git clone https://github.com/RCOS-Grading-Server/HWserver.git`
+  `sudo git clone https://github.com/Submitty/Submitty.git`
 
-6. In the top level of the checkout, you'll find the [CONFIGURE.sh] (https://github.com/RCOS-Grading-Server/HWserver/blob/master/CONFIGURE.sh) script.  Run this script.  You must be root/sudo to run this script.
+6. In the top level of the checkout, you'll find the [CONFIGURE.sh] (https://github.com/Submitty/Submitty/blob/master/CONFIGURE.sh) script.  Run this script.  You must be root/sudo to run this script.
 
  ```sudo ./CONFIGURE.sh ```
 
@@ -33,7 +33,7 @@ Some Linux server experience will be helpful in utilizing this wiki.
   We suggest you browse this script to see the different key HSS system variables and the hard-coded default values.  The written documentation for this project may assume you are using these default directory paths and names for special users & groups.   _NOTE: Options for customization of these variables through this script will be available in future releases.  The CONFIGURE.sh script creates an INSTALL.sh script, in the same directory._
 
 
-7. As root/sudo, run the INSTALL.sh script.  _NOTE: This is a copy of the [bin/INSTALL_template.sh] (https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/INSTALL_template.sh) script, with the key HSS system variables filled in.  IMPORTANT:  This script is only readable by sudo/root because it stores in the database password._
+7. As root/sudo, run the INSTALL.sh script.  _NOTE: This is a copy of the [bin/INSTALL_template.sh] (https://github.com/Submitty/Submitty/blob/master/bin/INSTALL_template.sh) script, with the key HSS system variables filled in.  IMPORTANT:  This script is only readable by sudo/root because it stores in the database password._
 
  ``` sudo ./INSTALL.sh ```
 
@@ -91,7 +91,7 @@ Note that standard (non error) output of this script is discarded.  You will wan
 
 ## ADMIN: COURSE CREATION INSTRUCTIONS 
 
-1. First, locate the [create_course.sh script](https://github.com/RCOS-Grading-Server/HWserver/blob/master/bin/create_course.sh) in the ```bin``` directory of the installation (```/usr/local/hss/bin/create_course.sh``` by default).  _NOTE: This is a copy of the file in the git repository with several key HSS system variables replaced during installation._
+1. First, locate the [create_course.sh script](https://github.com/Submitty/Submitty/blob/master/bin/create_course.sh) in the ```bin``` directory of the installation (```/usr/local/hss/bin/create_course.sh``` by default).  _NOTE: This is a copy of the file in the git repository with several key HSS system variables replaced during installation._
 
 2.  Now, as root/sudo, run this script to create a few courses.  For example:
 
@@ -119,11 +119,11 @@ For Each course:
     ```
 2.  Run the sql file for that course (replace ```{DATABASE_HOST}``` with database's hostname.  e.g. ```localhost```, ```csdb3.cs.rpi.edu```)
 
-   [sql file with database schema](https://github.com/RCOS-Grading-Server/HWserver/blob/master/TAGradingServer/data/tables.sql) (in /usr/local/hss/GIT_CHECKOUT_HWserver/TAGradingServer/data by default)  
+   [sql file with database schema](https://github.com/Submitty/Submitty/blob/master/TAGradingServer/data/tables.sql) (in /usr/local/hss/GIT_CHECKOUT_HWserver/TAGradingServer/data by default)  
     ```
     psql -h {DATABASE_HOST} hss_csci1200_f15 -U hsdbu -f tables.sql
     ```
-   [sql file with database inserts](https://github.com/RCOS-Grading-Server/HWserver/blob/master/TAGradingServer/data/inserts.sql) (in /usr/local/hss/GIT_CHECKOUT_HWserver/TAGradingServer/data by default)  
+   [sql file with database inserts](https://github.com/Submitty/Submitty/blob/master/TAGradingServer/data/inserts.sql) (in /usr/local/hss/GIT_CHECKOUT_HWserver/TAGradingServer/data by default)  
     ```
     psql -h {DATABASE_HOST} hss_csci1200_f15 -U hsdbu -f inserts.sql  
     ```
@@ -172,7 +172,7 @@ For Each course:
     for lab data entry (and also test/quiz/other data entry?) non admin users are only shown the students in their sections 
 
 
-    _Note: The instructions for database management continue on the [QUICKSTART: INSTRUCTOR or COURSE MANAGER](https://github.com/RCOS-Grading-Server/HWserver/wiki/QUICKSTART:-INSTRUCTOR--or-COURSE-MANAGER) page._
+    _Note: The instructions for database management continue on the [QUICKSTART: INSTRUCTOR or COURSE MANAGER](https://github.com/Submitty/Submitty/wiki/QUICKSTART:-INSTRUCTOR--or-COURSE-MANAGER) page._
    
 
 ## ADMIN: SCHEDULE BACKUPS

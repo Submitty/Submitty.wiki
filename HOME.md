@@ -9,8 +9,8 @@ As a developer, you'll need to setup the full system on your own computer.  You 
 
 **Creating a VM with Vagrant is easiest and instructions are provided below**.  To manually create the VM, follow the instructions written for _sysadmins_, at the bottom.
 
-*  [How to use Vagrant](https://github.com/RCOS-Grading-Server/HWserver/wiki/VM Install Using Vagrant)
-*  [ISSUES list](https://github.com/RCOS-Grading-Server/HWserver/issues)
+*  [How to use Vagrant](https://github.com/Submitty/Submitty/wiki/VM Install Using Vagrant)
+*  [ISSUES list](https://github.com/Submitty/Submitty/issues)
 
 After making any changes to the code, you'll need to repeat some or all of the configuration, installation, and course/assignment configuration & build instructions above (as needed).   
 
@@ -24,16 +24,16 @@ To contribute your changes back to this open-source project, follow these steps:
 
 ## Instructors
 
-*  [QUICKSTART: INSTRUCTOR or COURSE MANAGER](https://github.com/RCOS-Grading-Server/HWserver/wiki/QUICKSTART:-INSTRUCTOR--or-COURSE-MANAGER)
+*  [QUICKSTART: INSTRUCTOR or COURSE MANAGER](https://github.com/Submitty/Submitty/wiki/QUICKSTART:-INSTRUCTOR--or-COURSE-MANAGER)
 
 ## Student Submitters
 
-* [QUICKSTART: STUDENT SUBMITTER](https://github.com/RCOS-Grading-Server/HWserver/wiki/QUICKSTART:-STUDENT-HOMEWORK-SUBMITTER)
+* [QUICKSTART: STUDENT SUBMITTER](https://github.com/Submitty/Submitty/wiki/QUICKSTART:-STUDENT-HOMEWORK-SUBMITTER)
 
 ## Graduate Teaching assistants
 
-* [QUICKSTART: GRADUATE TA](https://github.com/RCOS-Grading-Server/HWserver/wiki/QUICKSTART:-GRADUATE-TA)
+* [QUICKSTART: GRADUATE TA](https://github.com/Submitty/Submitty/wiki/QUICKSTART:-GRADUATE-TA)
 
 ## Sysadmins
 
-* [QUICKSTART: SYSTEM ADMINISTRATOR](https://github.com/RCOS-Grading-Server/HWserver/wiki/QUICKSTART:-SYSTEM-ADMINISTRATOR)
+* [QUICKSTART: SYSTEM ADMINISTRATOR](https://github.com/Submitty/Submitty/wiki/QUICKSTART:-SYSTEM-ADMINISTRATOR)

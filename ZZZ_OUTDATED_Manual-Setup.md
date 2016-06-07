@@ -2,7 +2,7 @@ _Please be sure Apache HTTP Web Server has been installed prior to using this in
 
 _note: your class name and homework ids should not have underscores in them!_
 
-For automatic setup/examples, take a look at [the setup page](https://github.com/JFrei86/HWserver/wiki/Setup),
+For automatic setup/examples, take a look at [the setup page](https://github.com/Submitty/Submitty/wiki/Setup),
 
 Setup the following directory structure, cloning this repo into _"gradingcode"_ and the folder _"public"_ from the repo into the top directory.  A sample _"hw1"_ folder can be found under _"Sample_Files/sample_assignment_config"_ and the c makefile is under _"Sample_Files/Sample_CMakeLists.txt"_. A sample class.config (csci1200/config/class.json) can also be found in _"Sample_Files/sample_class"_.
 

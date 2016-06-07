@@ -7,7 +7,7 @@
   * On Mac 10.11.3:  VirtualBox 5.0.3 and Vagrant 1.8.1
   * On Fedora 22:  VirtualBox 4.3 and Vagrant 1.7.2 (networking to host didn't work... might be conflict w/ vmware?)
 
-2. Clone [the repository](https://github.com/RCOS-Grading-Server/HWserver) to somewhere on your computer.
+2. Clone [the repository](https://github.com/Submitty/Submitty) to somewhere on your computer.
 
 3. Navigate to that directory on your computer in a shell/terminal
 
@@ -43,7 +43,7 @@
 
    Sample files for submission to the sample homework configurations are located in this directory:
 
-   https://github.com/RCOS-Grading-Server/HWserver/tree/master/sample_files/sample_submissions
+   https://github.com/Submitty/Submitty/tree/master/sample_files/sample_submissions
 
 
 9.  The following additional users exist on the VM:

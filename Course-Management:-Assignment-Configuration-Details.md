@@ -2,12 +2,12 @@
 
 Please first read:
 [QUICKSTART: INSTRUCTOR or COURSE MANAGER]
-(https://github.com/RCOS-Grading-Server/HWserver/wiki/QUICKSTART:-INSTRUCTOR--or-COURSE-MANAGER)
+(https://github.com/Submitty/Submitty/wiki/QUICKSTART:-INSTRUCTOR--or-COURSE-MANAGER)
 
 ## Assignment Configuration Repository
 
 1. To allow backups and re-use of assignment configurations, we strongly recommend that assignment configurations be prepared in a separate directory/repository.  Sample assignments are available in the 
-[sample_files/sample_assignment_config](https://github.com/RCOS-Grading-Server/HWserver/tree/master/sample_files/sample_assignment_config) directory.  
+[sample_files/sample_assignment_config](https://github.com/Submitty/Submitty/tree/master/sample_files/sample_assignment_config) directory.  
 
 2. Your assignment configuration may contain solution output or other data that should not be publicly available to students.  We recommend that you establish a private repository that may be shared with other instructors of the same course in future terms.
 

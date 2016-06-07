@@ -1,4 +1,4 @@
-NOTE: This guide assumes you have already completed the setup as described in the [Setup](https://github.com/RCOS-Grading-Server/HWserver/wiki/Setup) wiki.
+NOTE: This guide assumes you have already completed the setup as described in the [Setup](https://github.com/Submitty/Submitty/wiki/Setup) wiki.
 
 This wiki is written assuming you are using Ubuntu 14.04.
 
