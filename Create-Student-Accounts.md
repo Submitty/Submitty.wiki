@@ -10,7 +10,8 @@ not change that account._
 When finished creating accounts, delete all of the names from the
 file, so it is ready for the next instructor to add their students.
 
-***For course NOT REQUIRING subversion repositories:
+
+***For course NOT REQUIRING subversion repositories:***
 
 1.   Edit ```/var/local/hss/instructors/authlist``` to contain a list of new userids to add (one per line)  
 
@@ -34,7 +35,7 @@ file, so it is ready for the next instructor to add their students.
 
 
 
-***Add students to database (allows TA grading)***
+***Add students to database (allows TA grading):***
 
 1.   Get the .xlsx spreadsheet with student registration details for your course.  
 
