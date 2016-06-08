@@ -1,5 +1,4 @@
-[HOME]
-(https://github.com/Submitty/Submitty/wiki/HOME)
+### [HOME] (https://github.com/Submitty/Submitty/wiki/HOME)
 
 
 ### [DEVELOPER]  (https://github.com/Submitty/Submitty/wiki/DEVELOPER)
