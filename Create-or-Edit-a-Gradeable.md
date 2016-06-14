@@ -61,15 +61,15 @@ entry for gradeables: electronic submission, numeric, or checkboxes.
 
    - the due date/time (plus allowed "late day" submissions), 
 
-   - the date/time the system opens to allow TAs to grade, 
+   - the date/time the system opens to allow TAs to grade, and
 
-   - and the date/time that the TA grades will be released to students.
-
-
+   - the date/time that the TA grades will be released to students.
 
 
 
-## INSTRUCTOR: RELEASE TA GRADES FOR ONE ASSIGNMENT
+
+
+_NOTE:  THIS WILL GO AWAY...  PROBABLY? RELEASE TA GRADES FOR ONE ASSIGNMENT_
 
 1. Log into the hwgrading website (Note: You must be an admin user for
    this course.)

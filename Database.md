@@ -4,3 +4,5 @@ After the sysadmin has created the database, and populated the users
 table with the names of all instructors and teaching assistants for
 this course:
 
+
+_NOTE: Add more notes on database maintenance_
