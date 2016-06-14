@@ -4,7 +4,8 @@
 ### [DEVELOPER]  (https://github.com/Submitty/Submitty/wiki/DEVELOPER)
 - [VM Install using Vagrant] (https://github.com/Submitty/Submitty/wiki/VM-Install-Using-Vagrant)
 - [Coding Style Guide]  (https://github.com/Submitty/Submitty/wiki/Coding-Style-Guide)
-- [Test Suite]  (https://github.com/Submitty/Submitty/wiki/Test-Suite)
+- [Travis CI (php code)]  (https://github.com/Submitty/Submitty/wiki/Travis-CI)
+- [Local Test Suite (C++ code)]  (https://github.com/Submitty/Submitty/wiki/Local-Test-Suite)
 
 
 ### [SYSTEM ADMINISTRATOR] (https://github.com/Submitty/Submitty/wiki/SYSTEM-ADMINISTRATOR)
