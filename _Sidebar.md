@@ -10,10 +10,12 @@
 ### [SYSTEM ADMINISTRATOR] (https://github.com/Submitty/Submitty/wiki/SYSTEM-ADMINISTRATOR)
 - [Ubuntu 14.04 server edition]  (https://github.com/Submitty/Submitty/wiki/Installing-Ubuntu-14.04-server-edition)
 - [Semi-Automated Install]  (https://github.com/Submitty/Submitty/wiki/Semi-automated-install)
+- [Database]  (https://github.com/Submitty/Submitty/wiki/Database)
 
 
 ### [INSTRUCTOR] (https://github.com/Submitty/Submitty/wiki/INSTRUCTOR)
 - [Create Student Accounts](https://github.com/Submitty/Submitty/wiki/Create-Student-Accounts)
+- [Course Configuration](https://github.com/Submitty/Submitty/wiki/Create-or-Edit-a-Gradeable)
 - [Directory Structure](https://github.com/Submitty/Submitty/wiki/Directory-Structure)
 - [Assignment Configuration](https://github.com/Submitty/Submitty/wiki/Assignment-Configuration)
 - [Create or Edit a Gradeable](https://github.com/Submitty/Submitty/wiki/Create-or-Edit-a-Gradeable)

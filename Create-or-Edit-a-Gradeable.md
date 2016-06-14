@@ -1,13 +1,23 @@
-## INSTRUCTOR: TEST & DEBUG YOUR COURSE & ASSIGNMENT CONFIGURATIONS
+A "Gradeable" is any single item that will be graded automatically
+and/or manually by the instructor/TAs.  We offer 3 basic types of data
+entry for gradeables: electronic submission, numeric, or checkboxes.
 
-1. To manually test your course and assignment configurations, follow
+1.  Use the "create/edit a gradeable" form to create a new gradeable.
+    _NOTE: In order to use this form, the user must be marked as
+    "instructor" for this course in the database._
+
+2.  If you have modified or added a new electronic submission, you
+    must re-run the BUILD_csciXXXX.sh script.
+
+
+3. To manually test your course and assignment configurations, follow
    the student submitter instructions:
 
    [STUDENT SUBMITTER]
    (https://github.com/Submitty/Submitty/wiki/STUDENT-SUBMITTER)
 
 
-2. You can confirm that the files were received by checking this directory: 
+4. You can confirm that the files were received by checking this directory: 
 
    ```/var/local/hss/courses/f15/csci1200/submissions/ASSIGNMENT_ID/USER_ID/VERSION ``` 
 
@@ -20,10 +30,17 @@
 
    For submission via SVN, this directory will only contain the
    ```.submit.timestamp``` file.  This timestamp will be used to
-   retrieve the state of the repo at the time of submission.
+   retrieve the state of the repo at the time of submission.  
 
 
-3. Once automated testing & grading has completed, you can inspect
+4. For SVN submissions, you may also inspect an archive of the
+   files/directory structure SVN repo at submission time in this
+   directory:
+
+   ```/var/local/hss/courses/f15/csci1200/checkout/ASSIGNMENT_ID/USER_ID/VERSION ```    
+
+
+5. Once automated testing & grading has completed, you can inspect
    some behind the scenes details of the automated grading by looking
    in this directory:
 
@@ -35,55 +52,21 @@
    compilation, runner, and validation components of automated grading
    that are helpful in debugging assignment configurations.
 
-   See also  XXXXX (another page) for more details.
-
-4. For SVN submissions, you may also inspect an archive of the
-   files/directory structure SVN repo at submission time in this
-   directory:
-
-   ```/var/local/hss/courses/f15/csci1200/checkout/ASSIGNMENT_ID/USER_ID/VERSION ```
 
 
-## INSTRUCTOR: OPEN ASSIGNMENT FOR STUDENT SUBMISSIONS
+6. From the create/edit a gradeable page you can specify (or change):
 
-1. To release an assignment and accept submission from non-dev_team
-   members, edit:
+   - the date/time the homework assignment should open to receive
+     student submissions, 
 
-   ``/var/local/hss/courses/f15/csci1200/config/class.json``
+   - the due date/time (plus allowed "late day" submissions), 
 
-   For the specific homework, set this flag to true:
+   - the date/time the system opens to allow TAs to grade, 
 
-   ``"released":true,``
+   - and the date/time that the TA grades will be released to students.
 
 
-## INSTRUCTOR: PREPARE GRADING DATABASE INSTRUCTIONS
 
-The database for your course will be named ```hss_csci1200_f15```
-(replace ```csci1200``` and ```f15``` with your course id and term).
-After the sysadmin has created the database, and populated the users
-table with the names of all instructors and teaching assistants for
-this course:
-
-1. Configure site settings by navigating to the
-   /account/admin-config.php (for example,
-   https://hwgrading/account/admin-config.php?course=csci1100). There
-   are several options to manage course name, default values,
-   acceptable file extensions for submissions, etc. Configure them as
-   desired.
-
-2. Populate the ```students``` table
-
-   When on the TAGrading site (as an administrator account), navigate
-   to /account/admin-classlist.php and choose a CSV file that contains
-   all students.
-
-3. Add rubrics & specify hw grading assignments (if used)
-
-   _FILLIN add details...._
-
-4. Adjust late days for per student, per assignment extensions
-
-   _NOTE: manual right now...   eventually replace with webform_
 
 
 ## INSTRUCTOR: RELEASE TA GRADES FOR ONE ASSIGNMENT
