@@ -51,10 +51,10 @@
    categories of system calls:
 
    [grading/system_call_categories.h]
-   https://github.com/Submitty/Submitty/blob/master/grading/system_call_categories.h
+   (https://github.com/Submitty/Submitty/blob/master/grading/system_call_categories.h)
 
    [grading/seccomp_functions.cpp]
-   https://github.com/Submitty/Submitty/blob/master/grading/seccomp_functions.cpp
+   (https://github.com/Submitty/Submitty/blob/master/grading/seccomp_functions.cpp)
    
 
 5. If running/testing the assignment requires input text (or similar)
