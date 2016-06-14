@@ -1,8 +1,9 @@
-# Course Management: Assignment Configuration Details
-
-
-1. To allow backups and re-use of assignment configurations, we strongly recommend that assignment configurations be prepared in a separate directory/repository.  Sample assignments are available in the 
-[sample_files/sample_assignment_config](https://github.com/Submitty/Submitty/tree/master/sample_files/sample_assignment_config) directory.  
+1. To allow backups and re-use of assignment configurations, we
+   recommend that assignment configurations be prepared in a separate
+   directory/repository.  Sample assignments are available in the
+   [sample_files/sample_assignment_config]
+   (https://github.com/Submitty/Submitty/tree/master/sample_files/sample_assignment_config)
+   directory.
 
 2. Your assignment configuration may contain solution output or other data that should not be publicly available to students.  We recommend that you establish a private repository that may be shared with other instructors of the same course in future terms.
 
