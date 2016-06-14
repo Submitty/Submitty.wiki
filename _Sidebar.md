@@ -15,7 +15,7 @@
 
 ### [INSTRUCTOR] (https://github.com/Submitty/Submitty/wiki/INSTRUCTOR)
 - [Create Student Accounts](https://github.com/Submitty/Submitty/wiki/Create-Student-Accounts)
-- [Course Configuration](https://github.com/Submitty/Submitty/wiki/Create-or-Edit-a-Gradeable)
+- [Course Configuration](https://github.com/Submitty/Submitty/wiki/Course_Configuration)
 - [Directory Structure](https://github.com/Submitty/Submitty/wiki/Directory-Structure)
 - [Assignment Configuration](https://github.com/Submitty/Submitty/wiki/Assignment-Configuration)
 - [Create or Edit a Gradeable](https://github.com/Submitty/Submitty/wiki/Create-or-Edit-a-Gradeable)
