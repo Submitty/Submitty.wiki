@@ -16,6 +16,7 @@
 - [Create Student Accounts](https://github.com/Submitty/Submitty/wiki/Create-Student-Accounts)
 - [Directory Structure](https://github.com/Submitty/Submitty/wiki/Directory-Structure)
 - [Assignment Configuration](https://github.com/Submitty/Submitty/wiki/Assignment-Configuration)
+- [Create or Edit a Gradeable](https://github.com/Submitty/Submitty/wiki/Create-or-Edit-a-Gradeable)
 - [Batch Regrade Homework](https://github.com/Submitty/Submitty/wiki/Batch-Regrade-Homework)
 - [Iris (Rainbow Grades)] (https://github.com/Submitty/Submitty/wiki/Iris-(Rainbow-Grades))
 
