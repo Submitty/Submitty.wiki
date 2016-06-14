@@ -41,9 +41,21 @@
    command line is accompanied by one or more comparison functions
    that award points to the result of that test case.
 
-   The configuration file also
-   [grading/default_config.h]
+   The instructor can override various resource limitations for the
+   testing process.  The default values for these resource limits are
+   specified here: [grading/default_config.h]
    (https://github.com/Submitty/Submitty/blob/master/grading/default_config.h)
+
+   The instructor can also override the default restrictions on use of
+   system call within the student code by whitelisting additional
+   categories of system calls:
+
+   [grading/system_call_categories.h]
+   https://github.com/Submitty/Submitty/blob/master/grading/system_call_categories.h
+
+   [grading/seccomp_functions.cpp]
+   https://github.com/Submitty/Submitty/blob/master/grading/seccomp_functions.cpp
+   
 
 5. If running/testing the assignment requires input text (or similar)
    files, place them in a ```test_input``` directory.  After
@@ -72,77 +84,4 @@
 
 
 
-## Customizing your ```config.h``` file
 
-This sample will demonstrate the basic structure of your config.h  
-
-
-
-List of applicable RLIMIT properties and default settings
-```
-RLIMIT_CPU           10                  // 10 seconds per test
-RLIMIT_FSIZE         100*1000            // 100 KB created file size
-RLIMIT_DATA          500*1000*1000       // 500 MB heap
-RLIMIT_STACK         500*1000*1000       // 500 MB stack
-RLIMIT_CORE          0                   // Don't allow core files
-RLIMIT_RSS           RLIM_INFINITY       // Deprecated
-RLIMIT_NPROC         0                   // No additional processes
-RLIMIT_NOFILE        100                 // 100 file descriptors
-RLIMIT_MEMLOCK       500*1000*1000       // 500 MB RAM
-RLIMIT_AS            1*1000*1000*1000    // 1 GB virtual memory address space
-RLIMIT_LOCKS         100                 // 100 files open
-RLIMIT_SIGPENDING    0
-RLIMIT_MSGQUEUE      0
-RLIMIT_NICE          RLIM_INFINITY
-RLIMIT_RTPRIO        0
-RLIMIT_RTTIME        0
-```
-
-List of STDOUT comparison functions:
-* ```myersDiffbyLinebyWord```
-* ```myersDiffbyLineNoWhite```
-* ```myersDiffbyLine```
-* ```myersDiffbyLinebyChar```
-* ```myersDiffbyLinebyCharExtraStudentOutputOK```
-
-List of STDERR warning functions:
-* ```warnIfNotEmpty```
-* ```errorIfNotEmpty```
-* ```errorIfEmpty```
-
-## Directory Structure
-
-This is the server's directory structure for a course.  Directories/files listed in braces (e.g. ```{semesters}```) indicate a _set of_ directories/files, while those without braces are _specific_ directories/files.
-
-```
-var
-└── local
-    └── hss
-        └── courses
-            └── {semesters}
-                └── {courses}
-                    ├── bin
-                    |   └── {course assignments}
-                    |       └── {autograder executables}
-                    ├── config
-                    |   └── {course and assignment json config files}
-                    ├── results
-                    |   └── {course assignments}
-                    |       └── {students}
-                    |           └── {submissions}
-                    |               └── {grades, logs, myers-diff data}
-                    ├── submissions
-                    |   └── {course assignments}
-                    |       └── {students}
-                    |           └── {submissions}
-                    |               └── {student source code, readme, timestamp}
-                    ├── test_code
-                    |   └── {course assignments}
-                    |       └── {instructor source code files used in assignment}
-                    ├── test_input
-                    |   └── {course assignments}
-                    |       └── {input text files used for grading}
-                    └── test_output
-                        └── {course assignments}
-                            └── {text files of expected outputs}
-```
