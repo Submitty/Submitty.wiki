@@ -32,7 +32,8 @@ sudo /usr/local/hss/INSTALL.sh test test_1 test_5
 
 The testing framework for the C++ codebase is located within the
 `tests/integrationTests` directory.  Each test module is stored within
-its own directory inside `tests/integrationTests/tests`.
+its own directory inside `tests/integrationTests/tests`.  Test modules
+can be organized into a nested hierarchy of directories.
 
 The general structure of such a test directory is a file `__init__.py`
 detailing test function in the directory root, along with several
@@ -61,17 +62,7 @@ into the final executable(s).~~
 
 
 
-
-`__init__.py`
--------------
-
-`__init__.py` defines the exact function of a test. A commented
-example of such a file is provided in
-`tests/integrationTests/tests/json/__init__.py`.
-
-
-
-## Test Suite Module Directory Structure
+## Test Suite Installation Process ##
 
 
 The modules of the autograding test suite are located in the repository:
@@ -79,19 +70,12 @@ The modules of the autograding test suite are located in the repository:
 REPOSITORY/tests/integrationTests/tests/TEST_MODULE_NAME
 ```
 
+
 The test suite installation process copies this directory tree to:
 ```
 /usr/local/hss/test_suite/integrationTests/tests/TEST_MODULE_NAME
 ```
 (WARNING: Do not edit the files in the installation directory since they will be overwritten.)
-
-
-## Creating a new Test Module
-
-To add a new test module, add a directory.  (Test module directories
-can be nested.)  Required Components: __init__.py,
-assignment_config/config.h, data directory, validation directory.
-*FILLIN MORE DETAILS*
 
 
 The `run.py` script will return exit status 0 if all tests passed, and
