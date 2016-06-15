@@ -1,7 +1,7 @@
 ### [HOME] (https://github.com/Submitty/Submitty/wiki/HOME)
 
 
-[Github logo]
+![Github logo]
 (https://avatars2.githubusercontent.com/u/10768785?v=3&s=200)
 
 
