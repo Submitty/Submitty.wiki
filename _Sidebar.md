@@ -1,9 +1,8 @@
-### [HOME] (https://github.com/Submitty/Submitty/wiki/HOME)
-
 
 ![Github logo]
 (https://avatars2.githubusercontent.com/u/10768785?v=3&s=200)
 
+### [HOME] (https://github.com/Submitty/Submitty/wiki/HOME)
 
 ### [DEVELOPER]  (https://github.com/Submitty/Submitty/wiki/DEVELOPER)
 - [VM Install using Vagrant] (https://github.com/Submitty/Submitty/wiki/VM-Install-Using-Vagrant)
