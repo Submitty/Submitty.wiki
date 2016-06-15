@@ -17,7 +17,7 @@ the [sample_submissions directory]
 
 Please contribute by adding bugs or feature requests to our 
 [Submitty Github Issue Tracker]
-(https://github.com/Submitty/Submitty/issues)
+(https://github.com/Submitty/Submitty/issues).
 
 
 To contribute your software changes back to this open source project,

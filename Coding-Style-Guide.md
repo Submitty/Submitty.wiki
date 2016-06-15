@@ -3,10 +3,10 @@ To maintain a concise and consistent code base, we'll be trying to adopt a codin
 
 The main languages that undergo style critiques on code contributions are C++, Java, PHP, and Python. At some point in the future, for all languages, an appropriate linter (-Xlint for Java, Pylint for Python, etc.) may be added to ensure proper style on contributions.
 
-## General Notes
+### General Notes
 Code should mainly be "self-commenting" in that keeping code paths simple (breaking complex interactions into functions) and then commenting the functions as necessary. At a miminum, all functions should have comments that gives a short description of function usage, paramter details and return details (giving expected types if it's a dynamic language).
 
-## PHP
+### PHP
 For PHP, please follow the PSR's as laid out by the language developers, except for the cases listed below. Primarily of interest is [PSR-1](http://www.php-fig.org/psr/psr-1/) and [PSR-2](http://www.php-fig.org/psr/psr-2/), though [PSR-4](http://www.php-fig.org/psr/psr-4/) does lay down some useful info about Namespaces in conjunction with autoloading (which is necessary for any new classes added to the system to ensure proper autoloading).
 
 #### if-elseif-else blocks
@@ -27,16 +27,16 @@ else {
 Variable names should be all lowercase and have underscores for distinction between words in the variable.  
 ```$this_is_variable ```
 
-## Javascript
+### Javascript
 We will follow the jQuery style guide for styling our code. All the Javascript code will be minified when in production so readability is the main goal so things like liberal use of spacing and the like are preferred.
 
-## Python
+### Python
 For Python, please follow the guidelines laid out in [PEP-8](https://www.python.org/dev/peps/pep-0008/). Your code should pass through [Pylint](http://www.pylint.org/) without issue. 
 
-## Java
+### Java
 For Java, please follow the guidelines laid out in the [Oracle Style Guide](http://www.oracle.com/technetwork/java/javase/documentation/codeconvtoc-136057.html).
 
-## C++
+### C++
 To do this we've modified certain important aspects of the [Google Style Guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml). This is a living document and will likely change as new issues arise.
 
 When contributing to the homework server keep the following guidelines in mind.
