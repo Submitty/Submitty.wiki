@@ -1,4 +1,12 @@
 
+1.  To develop with a VM, it is imperative that your computer has at
+    least 8GB of RAM and a 64-bit host OS.  AMD-V or Intel VT-x are
+    also required (most computers have these).  HSS is RAM and I/O
+    intensive, so more RAM and a fast disk is always better.
+
+
+2.  _FIXME:  Add note about enable virtualization._
+
 
 1. Download and install [Virtual Box](https://www.virtualbox.org/) and [Vagrant](https://www.vagrantup.com) if you do not have them installed on your computer.  
 
