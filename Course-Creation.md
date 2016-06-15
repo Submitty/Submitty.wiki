@@ -47,7 +47,7 @@
 
 4.  If you need to wipe out the old course data drop the old database(s) with something like: 
 
-    ```drop database hss_csci1200_s15;```  
+    ``` drop database hss_csci1200_s15; ```  
 
 
 5.  Create database using the standard prefix, ```hss_```, followed by
@@ -56,9 +56,9 @@
     ``` sql create database hss_csci1200_f15 with owner hsdbu; ```
 
 
-6.  Run the sql file for that course (replace ```{DATABASE_HOST}```
-    with database's hostname.  e.g. ```localhost```,
-    ```csdb3.cs.rpi.edu```)
+6.  Run the sql file for that course (replace ``` {DATABASE_HOST} ```
+    with database's hostname.  e.g. ``` localhost ```,
+    ``` csdb3.cs.rpi.edu ```)
 
    [sql file with database schema] 
    (https://github.com/Submitty/Submitty/blob/master/TAGradingServer/data/tables.sql) 
@@ -71,8 +71,9 @@
     [sql file with database
     inserts](https://github.com/Submitty/Submitty/blob/master/TAGradingServer/data/inserts.sql)
     (in /usr/local/hss/GIT_CHECKOUT_HWserver/TAGradingServer/data by
-    default) ``` psql -h {DATABASE_HOST} hss_csci1200_f15 -U hsdbu -f
-    inserts.sql ```
+    default) 
+
+    ``` psql -h {DATABASE_HOST} hss_csci1200_f15 -U hsdbu -f inserts.sql ```
     
   
 7.  Populate the users table
@@ -80,10 +81,10 @@
     insert a row for instructor & each TA...  (instructor & head TA should be admin)
 
     For an admin user:  
-    ```sql
-    insert into users (user_firstname,user_lastname,user_rcs,user_email,user_is_administrator)
-    values ('First','Last','userid','email@domain',1);
-    ``` 
+
+    ``` sql insert into users
+    (user_firstname,user_lastname,user_rcs,user_email,user_is_administrator)
+    values ('First','Last','userid','email@domain',1); ```
 
     NOTE: The admin user has extra options from the web interface, to
     create homework rubrics and prepare labs/tests/quizzes/other
