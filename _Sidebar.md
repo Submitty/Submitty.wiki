@@ -1,9 +1,8 @@
 ### [HOME] (https://github.com/Submitty/Submitty/wiki/HOME)
 
 
-https://avatars2.githubusercontent.com/u/10768785?v=3&s=200
-
-https://avatars2.githubusercontent.com/u/10768785?v=3&s=200
+[Github logo]
+(https://avatars2.githubusercontent.com/u/10768785?v=3&s=200)
 
 
 ### [DEVELOPER]  (https://github.com/Submitty/Submitty/wiki/DEVELOPER)
