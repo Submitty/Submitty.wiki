@@ -8,7 +8,19 @@
 `cd /usr/local/hss/GIT_CHECKOUT_HWserver`  
 `./.setup/install_system.sh`
 
-4. Install your ssl certificates and update the apache configs in /etc/apache2/sites-available/ to use them  
+
+   _FIXME: [CONFIGURE_SUBMITTY.sh]
+   (https://github.com/Submitty/Submitty/blob/master/CONFIGURE_SUBMITTY.sh)
+   asks questions (database host, user, password, etc) in
+   here... right?_
+
+
+4. Install your ssl certificates and update the apache configs in
+   /etc/apache2/sites-available/ to use them
+
+   _FIXME: Where do we describe the requirements for SSL certificates?
+   (# of certificates, & reason for requiring)_
+
 
 5. edit **/etc/pam.d/common-password** to set your password requirements  
 On the first line of the "Primary" block, use something along the lines of:  
