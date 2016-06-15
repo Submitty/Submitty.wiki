@@ -1,6 +1,11 @@
 ### [HOME] (https://github.com/Submitty/Submitty/wiki/HOME)
 
 
+https://avatars2.githubusercontent.com/u/10768785?v=3&s=200
+
+https://avatars2.githubusercontent.com/u/10768785?v=3&s=200
+
+
 ### [DEVELOPER]  (https://github.com/Submitty/Submitty/wiki/DEVELOPER)
 - [VM Install using Vagrant] (https://github.com/Submitty/Submitty/wiki/VM-Install-Using-Vagrant)
 - [Coding Style Guide]  (https://github.com/Submitty/Submitty/wiki/Coding-Style-Guide)
