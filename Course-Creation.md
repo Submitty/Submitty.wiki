@@ -62,18 +62,22 @@
 
    [sql file with database schema] 
    (https://github.com/Submitty/Submitty/blob/master/TAGradingServer/data/tables.sql) 
+
    (in /usr/local/hss/GIT_CHECKOUT_HWserver/TAGradingServer/data by default)  
 
-    ```
-    psql -h {DATABASE_HOST} hss_csci1200_f15 -U hsdbu -f tables.sql
-    ```
+   ```
+   psql -h {DATABASE_HOST} hss_csci1200_f15 -U hsdbu -f tables.sql
+   ```
 
-    [sql file with database
-    inserts](https://github.com/Submitty/Submitty/blob/master/TAGradingServer/data/inserts.sql)
-    (in /usr/local/hss/GIT_CHECKOUT_HWserver/TAGradingServer/data by
-    default) 
+   [sql file with database inserts]
+   (https://github.com/Submitty/Submitty/blob/master/TAGradingServer/data/inserts.sql)
+   
+   (in /usr/local/hss/GIT_CHECKOUT_HWserver/TAGradingServer/data by
+   default)
 
-    ``` psql -h {DATABASE_HOST} hss_csci1200_f15 -U hsdbu -f inserts.sql ```
+    ``` 
+    psql -h {DATABASE_HOST} hss_csci1200_f15 -U hsdbu -f inserts.sql 
+    ```
     
   
 7.  Populate the users table
