@@ -3,21 +3,21 @@
 
 1. First, locate the [create_course.sh script]
    (https://github.com/Submitty/Submitty/blob/master/bin/create_course.sh)
-   in the ```bin``` directory of the installation
-   (```/usr/local/hss/bin/create_course.sh``` by default).  _NOTE:
+   in the ``` bin ``` directory of the installation
+   (``` /usr/local/hss/bin/create_course.sh ``` by default).  _NOTE:
    This is a copy of the file in the git repository with several key
    HSS system variables replaced during installation._
 
 2.  Now, as root/sudo, run this script to create a few courses.  For example:
 
-   ```sudo ./create_course.sh f15 csci1200 smithj course_csci1200_tas_www```
+   ``` sudo ./create_course.sh f15 csci1200 smithj course_csci1200_tas_www ```
 
    This creates a course for the Fall 2015 semester, with course ID
-   ```csci1200```, head instructor ```smithj``` and TA group
-   ```course_csci1200_tas_www```.  _Note: The TA group must contain
+   ``` csci1200 ```, head instructor ``` smithj ``` and TA group
+   ``` course_csci1200_tas_www ```.  _Note: The TA group must contain
    the head instructor, any other instructors or head TAs who will
    help with configuration or builds of the homework, and the special
-   users ```hwphp``` and ```hwcron```.  Also the instructor must be
+   users ``` hwphp ``` and ``` hwcron ```.  Also the instructor must be
    part of the ``course_builders`` group._
 
 3.  You can confirm that a directory has been created and populated
@@ -25,7 +25,7 @@
     you chose the default data directory location) the directory files
     will be here:
  
-    ```/var/local/hss/courses/f15/csci1200/ ```  
+    ``` /var/local/hss/courses/f15/csci1200/ ```  
 
 
 ### Prepare the database for each course ###
@@ -65,8 +65,7 @@
 
    (in /usr/local/hss/GIT_CHECKOUT_HWserver/TAGradingServer/data by default)  
 
-   ```
-   psql -h {DATABASE_HOST} hss_csci1200_f15 -U hsdbu -f tables.sql
+   ``` psql -h {DATABASE_HOST} hss_csci1200_f15 -U hsdbu -f tables.sql
    ```
 
    [sql file with database inserts]
@@ -75,14 +74,12 @@
    (in /usr/local/hss/GIT_CHECKOUT_HWserver/TAGradingServer/data by
    default)
 
-    ``` 
-    psql -h {DATABASE_HOST} hss_csci1200_f15 -U hsdbu -f inserts.sql 
-    ```
+    ``` psql -h {DATABASE_HOST} hss_csci1200_f15 -U hsdbu -f
+    inserts.sql ```
     
   
-7.  Populate the users table
-
-    insert a row for instructor & each TA...  (instructor & head TA should be admin)
+7.  Populate the users table.  Insert a row for instructor & each
+    TA...  (instructor & head TA should be admin)
 
     For an admin user:  
 
@@ -105,7 +102,8 @@
         
     NOTE: Most TAs should be non-admin users. 
 
-4.  Populate the sections table.  Add the appropriate number of
+
+8.  Populate the sections table.  Add the appropriate number of
     sections, one per lab, plus an extra section or two for students
     who drop as needed.
 
@@ -121,7 +119,8 @@
     values ('Section 2',0);
     ```
 
-5.  Populate the relationships_users table
+
+9.  Populate the relationships_users table
 
     FIXME: add sql commands...
 
