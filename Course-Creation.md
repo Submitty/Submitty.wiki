@@ -32,17 +32,17 @@
 
 1.  Become a DB superuser: 
 
-    ```sudo su postgres```  
+    ``` sudo su postgres ```  
 
 
 2.  Enter PostgreSQL: 
 
-    ```psql```  
+    ``` psql ```  
 
 
 3.  If this is a new install and hsdbu does not exist yet, 
 
-    ```create user hsdbu;```  
+    ``` create user hsdbu; ```  
 
 
 4.  If you need to wipe out the old course data drop the old database(s) with something like: 
