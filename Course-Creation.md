@@ -136,3 +136,5 @@
    
 
 
+### OPTIONAL: It is a good idea to create a dummy student account for
+    each instructor for testing purposes (such as doej-stu)
