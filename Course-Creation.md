@@ -63,52 +63,65 @@
     you chose the default data directory location) the directory files
     will be here:
  
-    ``` /var/local/hss/courses/f15/csci1200/ ```  
+    ``` 
+    /var/local/hss/courses/f15/csci1200/ 
+    ```  
 
 
 ### Prepare the database for each course ###
 
 
-The database for your course will be named ```hss_csci1200_f15```
-(replace ```csci1200``` and ```f15``` with your course id and term).
+The database for your course will be named `hss_csci1200_f15`
+(replace `csci1200` and `f15` with your course id and term).
 
 
 1.  Become a DB superuser: 
 
-    ``` sudo su postgres ```  
+    ``` 
+    sudo su postgres 
+    ```  
 
 
 2.  Enter PostgreSQL: 
 
-    ``` psql ```  
+    ``` 
+    psql 
+    ```  
 
 
 3.  If this is a new install and hsdbu does not exist yet, 
 
-    ``` create user hsdbu; ```  
+    ``` 
+    create user hsdbu; 
+    ```  
 
 
 4.  If you need to wipe out the old course data drop the old database(s) with something like: 
 
-    ``` drop database hss_csci1200_s15; ```  
+    ``` 
+    drop database hss_csci1200_s15; 
+    ```  
 
 
 5.  Create database using the standard prefix, ```hss_```, followed by
     the course id and term.  E.g., (e.g. ```hss_csci1200_f15```).
 
-    ``` sql create database hss_csci1200_f15 with owner hsdbu; ```
+    ``` 
+    sql create database hss_csci1200_f15 with owner hsdbu; 
+    ```
 
 
-6.  Run the sql file for that course (replace ``` {DATABASE_HOST} ```
-    with database's hostname.  e.g. ``` localhost ```,
-    ``` csdb3.cs.rpi.edu ```)
+6.  Run the sql file for that course (replace `{DATABASE_HOST}`
+    with database's hostname.  e.g. `localhost`,
+    `csdb3.cs.rpi.edu`)
 
    [sql file with database schema] 
    (https://github.com/Submitty/Submitty/blob/master/TAGradingServer/data/tables.sql) 
 
    (in /usr/local/hss/GIT_CHECKOUT_HWserver/TAGradingServer/data by default)  
 
-   ``` psql -h {DATABASE_HOST} hss_csci1200_f15 -U hsdbu -f tables.sql
+   ``` 
+   psql -h {DATABASE_HOST} hss_csci1200_f15 -U hsdbu -f tables.sql
    ```
 
    [sql file with database inserts]
@@ -117,8 +130,8 @@ The database for your course will be named ```hss_csci1200_f15```
    (in /usr/local/hss/GIT_CHECKOUT_HWserver/TAGradingServer/data by
    default)
 
-    ``` psql -h {DATABASE_HOST} hss_csci1200_f15 -U hsdbu -f
-    inserts.sql ```
+    ``` 
+    psql -h {DATABASE_HOST} hss_csci1200_f15 -U hsdbu -f inserts.sql ```
     
   
 7.  Populate the users table.  Insert a row for instructor & each
@@ -126,9 +139,11 @@ The database for your course will be named ```hss_csci1200_f15```
 
     For an admin user:  
 
-    ``` sql insert into users
-    (user_firstname,user_lastname,user_rcs,user_email,user_is_administrator)
-    values ('First','Last','userid','email@domain',1); ```
+    ``` 
+    sql insert into users
+      (user_firstname,user_lastname,user_rcs,user_email,user_is_administrator)
+      values ('First','Last','userid','email@domain',1); 
+    ```
 
     NOTE: The admin user has extra options from the web interface, to
     create homework rubrics and prepare labs/tests/quizzes/other
@@ -138,9 +153,11 @@ The database for your course will be named ```hss_csci1200_f15```
     for routine grading.
 
     For a non-admin user:  
-    ```sql
-    insert into users (user_firstname,user_lastname,user_rcs,user_email,user_is_administrator)
-    values ('First','Last','userid','email@domain',0);
+
+    ```
+    sql
+      insert into users (user_firstname,user_lastname,user_rcs,user_email,user_is_administrator)
+      values ('First','Last','userid','email@domain',0);
     ```
         
     NOTE: Most TAs should be non-admin users. 
@@ -151,15 +168,17 @@ The database for your course will be named ```hss_csci1200_f15```
     who drop as needed.
 
     active example:  
-    ```sql
-    insert into sections (section_title,section_is_enabled)
-    values ('Section 1',1);
+    ```
+    sql
+      insert into sections (section_title,section_is_enabled)
+      values ('Section 1',1);
     ```
 
     inactive example:  
-    ```sql
-    insert into sections (section_title,section_is_enabled)
-    values ('Section 2',0);
+    ```
+    sql
+      insert into sections (section_title,section_is_enabled)
+      values ('Section 2',0);
     ```
 
 
