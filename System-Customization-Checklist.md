@@ -32,21 +32,27 @@
     It is a good idea to enforce strong passwords and password aging
     with something along the lines of the following:
 
-    ``` apt-get -qqy install libpam-passwdqc ```
+    ``` 
+    apt-get -qqy install libpam-passwdqc 
+    ```
 
     Edit /etc/login.defs to set default password and account expiration
     and set the umask to block world readable/writable files by default
     (search for the keywords and update the values after them)
 
-    ``` UMASK 026
+    ``` 
+    UMASK 026
 
     PASS_MAX_DAYS   730
     PASS_MIN_DAYS   0
-    PASS_WARN_AGE   30    ```
+    PASS_WARN_AGE   30    
+    ```
 
     Apply settings by running:
 
-    ``` pam-auth-update ```
+    ``` 
+    pam-auth-update 
+    ```
 
     Accept the defaults from the above command.
 
@@ -54,7 +60,9 @@
     “# here are the per-package modules (the "Primary" block)” along
     the lines of:
  
-    ``` password    requisite           pam_passwdqc.so min=disabled,disabled,15,12,12 similar=deny enforce=everyone retry=3    ```
+    ``` 
+    password    requisite           pam_passwdqc.so min=disabled,disabled,15,12,12 similar=deny enforce=everyone retry=3    
+    ```
 
     Note: The values after min= correspond to password length minimum
     if they contain: a single character class, 2 classes, a passphrase,
