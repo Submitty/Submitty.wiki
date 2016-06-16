@@ -16,6 +16,7 @@
 - [Ubuntu 14.04 Server Edition]  (https://github.com/Submitty/Submitty/wiki/Ubuntu-14.04-Server-Edition)
 - [Semi-Automated Install]  (https://github.com/Submitty/Submitty/wiki/Semi-automated-install)
 - [Database]  (https://github.com/Submitty/Submitty/wiki/Database)
+- [SVN Setup]  (https://github.com/Submitty/Submitty/wiki/SVN-Setup)
 - [Course Creation]  (https://github.com/Submitty/Submitty/wiki/Course-Creation)
 - [System Customization Checklist]  (https://github.com/Submitty/Submitty/wiki/System-Customization-Checklist)
 

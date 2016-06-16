@@ -1,19 +1,26 @@
-### Schedule backups of production server data.
+### Schedule backups of production server data
 
-   Specifically:
+   Specifically, the configuration, submission, and results data for all courses:
 
    ```
    /var/local/hss/courses/
+   ```
+
+   And the central location of the student SVN repositories (if used):
+
+   ```
    /var/lib/svn/
    ```
 
+
 ### Capture cron error messages
 
-   Configure logging or emailing any STDERR output of the hwcron
-   user.  This will ensure that system errors can be reported and
-   addressed.
+   The ``` hwcron ``` user runs the [bin/grade_students.sh]
+   (https://github.com/Submitty/Submitty/blob/master/bin/grade_students.sh)
+   script.  STDERR output from this script should be logged or emailed
+   to ensure that system errors can be reported and addressed.
 
-   See [ INSTALL_SUBMITTY_template.sh ]
+   See cron job details in [ INSTALL_SUBMITTY_template.sh ]
    (https://github.com/Submitty/Submitty/blob/master/bin/INSTALL_template.sh)
 
 
@@ -29,7 +36,6 @@
 
 
 ### Set password policy
-
 
    It is a good idea to enforce strong passwords and password aging
    with something along the lines of the following:
@@ -77,7 +83,6 @@
 
 
 ### Secure SSH
-
 
    Edit /etc/ssh/sshd_config to use only stronger encryption sets
 
@@ -140,6 +145,7 @@
    ServerSignature Off
    ```
 
+
 ### Set Apache to use PAM (Pluggable Authentication Module) for authentication
 
    Create/edit ``` /etc/pam.d/httpd ``` with something along the lines of
@@ -149,3 +155,20 @@
    auth required pam_unix.so
    account required pam_unix.so
    ```
+
+
+### Edit PHP Settings
+
+   Edit these files:
+
+   ```
+   /etc/php5/cgi/php.ini 
+   /etc/php5/apache2/php.ini 
+   ```
+
+   Find the entry for disable_functions and prepend the list of disabled functions with:
+
+   ```popen,pclose,proc_open,chmod,php_real_logo_guid,php_egg_logo_guid,php_ini_scanned_files,php_ini_loaded_file,readlink,symlink,link,set_file_buffer,proc_close,proc_terminate,proc_get_status,proc_nice,getmyuid,getmygid,getmyinode,putenv,get_current_user,magic_quotes_runtime,set_magic_quotes_runtime,import_request_variables,ini_alter,stream_socket_client,stream_socket_server,stream_socket_accept,stream_socket_pair,stream_get_transports,stream_wrapper_restore,mb_send_mail,openlog,syslog,closelog,pfsockopen,posix_kill,apache_child_terminate,apache_get_modules,apache_get_version,apache_lookup_uri,apache_reset_timeout,apache_response_headers,virtual,system,phpinfo,exec,shell_exec,passthru,
+   ```
+
+
