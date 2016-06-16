@@ -37,13 +37,13 @@
 
 ### Set password policy
 
+
+   _FIXME: Duplicates info with 
+   [Semi Automated Install]
+   (https://github.com/Submitty/Submitty/wiki/Semi-automated-install),
+   but more info here..._
+ 
    It is a good idea to enforce strong passwords and password aging
-   with something along the lines of the following:
-
-   ```     
-   apt-get -qqy install libpam-passwdqc 
-   ```    
-
    Edit /etc/login.defs to set default password and account expiration
    and set the umask to block world readable/writable files by default
    (search for the keywords and update the values after them)

@@ -1,4 +1,10 @@
-### Prepare the directory and initial files for each course ###
+### Users and Groups
+
+    
+
+
+
+### Prepare the directory and initial files for each course
 
 
 1. First, locate the [create_course.sh script]

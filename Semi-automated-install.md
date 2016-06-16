@@ -1,3 +1,7 @@
+_NOTE: WE WILL RENAME THIS FILE TO "MANUAL SETUP OF LIVE SERVER" (OR
+SIMILAR), ONCE WE HAVE REMOVE ALL OF THE OTHER FILES NAMED "SETUP"._
+
+
 1. [Install Ubuntu 14.04 server edition](
    https://github.com/Submitty/Submitty/wiki/Ubuntu-14.04-Server-Edition)
 
@@ -35,7 +39,7 @@
 
    ``` 
    password requisite pam_passwdqc.so min=disabled,disabled,15,12,12 similar=deny enforce=everyone retry=3
-   ```  
+   ``` 
 
    _FIXME: Duplicate with info in 
    [System Customization Checklist]
