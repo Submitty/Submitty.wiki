@@ -75,45 +75,45 @@ The database for your course will be named `hss_csci1200_f15`
 (replace `csci1200` and `f15` with your course id and term).
 
 
-1.  Become a DB superuser: 
+1. Become a DB superuser: 
 
-    ``` 
-    sudo su postgres 
-    ```  
-
-
-2.  Enter PostgreSQL: 
-
-    ``` 
-    psql 
-    ```  
+   ``` 
+   sudo su postgres 
+   ```  
 
 
-3.  If this is a new install and hsdbu does not exist yet, 
+2. Enter PostgreSQL: 
 
-    ``` 
-    create user hsdbu; 
-    ```  
-
-
-4.  If you need to wipe out the old course data drop the old database(s) with something like: 
-
-    ``` 
-    drop database hss_csci1200_s15; 
-    ```  
+   ``` 
+   psql 
+   ```  
 
 
-5.  Create database using the standard prefix, ```hss_```, followed by
-    the course id and term.  E.g., (e.g. ```hss_csci1200_f15```).
+3. If this is a new install and hsdbu does not exist yet, 
 
-    ``` 
-    sql create database hss_csci1200_f15 with owner hsdbu; 
-    ```
+   ``` 
+   create user hsdbu; 
+   ```  
 
 
-6.  Run the sql file for that course (replace `{DATABASE_HOST}`
-    with database's hostname.  e.g. `localhost`,
-    `csdb3.cs.rpi.edu`)
+4. If you need to wipe out the old course data drop the old database(s) with something like: 
+
+   ``` 
+   drop database hss_csci1200_s15; 
+   ```  
+
+
+5. Create database using the standard prefix, ```hss_```, followed by
+   the course id and term.  E.g., (e.g. ```hss_csci1200_f15```).
+
+   ``` 
+   sql create database hss_csci1200_f15 with owner hsdbu; 
+   ```
+
+
+6. Run the sql file for that course (replace `{DATABASE_HOST}`
+   with database's hostname.  e.g. `localhost`,
+   `csdb3.cs.rpi.edu`)
 
    [sql file with database schema] 
    (https://github.com/Submitty/Submitty/blob/master/TAGradingServer/data/tables.sql) 
