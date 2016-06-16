@@ -1,3 +1,7 @@
+_NOTE: THIS FILE IS INTENDED TO BE SUGGESTIONS OR OPTIONAL
+INSTRUCTIONS FOR THE SYS ADMIN OF A LIVE INSTALLATION_
+
+
 ### Schedule backups of production server data
 
    Specifically, the configuration, submission, and results data for all courses:
