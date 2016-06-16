@@ -33,6 +33,10 @@ of re-installation to test those changes.
 
   _ FILL IN THESE INSTRUCTIONS _
 
+  clear out the databases
+
+  _ FILL IN THESE INSTRUCTIONS _
+
   create all courses
 
   _ FILL IN THESE INSTRUCTIONS _
