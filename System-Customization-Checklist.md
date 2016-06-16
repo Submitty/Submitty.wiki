@@ -28,6 +28,7 @@
 
 ### Set password policy
 
+
     It is a good idea to enforce strong passwords and password aging
     with something along the lines of the following:
 
