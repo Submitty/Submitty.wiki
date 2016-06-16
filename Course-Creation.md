@@ -32,6 +32,10 @@
    ```
 
 
+6. OPTIONAL: It is a good idea to create a dummy student account for
+   each instructor for testing purposes (such as doej-stu)
+
+
 
 ### Prepare the directory and initial files for each course
 
@@ -156,8 +160,8 @@ The database for your course will be named `hss_csci1200_f15`
     For a non-admin user:  
 
     ```
-    sql
-      insert into users (user_firstname,user_lastname,user_rcs,user_email,user_is_administrator)
+    sql insert into users 
+      (user_firstname,user_lastname,user_rcs,user_email,user_is_administrator)
       values ('First','Last','userid','email@domain',0);
     ```
         
@@ -170,15 +174,15 @@ The database for your course will be named `hss_csci1200_f15`
 
     active example:  
     ```
-    sql
-      insert into sections (section_title,section_is_enabled)
+    sql insert into sections 
+      (section_title,section_is_enabled)
       values ('Section 1',1);
     ```
 
     inactive example:  
     ```
-    sql
-      insert into sections (section_title,section_is_enabled)
+    sql insert into sections 
+      (section_title,section_is_enabled)
       values ('Section 2',0);
     ```
 
@@ -198,6 +202,3 @@ The database for your course will be named `hss_csci1200_f15`
     page._
    
 
-
-### OPTIONAL: It is a good idea to create a dummy student account for
-    each instructor for testing purposes (such as doej-stu)
