@@ -33,33 +33,30 @@
 
 
 
-
-
-
-
-
 ### Prepare the directory and initial files for each course
 
 
 1. First, locate the [create_course.sh script]
    (https://github.com/Submitty/Submitty/blob/master/bin/create_course.sh)
-   in the ``` bin ``` directory of the installation
-   (``` /usr/local/hss/bin/create_course.sh ``` by default).  _NOTE:
+   in the `bin` directory of the installation
+   (`/usr/local/hss/bin/create_course.sh` by default).  _NOTE:
    This is a copy of the file in the git repository with several key
    HSS system variables replaced during installation._
 
 
 2.  Now, as root/sudo, run this script to create a few courses.  For example:
 
-   ``` sudo ./create_course.sh f15 csci1200 smithj course_csci1200_tas_www ```
+   ``` 
+   sudo ./create_course.sh f15 csci1200 smithj course_csci1200_tas_www 
+   ```
 
    This creates a course for the Fall 2015 semester, with course ID
-   ``` csci1200 ```, head instructor ``` smithj ``` and TA group
-   ``` course_csci1200_tas_www ```.  _Note: The TA group must contain
+   `csci1200`, head instructor `smithj` and TA group
+   `course_csci1200_tas_www`.  _Note: The TA group must contain
    the head instructor, any other instructors or head TAs who will
    help with configuration or builds of the homework, and the special
-   users ``` hwphp ``` and ``` hwcron ```.  Also the instructor must be
-   part of the ``course_builders`` group._
+   users `hwphp` and `hwcron`.  Also the instructor must be
+   part of the `course_builders` group._
 
 3.  You can confirm that a directory has been created and populated
     with initial files in the data directory.  For this example (if
