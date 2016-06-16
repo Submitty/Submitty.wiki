@@ -38,13 +38,11 @@
     and set the umask to block world readable/writable files by default
     (search for the keywords and update the values after them)
 
-    ``` 
-    UMASK 026
+    ``` UMASK 026
 
     PASS_MAX_DAYS   730
     PASS_MIN_DAYS   0
-    PASS_WARN_AGE   30
-    ```
+    PASS_WARN_AGE   30    ```
 
     Apply settings by running:
 
@@ -56,9 +54,7 @@
     “# here are the per-package modules (the "Primary" block)” along
     the lines of:
  
-    ```
-    password    requisite           pam_passwdqc.so min=disabled,disabled,15,12,12 similar=deny enforce=everyone retry=3
-    ```
+    ``` password    requisite           pam_passwdqc.so min=disabled,disabled,15,12,12 similar=deny enforce=everyone retry=3    ```
 
     Note: The values after min= correspond to password length minimum
     if they contain: a single character class, 2 classes, a passphrase,
