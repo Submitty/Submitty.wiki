@@ -1,27 +1,31 @@
-
-1.  To develop with a VM, it is imperative that your computer has at
-    least 8GB of RAM and a 64-bit host OS.  AMD-V or Intel VT-x are
-    also required (most computers have these).  HSS is RAM and I/O
-    intensive, so more RAM and a fast disk is always better.
+1.  To develop with a VM, your computer should have at least 8GB of
+    RAM and a 64-bit host OS.  AMD-V or Intel VT-x are also required
+    (most computers have these).  Submitty is RAM and I/O intensive,
+    so more RAM and a fast disk is always better.
 
 
 2.  _FIXME:  Add note about enable virtualization._
 
 
-1. Download and install [Virtual Box](https://www.virtualbox.org/) and [Vagrant](https://www.vagrantup.com) if you do not have them installed on your computer.  
+3. Download and install [Virtual Box](https://www.virtualbox.org/) and
+   [Vagrant](https://www.vagrantup.com).
 
    These version combinations have been tested (preliminary)
-  * On Windows 7 SP1:  Virtualbox 4.3.36 and Vagrant 1.8.1
-  * On Windows 10 (*version?*): Virtualbox *FILLIN VERSION* and Vagrant *FILLIN VERSION*  Note: Make sure to enable virtualization on the host machine *FILLIN INSTRUCTIONS OR LINK TO INSTRUCTIONS*
-  * On Mac 10.9.5:  VirtualBox 4.3.36 and Vagrant 1.8.1  
-  * On Mac 10.11.3:  VirtualBox 5.0.3 and Vagrant 1.8.1
-  * On Fedora 22:  VirtualBox 4.3 and Vagrant 1.7.2 (networking to host didn't work... might be conflict w/ vmware?)
+   * On Windows 7 SP1:  Virtualbox 4.3.36 and Vagrant 1.8.1
+   * On Windows 10 (*version?*): Virtualbox *FILLIN VERSION* and Vagrant *FILLIN VERSION*  Note: Make sure to enable virtualization on the host machine *FILLIN INSTRUCTIONS OR LINK TO INSTRUCTIONS*
+   * On Mac 10.9.5:  VirtualBox 4.3.36 and Vagrant 1.8.1  
+   * On Mac 10.11.3:  VirtualBox 5.0.3 and Vagrant 1.8.1
+   * On Fedora 22:  VirtualBox 4.3 and Vagrant 1.7.2 (networking to host didn't work... might be conflict w/ vmware?)
 
-2. Clone [the repository](https://github.com/Submitty/Submitty) to somewhere on your computer.
+2. Clone [the repository](https://github.com/Submitty/Submitty) to
+   somewhere on your computer.
 
 3. Navigate to that directory on your computer in a shell/terminal
 
-4. Type `vagrant up` into the terminal window.  Vagrant will build your VM.  Allow this to run for some amount of time (maybe 30 minutes to a few hours depending on your Internet connection speed).
+4. Type `vagrant up` into the terminal window.  Vagrant will build
+   your VM.  Allow this to run for some amount of time (maybe 30
+   minutes to a few hours depending on your Internet connection
+   speed).
 
    When this command finishes, your VM is ready to use.
 
