@@ -131,7 +131,8 @@ The database for your course will be named `hss_csci1200_f15`
    default)
 
     ``` 
-    psql -h {DATABASE_HOST} hss_csci1200_f15 -U hsdbu -f inserts.sql ```
+    psql -h {DATABASE_HOST} hss_csci1200_f15 -U hsdbu -f inserts.sql 
+    ```
     
   
 7.  Populate the users table.  Insert a row for instructor & each
