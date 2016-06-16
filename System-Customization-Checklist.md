@@ -8,12 +8,12 @@
 
 ### Capture cron error messages
 
-    Configure logging or emailing any STDERR output of the hwcron
-    user.  This will ensure that system errors can be reported and
-    addressed.
+   Configure logging or emailing any STDERR output of the hwcron
+   user.  This will ensure that system errors can be reported and
+   addressed.
 
-    See [ INSTALL_SUBMITTY_template.sh ]
-    (https://github.com/Submitty/Submitty/blob/master/bin/INSTALL_template.sh)
+   See [ INSTALL_SUBMITTY_template.sh ]
+   (https://github.com/Submitty/Submitty/blob/master/bin/INSTALL_template.sh)
 
 
 ### Configure log rotation 
