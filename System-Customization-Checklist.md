@@ -2,9 +2,8 @@
 
    Specifically:
 
-   ``` /var/local/hss/courses/ ```
-
-   ``` /var/lib/svn/ ```
+   /var/local/hss/courses/
+   /var/lib/svn/
 
 
 ### Capture cron error messages
