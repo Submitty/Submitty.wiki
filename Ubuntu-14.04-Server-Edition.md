@@ -49,7 +49,7 @@ swap  (1-2 times the amount of memory you have)
 Select "Finish partitioning and write changes to disk"
 
 
-## Proxy
+### Proxy
 
 Unless you know otherwise, assume you are not using a proxy server.
 (If you know you have one available, it may speed up the process
@@ -57,7 +57,7 @@ through caching if you have a lot of machines to set up that use the
 same files).
 
 
-## Updates
+### Updates
 
 I suggest selecting "Install security updates automatically" to keep
 the server as secure as possible.  If you have a lot of systems,
@@ -65,7 +65,7 @@ Landscape will let you administer a lot of machines through a central
 interface for a fee.
 
 
-## Selecting packages
+### Selecting packages
 
 It is fine to select "OpenSSH Server" from the menu, but do not have
 it set up LAMP/Apache from the menu.  You will need more control over

@@ -8,6 +8,7 @@
    This is a copy of the file in the git repository with several key
    HSS system variables replaced during installation._
 
+
 2.  Now, as root/sudo, run this script to create a few courses.  For example:
 
    ``` sudo ./create_course.sh f15 csci1200 smithj course_csci1200_tas_www ```
@@ -29,6 +30,11 @@
 
 
 ### Prepare the database for each course ###
+
+
+The database for your course will be named ```hss_csci1200_f15```
+(replace ```csci1200``` and ```f15``` with your course id and term).
+
 
 1.  Become a DB superuser: 
 
