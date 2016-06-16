@@ -54,27 +54,11 @@ SIMILAR), ONCE WE HAVE REMOVE ALL OF THE OTHER FILES NAMED "SETUP"._
    ls /home > /var/local/instructors/valid`
    ```
 
-7. Populate groups with authorized users as appropriate, along the lines of:  
+   _QUESTION: Does this step allow login with system password instead
+   of RCS/PAM password?_
 
-   ```
-   adduser instructor course01
-   adduser instructor course01_tas_www
-   ```
 
-8. Give limited sudo to instructors.  Update the sudoers file using
-   `visudo` and add an entry at the end:
-
-   ```
-   %course_builders	ALL=(ALL:ALL) /var/local/hss/bin/new.svnuser.pl,/var/local/hss/bin/rcsonly.pl,/usr/sbin/apache2ctl,/var/local/hss/bin/validate.svn.pl,/var/local/hss/bin/validate.rcs.pl
-   ```
-
-9. Add the instructor(s) to the course_builders group  
-
-   ```
-   adduser instructor course_builders
-   ```
-
-10. Set up ssh keys for hwcron to be able to connect to the subversion server without a password  
+7. Set up ssh keys for hwcron to be able to connect to the subversion server without a password  
 
    ```
    su hwcron
@@ -82,8 +66,9 @@ SIMILAR), ONCE WE HAVE REMOVE ALL OF THE OTHER FILES NAMED "SETUP"._
    ssh-copy-id hwcron@`_svnhost_    
    ```
 
-10. Add postgres to the shadow group on your database machine so that
-it can access the system file for authentication 
+
+8. Add postgres to the shadow group on your database machine so that
+   it can access the system file for authentication
 
    ```
    adduser postgres shadow

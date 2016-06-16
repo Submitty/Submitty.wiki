@@ -1,6 +1,40 @@
 ### Users and Groups
 
-    
+1. Create users for the instructor and TAs for this course.
+
+   _QUESTION: Do we need to add these new users to the list of valid
+   instructors in `/var/local/instructors/valid` ?_
+
+
+2. Create a new groups for this course.
+
+
+3. Add the instructors and TAs into the course group.
+
+   ```
+   adduser instructor course01
+   adduser instructor course01_tas_www
+   ```
+
+
+4. Add the instructor (and head TA) to the course_builders group.
+
+   ```
+   adduser instructor course_builders
+   ```
+
+
+5. Give limited sudo to instructors.  Update the sudoers file using
+   `visudo` and add an entry at the end:
+
+   ```
+   %course_builders	ALL=(ALL:ALL) /var/local/hss/bin/new.svnuser.pl,/var/local/hss/bin/rcsonly.pl,/usr/sbin/apache2ctl,/var/local/hss/bin/validate.svn.pl,/var/local/hss/bin/validate.rcs.pl
+   ```
+
+
+
+
+
 
 
 
