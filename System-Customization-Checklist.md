@@ -67,7 +67,7 @@
    along the lines of:
  
    ```    
-   password    requisite           pam_passwdqc.so min=disabled,disabled,15,12,12 similar=deny enforce=everyone retry=3    
+   password  requisite  pam_passwdqc.so min=disabled,disabled,15,12,12 similar=deny enforce=everyone retry=3    
    ``` 
 
    Note: The values after min= correspond to password length minimum
@@ -108,3 +108,44 @@
    if you normally expect a lot of ssh connections from a given host.
    You may also opt to whitelist addresses or networks that are
    allowed to connect more frequently.
+
+
+
+
+### Clean up Apache configs
+
+   You may wish to first disable or remove the default configurations
+   to prevent unintended access to the web server (don’t do this if
+   the default site is already in use)
+
+   ```
+   rm /etc/apache2/sites-enabled/000-default.conf 
+   rm /etc/apache2/sites-enabled/default-ssl.conf
+   rm /etc/apache2/sites-available/000-default.conf
+   rm /etc/apache2/sites-available/default-ssl.conf
+   ```
+
+   You may also want to comment out the directory specific portions of
+   ``` /etc/apache2/apache2.conf ``` so that you do not risk
+   configuration conflicts with your other configurations.  (Things
+   that begin with <Directory and end with </Directory>).
+
+
+   Edit ``` /etc/apache2/conf-enabled/security.conf ``` and set the
+   following options to limit the information the server gives to
+   potential hackers:
+
+   ```
+   ServerTokens Prod
+   ServerSignature Off
+   ```
+
+### Set Apache to use PAM (Pluggable Authentication Module) for authentication
+
+   Create/edit ``` /etc/pam.d/httpd ``` with something along the lines of
+
+   ```
+   #%PAM-1.0
+   auth required pam_unix.so
+   account required pam_unix.so
+   ```
