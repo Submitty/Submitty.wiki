@@ -50,13 +50,6 @@ The `validation` directory contains test module author-provided files
 to be checked against the results of running grading code.
 
 
-~~FIXME: CUT?  The `build` directory should usually be empty, as it is
-used to store the compilation output of the grading code. However, if
-for some reason the test author has link-level modifications
-(i.e. overriding `malloc`), object files placed within this directory
-will be linked into the final executable(s).~~
-
-
 
 ### Test Suite Installation Process
 
