@@ -21,7 +21,7 @@
 
 
 
-* ** Configure log rotation **
+*  **Configure log rotation**
 
    The defaults will work, but you may want to keep records around for
    longer and enable compression so that the logs don’t take up as
