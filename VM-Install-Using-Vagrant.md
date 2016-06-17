@@ -132,7 +132,9 @@
    * These URLS are configured:
 
      https://192.168.56.101 (submission)  
+
      https://192.168.56.103 (ta grading)
+
      https://192.168.56.102 (svn)  
 
 
