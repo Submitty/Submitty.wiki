@@ -1,6 +1,12 @@
-To create a production server, follow the [Semi-Automated Installation
-Instructions]
-(Semi-automated-install)
+To create a production server, you'll need a machine with Ubuntu 14.04
+server edition, an SSL certificate, a Postres database, and SVN server
+(if needed).  The details for each step are listed in the listed on
+the sidebar.
+
+After the machine is prepared, you'll then need to follow the [ course
+creation ] (Course-Creation) instructions for each course that will be
+supported on that machine.
+
 
 
 
