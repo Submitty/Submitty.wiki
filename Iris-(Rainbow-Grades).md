@@ -19,8 +19,8 @@
 
    On your local computer (recommended so you can preview the results
    before posting), checkout this repository so you have access to the
-   [Rainbow Grades
-   code](https://github.com/Submitty/Submitty/tree/master/RainbowGrades).
+   [Rainbow Grades code]
+   (https://github.com/Submitty/Submitty/tree/master/RainbowGrades).
    We recommend you put this in a convenient top level directory,
    separate from the materials for a specific course.
 
@@ -37,13 +37,13 @@
    and
    [SAMPLE_customization.txt](../blob/master/RainbowGrades/SAMPLE_customization.txt)
    to that new directory (in the instructions below we'll assume you
-   called the directory ``grades_summary``).  Change the names to
-   ``Makefile`` & ``customization.txt``.
+   called the directory `grades_summary`).  Change the names to
+   `Makefile` & `customization.txt`.
 
 
 4. **Edit the Makefile**, to set the variables at the top of the file
-   (``USERNAME``, ``RAINBOW_GRADES_DIRECTORY``, ``HWSERVER``,
-   ``REPORTS_DIRECTORY``)
+   (`USERNAME`, `RAINBOW_GRADES_DIRECTORY`, `HWSERVER`,
+   `REPORTS_DIRECTORY`)
 
 
 5. **Download the per student grade summary text files from the server**  Run:
