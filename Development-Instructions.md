@@ -25,11 +25,11 @@ branch).
    vagrant up
    ```
    
-   NOTE: This will delete any assignments you've uploaded to your VM
+   _NOTE: This will delete any assignments you've uploaded to your VM
    installation.  And it will erase any files you have created/edited
    within your VM that are not part of the shared directory of the
    Submitty working repository.  It will also destroy the database,
-   and any grading configuration or grading work that has been done.
+   and any grading configuration or grading work that has been done._
  
 ---
 
