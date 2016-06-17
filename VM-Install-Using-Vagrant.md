@@ -75,10 +75,10 @@
      try to rebuild the whole VM from scratch (and may also cause
      problems with the networking configuration).
 
-     hello * NOTE: when resuming * work, you may see this warning several
+     NOTE: when resuming work, you may see this warning several
      times, `default: Warning: Remote connection
      disconnect. Retrying..  .` These warnings are not harmful and can
-     be ignored. *
+     be ignored.
 
 
 6. To completely delete the virtual machine (and start over from
@@ -107,7 +107,7 @@
 
      Edit the semester and course url variables to access other courses.
 
-   * _NOTE: You will probably be warned that this is a security risk.
+   * NOTE: You will probably be warned that this is a security risk.
 
      On Chrome it will say something like "Your connection is not
      private".  You can override this check by clicking on "Advanced"
@@ -116,7 +116,7 @@
      On Firefox, it will say something like "Your connection is
      untrusted".  You can override this check by clicking on "I
      understand the risks" and then "Add Exception" and "Confirm
-     Security Exception"._
+     Security Exception".
 
    * You can test the submission, autograding, and viewing of the
      grades details by uploading sample submissions from the Submitty
@@ -124,29 +124,16 @@
 
      https://github.com/Submitty/Submitty/tree/master/sample_files/sample_submissions
 
-   * The    
+   * Similarly, the TA grading website can be accessed with this URL:
 
-to the 
-
-
-   For the submission url, you need to specify a semester and course while for the grading url you just need to specify a course. To access the CSCI1100 course the two urls would be:
+     https://192.168.56.103/index.php?course=csci1100
 
 
-      * https://192.168.56.103/index.php?course=csci1100
+   * These URLS are configured:
 
-
-, the following urls can be used to access the system:
-
-      * https://192.168.56.101 (submission)  
-      * https://192.168.56.102 (svn)  
-      * https://192.168.56.103 (grading)
-
-
-
-
-
-
-
+     https://192.168.56.101 (submission)  
+     https://192.168.56.103 (ta grading)
+     https://192.168.56.102 (svn)  
 
 
 7. When the VM is "up", you can connect from your host computer to the
