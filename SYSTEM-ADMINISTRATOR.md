@@ -1,6 +1,6 @@
 To create a production server, follow the [Semi-Automated Installation
 Instructions]
-(https://github.com/Submitty/Submitty/wiki/Semi-automated-install)
+(Semi-automated-install)
 
 
 

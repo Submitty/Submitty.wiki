@@ -44,7 +44,7 @@ INSTRUCTIONS FOR THE SYS ADMIN OF A LIVE INSTALLATION_
 
    _FIXME: Duplicates info with 
    [Semi Automated Install]
-   (https://github.com/Submitty/Submitty/wiki/Semi-automated-install),
+   (Semi-automated-install),
    but more info here..._
  
    It is a good idea to enforce strong passwords and password aging

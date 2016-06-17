@@ -3,7 +3,7 @@ SIMILAR), ONCE WE HAVE REMOVE ALL OF THE OTHER FILES NAMED "SETUP"._
 
 
 1. [Install Ubuntu 14.04 server edition](
-   https://github.com/Submitty/Submitty/wiki/Ubuntu-14.04-Server-Edition)
+   Ubuntu-14.04-Server-Edition)
 
 
 2. After installing the operating system, clone the git repository:  
@@ -43,7 +43,7 @@ SIMILAR), ONCE WE HAVE REMOVE ALL OF THE OTHER FILES NAMED "SETUP"._
 
    _FIXME: Duplicate with info in 
    [System Customization Checklist]
-   (https://github.com/Submitty/Submitty/wiki/System-Customization-Checklist)
+   (System-Customization-Checklist)
 
 
 6. Populate **/var/local/hss/instructors/valid** with a list of valid

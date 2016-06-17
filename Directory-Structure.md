@@ -74,7 +74,7 @@
 
    For more details, please see: [Course Management: Assignment
    Configuration
-   Details](https://github.com/Submitty/Submitty/wiki/Assignment-Configuration)
+   Details](Assignment-Configuration)
 
 
 7. Edit the ```config/class.json``` file for your course.

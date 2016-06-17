@@ -12,7 +12,7 @@ In order to successfully complete the quick start, you will need either a Linux 
 * valgrind: ```$ sudo apt-get install valgrind```
 
 
-For manual setup, go to [the manual setup page](https://github.com/Submitty/Submitty/wiki/Manual-Setup).
+For manual setup, go to [the manual setup page](Manual-Setup).
 
 ###Setting up
 
@@ -36,7 +36,7 @@ For manual setup, go to [the manual setup page](https://github.com/Submitty/Subm
 15. When asked to add a symlink, just type _n_.
 16. Type _n_ to not enter the bash grader script
 
-Now you will have to configure apache to run your own local version of the homework server.  Go to the [Local Server Setup](https://github.com/Submitty/Submitty/wiki/Local-Server-Setup) to follow the steps to configuring apache.
+Now you will have to configure apache to run your own local version of the homework server.  Go to the [Local Server Setup](Local-Server-Setup) to follow the steps to configuring apache.
 
 Once you have set this up, you can access your course by appending `?course=<your course name>` to the end of the url, i.e. `http://hwserver.local/?course=csci1200`.
 

@@ -14,7 +14,7 @@ entry for gradeables: electronic submission, numeric, or checkboxes.
    the student submitter instructions:
 
    [STUDENT SUBMITTER]
-   (https://github.com/Submitty/Submitty/wiki/STUDENT-SUBMITTER)
+   (STUDENT-SUBMITTER)
 
 
 4. You can confirm that the files were received by checking this directory: 

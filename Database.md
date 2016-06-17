@@ -28,7 +28,7 @@ PostgreSQL Database.
 
 
 4. The [Course Creation]
-   (https://github.com/Submitty/Submitty/wiki/Course-Creation) page
+   (Course-Creation) page
    details how to create a new database for each course for each term
    and populate the database with the necessary tables and initial
    data.

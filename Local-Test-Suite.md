@@ -37,7 +37,7 @@ directories: `assignment_config`, `build`, `data`, and `validation`.
 
 The `assignment_config` directory should contain a C++ header file
 `config.h` (see [Assignment
-Configuration](https://github.com/Submitty/Submitty/wiki/Assignment-Configuration))
+Configuration](Assignment-Configuration))
 specifying the details of the assignment upon which testing will be
 performed.
 
