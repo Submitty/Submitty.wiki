@@ -3,14 +3,17 @@ PostgreSQL Database.
 
 
 1. Set up the postgresql server if you do not already have one you
-   plan to use
+   plan to use.
 
 
-2. Make sure that the postgresql user is in the shadow group
+2. Make sure that the postgresql user is in the shadow group to use
+   PAM authentication:
 
-   ``` adduser postgres shadow ```
+   ``` 
+   adduser postgres shadow 
+   ```
 
-   to use PAM authentication and then restart postgres
+   and then restart postgres
 
    ```
    service postgresql restart
@@ -28,9 +31,7 @@ PostgreSQL Database.
    ```
 
 
-4. The [Course Creation]
-   (Course-Creation) page
-   details how to create a new database for each course for each term
-   and populate the database with the necessary tables and initial
-   data.
+4. The [Course Creation] (Course-Creation) page details how to create
+   a new database for each course for each term and populate the
+   database with the necessary tables and initial data.
 

@@ -1,75 +1,91 @@
 ### Users and Groups
 
-1. Create users for the instructor and TAs for this course.
+1. Create users for the instructor and TAs for this course:
 
    _QUESTION: Do we need to add these new users to the list of valid
-   instructors in `/var/local/instructors/valid` ?_
+   instructors in `/var/local/instructors/valid` ?  Should we suggest
+   they repeat that step?_
 
 
-2. Create a new groups for this course.
+2. Create a new groups for this course:
+
+   _FIXME: add these instructions._
+
+   _FIXME: We need to revisit & discuss & decide what our policy for
+   course groups is...  Then explain that design here in the
+   documentation._
 
 
-3. Add the instructors and TAs into the course group.
+3. Add the instructors and TAs into the course group:
 
    ```
    adduser instructor course01
    adduser instructor course01_tas_www
    ```
 
+   _FIXME: might need to update this_
 
-4. Add the instructor (and head TA) to the course_builders group.
+4. Add special users `hwphp` and `hwcron` to the `course01_tas_www` group:
+
+   ```
+   adduser hwphp course01_tas_www
+   adduser hwcron course01_tas_www
+   ```
+
+4. Add the instructor (and head TA) to the course_builders group:
 
    ```
    adduser instructor course_builders
    ```
 
+   _FIXME: document what access is allowed to people in this group._
 
-5. Give limited sudo to instructors.  Update the sudoers file using
+
+5. Give limited sudo to instructors and head TAs.  Update the sudoers file using
    `visudo` and add an entry at the end:
 
    ```
    %course_builders	ALL=(ALL:ALL) /var/local/hss/bin/new.svnuser.pl,/var/local/hss/bin/rcsonly.pl,/usr/sbin/apache2ctl,/var/local/hss/bin/validate.svn.pl,/var/local/hss/bin/validate.rcs.pl
    ```
 
+   _FIXME: document what access/operations are allowed to these people.
 
-6. OPTIONAL: It is a good idea to create a dummy student account for
-   each instructor for testing purposes (such as doej-stu)
 
+6. OPTIONAL: It has been helpful to create a dummy student account for
+   each instructor for testing purposes (e.g. `doej-stu`).
+
+   _FIXME: fill in these instructions._
 
 
 ### Prepare the directory and initial files for each course
 
 
-1. First, locate the [create_course.sh script]
+1. Run the [create_course.sh script]
    (https://github.com/Submitty/Submitty/blob/master/bin/create_course.sh)
-   in the `bin` directory of the installation
-   (`/usr/local/hss/bin/create_course.sh` by default).  _NOTE:
-   This is a copy of the file in the git repository with several key
-   HSS system variables replaced during installation._
-
-
-2.  Now, as root/sudo, run this script to create a few courses.  For example:
+   to create each new course.  For example:
 
    ``` 
-   sudo ./create_course.sh f15 csci1200 smithj course_csci1200_tas_www 
+   sudo /usr/local/hss/bin/create_course.sh f15 csci1200 smithj course_csci1200_tas_www 
    ```
 
    This creates a course for the Fall 2015 semester, with course ID
    `csci1200`, head instructor `smithj` and TA group
-   `course_csci1200_tas_www`.  _Note: The TA group must contain
-   the head instructor, any other instructors or head TAs who will
-   help with configuration or builds of the homework, and the special
-   users `hwphp` and `hwcron`.  Also the instructor must be
-   part of the `course_builders` group._
+   `course_csci1200_tas_www`.  
 
-3.  You can confirm that a directory has been created and populated
-    with initial files in the data directory.  For this example (if
-    you chose the default data directory location) the directory files
-    will be here:
+   _Note: The TA group must contain the head instructor, any other
+   instructors or head TAs who will help with configuration or builds
+   of the homework, and the special users `hwphp` and `hwcron`.  Also
+   the instructor must be part of the `course_builders` group._
+
+
+2. You can confirm that a directory has been created and populated
+   with initial files in the data directory.  For this example (if you
+   chose the default data directory location) the directory files will
+   be here:
  
-    ``` 
-    /var/local/hss/courses/f15/csci1200/ 
-    ```  
+   ``` 
+   /var/local/hss/courses/f15/csci1200/ 
+   ```  
 
 
 ### Prepare the database for each course ###
@@ -189,7 +205,7 @@ The database for your course will be named `hss_csci1200_f15`
 
 9.  Populate the relationships_users table
 
-    FIXME: add sql commands...
+    _FIXME: add sql commands..._
 
     each non admin user has one line for each lab section they are assigned to.
 
