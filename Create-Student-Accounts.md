@@ -41,7 +41,7 @@ the homework submission site.
    sudo apache2ctl graceful
    ```
 
-   _See note above._
+   _See also note above._
 
 
 ### Add students to database (allows TA grading):

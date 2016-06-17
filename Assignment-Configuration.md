@@ -3,7 +3,7 @@
    directory/repository.  
 
    Because the assignment configuration may contain hidden input
-   examples, solution output, and/or solution code that that should
+   examples, solution output, and/or solution code that should
    not be publicly available to students, so this repository should be
    private or shared only with other instructors or teaching
    assistants.
