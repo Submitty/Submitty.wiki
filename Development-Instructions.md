@@ -52,6 +52,12 @@ branch).
 
        _FILL IN THESE INSTRUCTIONS_
 
+    4. Re-install Submitty
+
+       ```
+       /usr/local/hss/INSTALL_SUBMITTY.sh clean
+       ```
+
     3. Recreate the default courses:
 
        _FILL IN THESE INSTRUCTIONS_
@@ -69,7 +75,7 @@ branch).
   In either case, run:
 
   ```
-  /usr/local/hss/INSTALL_SUBMITTY.sh
+  /usr/local/hss/INSTALL_SUBMITTY.sh clean
   ```
 
   And also re-run the BUILD_coursename.sh script for any courses that
@@ -97,7 +103,8 @@ branch).
    _FIXME: This is doing more work (taking more time) than necessary
    right now.  The copying & rebuilding of the C++ grading library is
    repeated even though the files didn't change.  This needs an rsync
-   or CMake tweak._
+   and/or CMake tweaks.  Without "clean" the INSTALL_SUBMITTY.sh script
+   should only change what's new._
 
 ---
 
