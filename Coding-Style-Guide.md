@@ -37,7 +37,7 @@ For Python, please follow the guidelines laid out in [PEP-8](https://www.python.
 For Java, please follow the guidelines laid out in the [Oracle Style Guide](http://www.oracle.com/technetwork/java/javase/documentation/codeconvtoc-136057.html).
 
 ### C++
-To do this we've modified certain important aspects of the [Google Style Guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml). This is a living document and will likely change as new issues arise.
+To do this we've modified certain important aspects of the [Google Style Guide](https://google.github.io/styleguide/cppguide.html). This is a living document and will likely change as new issues arise.
 
 When contributing to the homework server keep the following guidelines in mind.
 
