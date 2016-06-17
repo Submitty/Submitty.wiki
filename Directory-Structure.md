@@ -1,16 +1,19 @@
 1. Login to the homework server.  _NOTE: If you are a developer/admin,
    you will need to switch user to the instructor user for that
-   specific course, e.g.: ```sudo su smithj```_
+   specific course, e.g.: `sudo su smithj`_
+
 
 2. Go to the top level directory for that course.  For example:
 
-   ``` cd /var/local/hss/courses/f15/csci1200/ ```
+   ``` 
+   cd /var/local/hss/courses/f15/csci1200/ 
+   ```
 
    _NOTE: If your course is cross-listed (e.g., 4000 level for
    undergraduates 6000 level for graduate students), you probably want
    to choose just one course number for the directory.  You can assign
-   students to different sections ("lab sections") to help organize
-   the rainbow grades chart._
+   students to different registration sections to help organize the
+   rainbow grades chart._
 
 
 3.  Here is an overview of the course directory structure:
@@ -61,40 +64,36 @@
    configurations from the repository that will help developers test
    the installation._
 
+   _FIXME: SOON THIS FILE WILL NOT BE MANUALLY EDITED._
 
-5. If desired, add and/or comment out assignments in the
+
+    If desired, add and/or comment out assignments in the
    ```BUILD_csci1200.sh``` script to customize your course.  Each
    ```build_homework``` line in this file corresponds to an assignment
    configuration.
 
-
-6. As needed, create or modify the configurations for each assignment.
-   We recommend that you store your assignment configurations in
-   either a shared or private repository as appropriate.
 
    For more details, please see: [Course Management: Assignment
    Configuration
    Details](Assignment-Configuration)
 
 
-7. Edit the ```config/class.json``` file for your course.
+5. Edit the ```config/class.json``` file for your course.
 
    First, you'll want to add yourself and other instructors/TAs to the
    ```dev_team``` list.
 
     ```"dev_team": [ "smithj", "jonesa", "brownt" ],```
 
+  _FIXME: SOON THIS FILE WILL NOT BE MANUALLY EDITED._
+
    Each time you add an assignment, you will add an entry for that
    assignment.  Be sure to use the same id as in your
    BUILD_csci1200.sh script.
 
-   For more details, please see: _FIXME: FILL IN PAGE OF DOCUMENTATION
-   ON CLASS CONFIGURATION_.
-
-  _FIXME:  We should automate the generation of this file..._
 
 
-8. Run the build_course script.  _NOTE: You will need to re-run this
+6. Run the build_course script.  _NOTE: You will need to re-run this
    script each time you add or modify an assignment._
 
    ```./BUILD_csci1200.sh ```
