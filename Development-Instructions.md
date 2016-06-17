@@ -38,7 +38,7 @@ branch).
 
    _NOTE: To avoid accidental use on the live server, these
    instructions will not be written in a script!  Instead, you can
-   copy paste them into your development VM.
+   copy paste them into your development VM._
 
     1. Delete the course data:
     
