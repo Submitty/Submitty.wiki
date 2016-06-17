@@ -101,10 +101,8 @@
    website.
 
    * From a web brower (Chrome, Firefox, IE, etc.) on your host
-     computer, go to:
-
+     computer, go to:  
      https://192.168.56.101/index.php?semester=f15&course=csci1100  
-
      Edit the semester and course url variables to access other courses.
 
    * NOTE: You will probably be warned that this is a security risk.
@@ -120,12 +118,10 @@
 
    * You can test the submission, autograding, and viewing of the
      grades details by uploading sample submissions from the Submitty
-     repository, located in this directory:
-
+     repository, located in this directory:  
      https://github.com/Submitty/Submitty/tree/master/sample_files/sample_submissions
 
-   * Similarly, the TA grading website can be accessed with this URL:
-
+   * Similarly, the TA grading website can be accessed with this URL:  
      https://192.168.56.103/index.php?course=csci1100
 
 
@@ -135,7 +131,7 @@
      https://192.168.56.102 (svn)  
 
 
-7. When the VM is "up", you can connect from your host computer to the
+8. When the VM is "up", you can connect from your host computer to the
    virtual machine via ssh.  Windows users will need to install SSH
    software (e.g., Cygwin or Putty).  From a terminal in the
    respository directory type:
@@ -145,8 +141,6 @@
    ```
 
    You will connect to the VM as user `vagrant` initially. 
-
-
 
 
 9.  The following additional users exist on the VM:
@@ -164,7 +158,9 @@
     | postgres | postgres |
 
 
-10.  The VM has the following three courses by default and they are all part of semester `f15`:
+10. The VM has the following three courses by default and they are all part of semester `f15`:
+
+    _FIXME:  This will change to "python course", "c++ course", "java course", etc._
 
     * csci1100
     * csci1200
