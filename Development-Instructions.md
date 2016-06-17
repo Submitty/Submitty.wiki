@@ -1,24 +1,19 @@
-We recommend that you all file edits within your checkout of the
-Submitty GIT repository.  The installation procedure copies files from
-the repository to the installation directories.
+We recommend that you do all file edits within your checkout of the
+Submitty GIT repository.  This is a shared directory between the host
+machine and the virtual machine, so you can use your favorite
+code/text editor on your local machine.
 
-You do not need to commit your changes locally or push them to github
-to test these changes.
-
-Depending on the type of change, you will need to do different levels
-of re-installation to test those changes. 
-
-
-
-Once installed, you can test your installation by uploading files from
-the [sample_submissions directory]
-(https://github.com/Submitty/Submitty/tree/master/sample_files/sample_submissions).
+The different stages of installation and build copy files from the
+repository to the installation directories.  Depending on the type of
+change, you will need to do different levels of re-installation to
+test those changes.  The instructions below apply to changes you have
+made within your local Submitty checkout (including pulling new code
+from GitHub or switching to another branch).
 
 
-
-* If you've changed any of the setup instructions
+1. If you've changed any of the setup instructions
    (CONFIGURE_SUBMITTY.sh, INSTALL_SUBMITTY.sh, install_system.sh,
-   etc.), you should do a full re-install to test those changes.  Exit
+   etc.), you must do a full re-install to test those changes.  Exit
    the VM, and from the Submitty git repository your host machine,
    run:
 
