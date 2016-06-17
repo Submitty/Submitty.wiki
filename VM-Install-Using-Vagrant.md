@@ -75,10 +75,10 @@
      try to rebuild the whole VM from scratch (and may also cause
      problems with the networking configuration).
 
-     _ NOTE: when resuming work, you may see this warning several
+     * NOTE: when resuming work, you may see this warning several
      times, `default: Warning: Remote connection
      disconnect. Retrying..  .` These warnings are not harmful and can
-     be ignored. _
+     be ignored. *
 
 
 6. To completely delete the virtual machine (and start over from
