@@ -7,8 +7,8 @@
 
 ### [DEVELOPER]  (https://github.com/Submitty/Submitty/wiki/DEVELOPER)
 - [VM Install using Vagrant] (https://github.com/Submitty/Submitty/wiki/VM-Install-Using-Vagrant)
-- [Coding Style Guide]  (https://github.com/Submitty/Submitty/wiki/Coding-Style-Guide)
 - [Development Instructions] (https://github.com/Submitty/Submitty/wiki/Development-Instructions)
+- [Coding Style Guide]  (https://github.com/Submitty/Submitty/wiki/Coding-Style-Guide)
 - [Local Test Suite (C++ code)]  (https://github.com/Submitty/Submitty/wiki/Local-Test-Suite)
 - [Travis CI (php code)]  (https://github.com/Submitty/Submitty/wiki/Travis-CI)
 

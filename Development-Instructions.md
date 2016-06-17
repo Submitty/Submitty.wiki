@@ -9,6 +9,13 @@ Depending on the type of change, you will need to do different levels
 of re-installation to test those changes. 
 
 
+
+Once installed, you can test your installation by uploading files from
+the [sample_submissions directory]
+(https://github.com/Submitty/Submitty/tree/master/sample_files/sample_submissions).
+
+
+
 * If you've changed any of the setup instructions
    (CONFIGURE_SUBMITTY.sh, INSTALL_SUBMITTY.sh, install_system.sh,
    etc.), you should do a full re-install to test those changes.  Exit
