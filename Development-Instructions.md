@@ -12,6 +12,7 @@ to changes you have made within your local Submitty checkout
 (including pulling new code from GitHub or switching to another
 branch).
 
+---
 
 *  If you've changed any of the setup instructions
    (CONFIGURE_SUBMITTY.sh, INSTALL_SUBMITTY.sh, install_system.sh,
@@ -30,6 +31,7 @@ branch).
    Submitty working repository.  It will also destroy the database,
    and any grading configuration or grading work that has been done.
  
+---
 
 *  If you've changed the script to create a new course, or the course
    database:
@@ -52,8 +54,9 @@ branch).
 
     3. Recreate the default courses:
 
-       _ FILL IN THESE INSTRUCTIONS _
+       _FILL IN THESE INSTRUCTIONS_
  
+---
 
 * If you've changed the C++ code for the testing and autograding
    library, you should re-install the grading code (which rebuilds the
@@ -79,6 +82,7 @@ branch).
    Or re-run all BUILD scripts
    _ FILL IN THESE INSTRUCTIONS _
 
+---
 
 * If you've changed any php files, re-install 
 
@@ -86,12 +90,16 @@ branch).
    /usr/local/hss/INSTALL_SUBMITTY.sh
    ```
 
+---
+
 * If you've changed a homework configuration that is not from the
   respository, just rebuild the course that uses that homework:
 
    ```
    /var/local/hss/courses/f15/csci1200/BUILD_csci1200.sh
    ```
+
+---
 
 Also, instructions to regrade previously submitted homeworks
 
