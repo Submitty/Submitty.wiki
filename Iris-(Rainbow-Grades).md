@@ -42,7 +42,7 @@
    (`USERNAME`, `RAINBOW_GRADES_DIRECTORY`, `HWSERVER`, `REPORTS_DIRECTORY`)
 
 
-5. **Download the per student grade summary text files from the server**  
+5. **Download the per student grade summary text files from the server**     
    Run:
 
    ```
@@ -112,7 +112,8 @@
       ```
 
 
-8. **Generate the reports**.  Run
+8. **Generate the reports**.   
+   Run:
 
    ```
    make
@@ -141,7 +142,7 @@
    Examine these files.  Change `customization.txt` & re-run `make` as needed.
 
 
-9. **Upload the files to the server**.  
+9. **Upload the files to the server**.    
    Run:
 
    ```
