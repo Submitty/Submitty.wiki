@@ -3,15 +3,17 @@ Submitty GIT repository.  This is a shared directory between the host
 machine and the virtual machine, so you can use your favorite
 code/text editor on your local machine.
 
-The different stages of installation and build copy files from the
-repository to the installation directories.  Depending on the type of
-change, you will need to do different levels of re-installation to
-test those changes.  The instructions below apply to changes you have
-made within your local Submitty checkout (including pulling new code
-from GitHub or switching to another branch).
+The different stages of the installation and build process copy files
+from the repository to the installation directories, substitute
+variables, compile libraries, and change permissions.  Depending on
+the type of change, you will need to do different levels of
+re-installation to test those changes.  The instructions below apply
+to changes you have made within your local Submitty checkout
+(including pulling new code from GitHub or switching to another
+branch).
 
 
-1. If you've changed any of the setup instructions
+*  If you've changed any of the setup instructions
    (CONFIGURE_SUBMITTY.sh, INSTALL_SUBMITTY.sh, install_system.sh,
    etc.), you must do a full re-install to test those changes.  Exit
    the VM, and from the Submitty git repository your host machine,
@@ -29,20 +31,29 @@ from GitHub or switching to another branch).
    and any grading configuration or grading work that has been done.
  
 
-* If you've changed the create course scripts...
+*  If you've changed the script to create a new course, or the course
+   database:
 
-  delete all courses
+   _FIXME: This procedure does not exist.  But this is a draft._
 
-  _ FILL IN THESE INSTRUCTIONS _
+   _NOTE: To avoid accidental use on the live server, these
+   instructions will not be written in a script!  Instead, you can
+   copy paste them into your development VM.
 
-  clear out the databases
+    1. Delete the course data:
+    
+       ```
+       rm -rf /var/local/hss/courses
+       ```
 
-  _ FILL IN THESE INSTRUCTIONS _
+    2. Delete the course database:
 
-  create all courses
+       _ FILL IN THESE INSTRUCTIONS _
 
-  _ FILL IN THESE INSTRUCTIONS _
+    3. Recreate the default courses:
 
+       _ FILL IN THESE INSTRUCTIONS _
+ 
 
 * If you've changed the C++ code for the testing and autograding
    library, you should re-install the grading code (which rebuilds the
