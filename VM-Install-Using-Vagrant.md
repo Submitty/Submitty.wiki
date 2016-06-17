@@ -129,12 +129,9 @@
      https://192.168.56.103/index.php?course=csci1100
 
 
-   * These URLS are configured:
-
+   * These URLS are configured:  
      https://192.168.56.101 (submission)  
-
-     https://192.168.56.103 (ta grading)
-
+     https://192.168.56.103 (ta grading)  
      https://192.168.56.102 (svn)  
 
 
