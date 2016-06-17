@@ -48,7 +48,7 @@ branch).
 
     2. Delete the course database:
 
-       _ FILL IN THESE INSTRUCTIONS _
+       _FILL IN THESE INSTRUCTIONS_
 
     3. Recreate the default courses:
 
