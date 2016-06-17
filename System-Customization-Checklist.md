@@ -14,8 +14,8 @@ INSTRUCTIONS FOR THE SYS ADMIN OF A LIVE INSTALLATION_
    
    Since the format of this data may vary between universities, this
    command allows customization of what columns from the spreadsheet
-   represent students' `first name (W)`, `last name (X)`, `campus
-   e-mail (Y)`, and `lab Section ID (Z)`.
+   represent students first name (W), last name (X), campus e-mail
+   (Y), and registration Section ID (Z).
 
    For example: If the students' first name is column 13, last name
    is column 12, e-mail is column 15, and section ID is column 7, then
