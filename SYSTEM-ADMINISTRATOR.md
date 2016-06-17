@@ -1,6 +1,9 @@
-To create a production server, you'll need a machine with Ubuntu 14.04
-server edition, an SSL certificate, a Postres database, and SVN server
-(if needed).  The details for each step are listed in the listed on
+To create a production server, you'll need a machine with 
+[Ubuntu 14.04 server edition] (Ubuntu-14.04-Server-Edition), 
+an SSL certificate, 
+a [Postres database](Database), and 
+[SVN server](SVN-Setup) (if needed).  
+The details for each step are listed in the listed on
 the sidebar.
 
 After the machine is prepared, you'll then need to follow the [ course
