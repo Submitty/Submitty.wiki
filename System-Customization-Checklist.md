@@ -2,6 +2,31 @@ _NOTE: THIS FILE IS INTENDED TO BE SUGGESTIONS OR OPTIONAL
 INSTRUCTIONS FOR THE SYS ADMIN OF A LIVE INSTALLATION_
 
 
+### Customize upload students script 
+
+   The system admin or instructor can upload student data from either
+   an XLSX or CSV spreadsheet of their student classlist (obtained
+   from the university registrar).
+
+   ```
+   sudo ./bin/setcsvfields W X Y Z
+   ```
+   
+   Since the format of this data may vary between universities, this
+   command allows customization of what columns from the spreadsheet
+   represent students' `first name (W)`, `last name (X)`, `campus
+   e-mail (Y)`, and `lab Section ID (Z)`.
+
+   For example: If the students' first name is column 13, last name
+   is column 12, e-mail is column 15, and section ID is column 7, then
+   the command is:
+
+   ```
+   sudo ./bin/setcsvfields 13 12 15 7
+   ```
+
+
+
 ### Schedule backups of production server data
 
    Specifically, the configuration, submission, and results data for all courses:
