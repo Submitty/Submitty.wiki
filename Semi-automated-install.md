@@ -88,19 +88,19 @@ _QUESTION:  Is the stuff below deprecated?  Should it be cut?_
    used in account creation and apache configuration updates~~
 
 
-10. Edit /root/bin/top.txt and /root/bin/bottom.txt to make sure they
+~~10. Edit /root/bin/top.txt and /root/bin/bottom.txt to make sure they
     are pointed at the right path, using the right SSL keys, and have
     any customizations you need.  (edit SSLCertificateFile,
     SSLCertificateKeyFile, and comment out SSLCertificatChainFile in
-    bottom.txt if you are using a snakeoil certificate)
+    bottom.txt if you are using a snakeoil certificate)~~
 
 
-11. Edit /root/bin/gen.middle to make sure $dir is set correctly, the
+~~11. Edit /root/bin/gen.middle to make sure $dir is set correctly, the
     AuthName reflects what you use, and that the "require group" line
-    has the right group name for your course.
+    has the right group name for your course.~~
 
 
-12. From checked out GIT repository:  
+~~12. From checked out GIT repository:  
   
     ```cp Docs/sample_apache_config /etc/apache2/sites-available/submit-ssl.conf```  
 
@@ -113,11 +113,10 @@ _QUESTION:  Is the stuff below deprecated?  Should it be cut?_
     ```a2ensite submit-ssl```  
     ```a2ensite hwgrading```  
 
-    to enable the configurations.
+    to enable the configurations.~~
 
 
-13. Test apache config with:  `apache2ctl -t`
+~~13. Test apache config with:  `apache2ctl -t`~~
 
 ~~14. If everything looks ok, restart apache with:  `service apache2 restart`~~
 
-~~
