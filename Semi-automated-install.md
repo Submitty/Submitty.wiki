@@ -100,7 +100,7 @@ _QUESTION:  Is the stuff below deprecated?  Should it be cut?_
     has the right group name for your course.~~
 
 
-~~12. From checked out GIT repository:  
+~~12. From checked out GIT repository:  ~~
   
     ```cp Docs/sample_apache_config /etc/apache2/sites-available/submit-ssl.conf```  
 
@@ -113,7 +113,7 @@ _QUESTION:  Is the stuff below deprecated?  Should it be cut?_
     ```a2ensite submit-ssl```  
     ```a2ensite hwgrading```  
 
-    to enable the configurations.~~
+    to enable the configurations.
 
 
 ~~13. Test apache config with:  `apache2ctl -t`~~
