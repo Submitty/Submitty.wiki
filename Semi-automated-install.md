@@ -85,7 +85,7 @@ _QUESTION:  Is the stuff below deprecated?  Should it be cut?_
 ~~9. Customize paths in Docs/sample_bin/admin_scripts_setup if you are
    not using the defaults and then run
    ```Docs/sample_bin/admin_scripts_setup``` to install the scripts
-   used in account creation and apache configuration updates
+   used in account creation and apache configuration updates~~
 
 
 10. Edit /root/bin/top.txt and /root/bin/bottom.txt to make sure they
