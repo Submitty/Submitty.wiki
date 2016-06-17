@@ -47,12 +47,12 @@ INSTRUCTIONS FOR THE SYS ADMIN OF A LIVE INSTALLATION._
 ### Capture cron error messages
 
    The ``` hwcron ``` user runs the [bin/grade_students.sh]
-   (https://github.com/Submitty/Submitty/blob/master/bin/grade_students.sh)
+   (../blob/master/bin/grade_students.sh)
    script.  STDERR output from this script should be logged or emailed
    to ensure that system errors can be reported and addressed.
 
    See cron job details in [ INSTALL_SUBMITTY_template.sh ]
-   (https://github.com/Submitty/Submitty/blob/master/bin/INSTALL_template.sh).
+   (../blob/master/bin/INSTALL_template.sh).
 
 
 ### Configure log rotation 

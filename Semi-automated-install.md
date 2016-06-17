@@ -22,7 +22,7 @@ SIMILAR), ONCE WE HAVE REMOVED ALL OF THE MANY OUTDATED FILES NAMED
    ```
 
    _FIXME: [CONFIGURE_SUBMITTY.sh]
-   (https://github.com/Submitty/Submitty/blob/master/CONFIGURE_SUBMITTY.sh)
+   (../blob/master/CONFIGURE_SUBMITTY.sh)
    asks questions (database host, user, password, etc) in
    here... right?  Add some explanation?_
 

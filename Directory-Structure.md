@@ -56,7 +56,7 @@
    
 
 4. In that directory, you'll find a copy of the [build_course.sh
-   script](https://github.com/Submitty/Submitty/blob/master/bin/build_course.sh),
+   script](../blob/master/bin/build_course.sh),
    named ```BUILD_csci1200.sh``` containing customizations for your
    course.
 

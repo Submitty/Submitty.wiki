@@ -61,7 +61,7 @@
 
 
 1. Run the [create_course.sh script]
-   (https://github.com/Submitty/Submitty/blob/master/bin/create_course.sh)
+   (../blob/master/bin/create_course.sh)
    to create each new course.  For example:
 
    ``` 
@@ -136,7 +136,7 @@ The database for your course will be named `hss_csci1200_f15`
    `csdb3.cs.rpi.edu`)
 
    [sql file with database schema] 
-   (https://github.com/Submitty/Submitty/blob/master/TAGradingServer/data/tables.sql) 
+   (../blob/master/TAGradingServer/data/tables.sql) 
 
    (in /usr/local/hss/GIT_CHECKOUT_HWserver/TAGradingServer/data by default)  
 
@@ -145,7 +145,7 @@ The database for your course will be named `hss_csci1200_f15`
    ```
 
    [sql file with database inserts]
-   (https://github.com/Submitty/Submitty/blob/master/TAGradingServer/data/inserts.sql)
+   (../blob/master/TAGradingServer/data/inserts.sql)
    
    (in /usr/local/hss/GIT_CHECKOUT_HWserver/TAGradingServer/data by
    default)

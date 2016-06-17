@@ -7,7 +7,7 @@ following technologies to be installed:
 * phpunit (with phpunit_selenium extension)
 * Postgres >= 9.3
 * Selenium 2+ (this can be downloaded via
-  [./tests/setup/local.sh](https://github.com/Submitty/Submitty/blob/master/tests/setup/local.sh)
+  [./tests/setup/local.sh](../blob/master/tests/setup/local.sh)
 
 By default, we ``` http://localhost/ ``` as a base url for testing the
 server, but you can specify a different base url by specifying
@@ -19,9 +19,9 @@ phpunit --configuration tests/phpunit.xml ```
 For the database, you need to create the database ``` test_hwgrading ```
 and populate it with the following three .sql files:
 
-* [tables.sql](https://github.com/Submitty/Submitty/blob/master/TAGradingServer/data/tables.sql)
-* [inserts.sql](https://github.com/Submitty/Submitty/blob/master/TAGradingServer/data/inserts.sql)
-* [travis.sql](https://github.com/Submitty/Submitty/blob/master/tests/setup/travis.sql)
+* [tables.sql](../blob/master/TAGradingServer/data/tables.sql)
+* [inserts.sql](../blob/master/TAGradingServer/data/inserts.sql)
+* [travis.sql](../blob/master/tests/setup/travis.sql)
 
 To then run the tests:
 
