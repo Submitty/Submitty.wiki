@@ -84,7 +84,7 @@ branch).
   _FILL IN THESE INSTRUCTIONS_
 
   And see also [ Batch Regrade Homeworks ]
-  (https://github.com/Submitty/Submitty/wiki/Batch-Regrade-Homework)
+  (Batch-Regrade-Homework)
 
 ---
 
@@ -110,7 +110,7 @@ branch).
    ```
    
   See also [ Batch Regrade Homeworks ]
-  (https://github.com/Submitty/Submitty/wiki/Batch-Regrade-Homework)
+  (Batch-Regrade-Homework)
 
 ---
 

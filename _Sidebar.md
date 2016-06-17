@@ -5,34 +5,34 @@
 ### [HOME] (https://github.com/Submitty/Submitty/wiki/HOME)
 
 
-### [DEVELOPER]  (https://github.com/Submitty/Submitty/wiki/DEVELOPER)
-- [VM Install using Vagrant] (https://github.com/Submitty/Submitty/wiki/VM-Install-Using-Vagrant)
-- [Development Instructions] (https://github.com/Submitty/Submitty/wiki/Development-Instructions)
-- [Coding Style Guide]  (https://github.com/Submitty/Submitty/wiki/Coding-Style-Guide)
-- [Local Test Suite (C++ code)]  (https://github.com/Submitty/Submitty/wiki/Local-Test-Suite)
-- [Travis CI (php code)]  (https://github.com/Submitty/Submitty/wiki/Travis-CI)
+### [DEVELOPER]  (DEVELOPER)
+- [VM Install using Vagrant] (VM-Install-Using-Vagrant)
+- [Development Instructions] (Development-Instructions)
+- [Coding Style Guide]  (Coding-Style-Guide)
+- [Local Test Suite (C++ code)]  (Local-Test-Suite)
+- [Travis CI (php code)]  (Travis-CI)
 
 
-### [SYSTEM ADMINISTRATOR] (https://github.com/Submitty/Submitty/wiki/SYSTEM-ADMINISTRATOR)
-- [Ubuntu 14.04 Server Edition]  (https://github.com/Submitty/Submitty/wiki/Ubuntu-14.04-Server-Edition)
-- [Semi-Automated Install]  (https://github.com/Submitty/Submitty/wiki/Semi-automated-install)
-- [Database]  (https://github.com/Submitty/Submitty/wiki/Database)
-- [SVN Setup]  (https://github.com/Submitty/Submitty/wiki/SVN-Setup)
-- [Course Creation]  (https://github.com/Submitty/Submitty/wiki/Course-Creation)
-- [System Customization Checklist]  (https://github.com/Submitty/Submitty/wiki/System-Customization-Checklist)
+### [SYSTEM ADMINISTRATOR] (SYSTEM-ADMINISTRATOR)
+- [Ubuntu 14.04 Server Edition]  (Ubuntu-14.04-Server-Edition)
+- [Semi-Automated Install]  (Semi-automated-install)
+- [Database]  (Database)
+- [SVN Setup]  (SVN-Setup)
+- [Course Creation]  (Course-Creation)
+- [System Customization Checklist]  (System-Customization-Checklist)
 
 
-### [INSTRUCTOR] (https://github.com/Submitty/Submitty/wiki/INSTRUCTOR)
-- [Create Student Accounts](https://github.com/Submitty/Submitty/wiki/Create-Student-Accounts)
-- [Course Configuration](https://github.com/Submitty/Submitty/wiki/Course-Configuration)
-- [Directory Structure](https://github.com/Submitty/Submitty/wiki/Directory-Structure)
-- [Assignment Configuration](https://github.com/Submitty/Submitty/wiki/Assignment-Configuration)
-- [Create or Edit a Gradeable](https://github.com/Submitty/Submitty/wiki/Create-or-Edit-a-Gradeable)
-- [Batch Regrade Homework](https://github.com/Submitty/Submitty/wiki/Batch-Regrade-Homework)
-- [Iris (Rainbow Grades)] (https://github.com/Submitty/Submitty/wiki/Iris-(Rainbow-Grades))
+### [INSTRUCTOR] (INSTRUCTOR)
+- [Create Student Accounts](Create-Student-Accounts)
+- [Course Configuration](Course-Configuration)
+- [Directory Structure](Directory-Structure)
+- [Assignment Configuration](Assignment-Configuration)
+- [Create or Edit a Gradeable](Create-or-Edit-a-Gradeable)
+- [Batch Regrade Homework](Batch-Regrade-Homework)
+- [Iris (Rainbow Grades)] (Iris-(Rainbow-Grades))
 
 
-### [STUDENT SUBMITTER] (https://github.com/Submitty/Submitty/wiki/STUDENT-SUBMITTER)
+### [STUDENT SUBMITTER] (STUDENT-SUBMITTER)
 
 
-### [TA or GRADER] (https://github.com/Submitty/Submitty/wiki/TA-or-GRADER)
+### [TA or GRADER] (TA-or-GRADER)
