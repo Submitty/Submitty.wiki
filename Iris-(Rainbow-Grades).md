@@ -1,5 +1,6 @@
 ![](http://submitty.org/images/iris.png)
 
+
 1. **Export the grades from the TA grading system / database**    
 
    Go to the TA grading website.  From the top menu, select "Grading
@@ -9,7 +10,9 @@
 
    Those ascii text files are saved here:   
 
-   ``/var/local/hss/courses/<semester>/<course>/reports/all_grades/<username>_summary.txt``
+   ```
+   /var/local/hss/courses/<semester>/<course>/reports/all_grades/<username>_summary.txt
+   ```
 
 
 2. **Obtain the Rainbow Grades Chart Software**
@@ -30,9 +33,9 @@
    then you can backup the configuration files)
 
    Copy the
-   [SAMPLE_Makefile](https://github.com/Submitty/Submitty/blob/master/RainbowGrades/SAMPLE_Makefile)
+   [SAMPLE_Makefile](../blob/master/RainbowGrades/SAMPLE_Makefile)
    and
-   [SAMPLE_customization.txt](https://github.com/Submitty/Submitty/blob/master/RainbowGrades/SAMPLE_customization.txt)
+   [SAMPLE_customization.txt](../blob/master/RainbowGrades/SAMPLE_customization.txt)
    to that new directory (in the instructions below we'll assume you
    called the directory ``grades_summary``).  Change the names to
    ``Makefile`` & ``customization.txt``.

@@ -28,7 +28,7 @@ portion of the course directory structure to be regraded.
 
 4. Note that if the number of submissions matching the specified
    pattern is greater than 50, the script will require interactive
-   confirmation before queueing those homework submissions for
+   confirmation [y/n] before queueing those homework submissions for
    reprocessing.
 
 5. You may also want to use the [grading_done.sh script]
