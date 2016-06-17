@@ -1,3 +1,6 @@
+_FIXME: Maybe can be shortened a bit?  Remove references to
+development-only machine?_
+
 The Submitty Homework Submission Server is currently supported only on
 Ubuntu 14.04 64-bit Server.  We are working towards support for Ubuntu
 16.04.
@@ -59,7 +62,7 @@ same files).
 
 ### Updates
 
-I suggest selecting "Install security updates automatically" to keep
+We suggest selecting "Install security updates automatically" to keep
 the server as secure as possible.  If you have a lot of systems,
 Landscape will let you administer a lot of machines through a central
 interface for a fee.

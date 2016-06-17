@@ -1,9 +1,10 @@
-_NOTE: WE WILL RENAME THIS FILE TO "MANUAL SETUP OF LIVE SERVER" (OR
-SIMILAR), ONCE WE HAVE REMOVE ALL OF THE OTHER FILES NAMED "SETUP"._
+_FIXME: WE WILL RENAME THIS FILE TO "MANUAL SETUP OF LIVE SERVER" (OR
+SIMILAR), ONCE WE HAVE REMOVED ALL OF THE MANY OUTDATED FILES NAMED
+"SETUP"._
 
 
-1. [Install Ubuntu 14.04 server edition](
-   Ubuntu-14.04-Server-Edition)
+1. [Install Ubuntu 14.04 server edition]
+   (Ubuntu-14.04-Server-Edition)
 
 
 2. After installing the operating system, clone the git repository:  
@@ -16,21 +17,21 @@ SIMILAR), ONCE WE HAVE REMOVE ALL OF THE OTHER FILES NAMED "SETUP"._
 3. Run the automated portion of the install  
 
    ```
-   cd /usr/local/hss/GIT_CHECKOUT_HWserver`  
+   cd /usr/local/hss/GIT_CHECKOUT_HWserver  
    ./.setup/install_system.sh`
    ```
 
    _FIXME: [CONFIGURE_SUBMITTY.sh]
    (https://github.com/Submitty/Submitty/blob/master/CONFIGURE_SUBMITTY.sh)
    asks questions (database host, user, password, etc) in
-   here... right?_
+   here... right?  Add some explanation?_
 
 
 4. Install your ssl certificates and update the apache configs in
    /etc/apache2/sites-available/ to use them
 
    _FIXME: Where do we describe the requirements for SSL certificates?
-   (# of certificates, & reason for requiring)_
+   (# of certificates, & reason for requiring, etc.)_
 
 
 5. Edit **/etc/pam.d/common-password** to set your password
@@ -44,6 +45,7 @@ SIMILAR), ONCE WE HAVE REMOVE ALL OF THE OTHER FILES NAMED "SETUP"._
    _FIXME: Duplicate with info in 
    [System Customization Checklist]
    (System-Customization-Checklist)
+   More details are in other location...?
 
 
 6. Populate **/var/local/hss/instructors/valid** with a list of valid
@@ -65,6 +67,8 @@ SIMILAR), ONCE WE HAVE REMOVE ALL OF THE OTHER FILES NAMED "SETUP"._
    ssh-keygen -t rsa -b 4096 
    ssh-copy-id hwcron@`_svnhost_    
    ```
+   
+   _FIXME MAYBE?  That last line looks fishy, is that a formatting typo?_
 
 
 8. Add postgres to the shadow group on your database machine so that

@@ -8,21 +8,22 @@ PostgreSQL Database.
 
 2. Make sure that the postgresql user is in the shadow group
 
-  ``` adduser postgres shadow ```
+   ``` adduser postgres shadow ```
 
    to use PAM authentication and then restart postgres
 
    ```
    service postgresql restart
+   ```
 
 
-3. Edit the postgres configuration in ``` /etc/postgresql/9.3/main/pg_hba.conf ```.
+3. Edit the postgres configuration in `/etc/postgresql/9.3/main/pg_hba.conf`.
 
    Under "Put your actual configuration here" to allow connections
    from the local network:
 
    ```
-   hostssl		all	all	192.168.56.0/24	pam
+   hostssl	all	all	192.168.56.0/24	pam
    host		all	all	192.168.56.0/24	pam
    ```
 
