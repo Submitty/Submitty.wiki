@@ -1,5 +1,5 @@
 _NOTE: THIS FILE IS INTENDED TO BE SUGGESTIONS OR OPTIONAL
-INSTRUCTIONS FOR THE SYS ADMIN OF A LIVE INSTALLATION_
+INSTRUCTIONS FOR THE SYS ADMIN OF A LIVE INSTALLATION._
 
 
 ### Customize upload students script 
@@ -41,6 +41,8 @@ INSTRUCTIONS FOR THE SYS ADMIN OF A LIVE INSTALLATION_
    /var/lib/svn/
    ```
 
+   _FIXME: add notes about exclusions?  or other things to backup?_
+
 
 ### Capture cron error messages
 
@@ -50,7 +52,7 @@ INSTRUCTIONS FOR THE SYS ADMIN OF A LIVE INSTALLATION_
    to ensure that system errors can be reported and addressed.
 
    See cron job details in [ INSTALL_SUBMITTY_template.sh ]
-   (https://github.com/Submitty/Submitty/blob/master/bin/INSTALL_template.sh)
+   (https://github.com/Submitty/Submitty/blob/master/bin/INSTALL_template.sh).
 
 
 ### Configure log rotation 
@@ -113,6 +115,9 @@ INSTRUCTIONS FOR THE SYS ADMIN OF A LIVE INSTALLATION_
 
 ### Secure SSH
 
+    _QUESTION: DOES THIS MATERIAL BELONG HERE?, OR IN SEMI-AUTOMATED
+    INSTALL?, OR IS IT DEPRECATED?_
+
    Edit /etc/ssh/sshd_config to use only stronger encryption sets
 
    ```
@@ -148,6 +153,9 @@ INSTRUCTIONS FOR THE SYS ADMIN OF A LIVE INSTALLATION_
 
 ### Clean up Apache configs
 
+    _QUESTION: DOES THIS MATERIAL BELONG HERE?, OR IN SEMI-AUTOMATED
+    INSTALL?, OR IS IT DEPRECATED?_
+
    You may wish to first disable or remove the default configurations
    to prevent unintended access to the web server (don’t do this if
    the default site is already in use)
@@ -177,6 +185,9 @@ INSTRUCTIONS FOR THE SYS ADMIN OF A LIVE INSTALLATION_
 
 ### Set Apache to use PAM (Pluggable Authentication Module) for authentication
 
+    _QUESTION: DOES THIS MATERIAL BELONG HERE?, OR IN SEMI-AUTOMATED
+    INSTALL?, OR IS IT DEPRECATED?_
+
    Create/edit ``` /etc/pam.d/httpd ``` with something along the lines of
 
    ```
@@ -187,6 +198,9 @@ INSTRUCTIONS FOR THE SYS ADMIN OF A LIVE INSTALLATION_
 
 
 ### Edit PHP Settings
+
+    _QUESTION: DOES THIS MATERIAL BELONG HERE?, OR IN SEMI-AUTOMATED
+    INSTALL?, OR IS IT DEPRECATED?_
 
    Edit these files:
 
