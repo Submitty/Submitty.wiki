@@ -119,6 +119,6 @@ _QUESTION:  Is the stuff below deprecated?  Should it be cut?_
 
 13. Test apache config with:  `apache2ctl -t`
 
-14. If everything looks ok, restart apache with:  `service apache2 restart`
+~~14. If everything looks ok, restart apache with:  `service apache2 restart`~~
 
 ~~
