@@ -59,49 +59,60 @@ branch).
 ---
 
 * If you've changed the C++ code for the testing and autograding
-   library, you should re-install the grading code (which rebuilds the
-   grading library).  
+  library, you must re-install the grading code (which rebuilds the
+  grading library).  
 
-   Similarly if you've added or changed any of the sample provided
-   assignments within the Submitty repository, they need to be copied
-   from the repository to the installation location.
+  Similarly if you've added or changed any of the sample provided
+  assignments within the Submitty repository, they need to be copied
+  from the repository to the installation location.
 
-   In either case, run:
+  In either case, run:
 
-   ```
-   /usr/local/hss/INSTALL_SUBMITTY.sh
-   ```
+  ```
+  /usr/local/hss/INSTALL_SUBMITTY.sh
+  ```
 
-   And also re-run the BUILD_coursename.sh script for any courses that
-   you're using for testing.
+  And also re-run the BUILD_coursename.sh script for any courses that
+  you're using for testing:
 
-   ```
-   /var/local/hss/courses/f15/csci1200/BUILD_csci1200.sh
-   ```
+  ```
+  /var/local/hss/courses/f15/csci1200/BUILD_csci1200.sh
+  ```
 
-   Or re-run all BUILD scripts
-   _ FILL IN THESE INSTRUCTIONS _
+  Or re-run the BUILD script for all courses:
+
+  _FILL IN THESE INSTRUCTIONS_
+
+  And see also [ Batch Regrade Homeworks ]
+  (https://github.com/Submitty/Submitty/wiki/Batch-Regrade-Homework)
 
 ---
 
-* If you've changed any php files, re-install 
+* If you've changed any php/website files, re-install:
 
    ```
    /usr/local/hss/INSTALL_SUBMITTY.sh
    ```
+   
+   _FIXME: This is doing more work (taking more time) than necessary
+   right now.  The copying & rebuilding of the C++ grading library is
+   repeated even though the files didn't change.  This needs an rsync
+   or CMake tweak._
 
 ---
 
 * If you've changed a homework configuration that is not from the
-  respository, just rebuild the course that uses that homework:
+  Submitty respository sample assignments, just rebuild the course
+  that uses that homework:
 
    ```
    /var/local/hss/courses/f15/csci1200/BUILD_csci1200.sh
    ```
+   
+  See also [ Batch Regrade Homeworks ]
+  (https://github.com/Submitty/Submitty/wiki/Batch-Regrade-Homework)
 
 ---
 
-Also, instructions to regrade previously submitted homeworks
+See also [ Local Test Suite ](Local-Test-Suite)
 
-Batch Regrade Homeworks
-(https://github.com/Submitty/Submitty/wiki/Batch-Regrade-Homework)
