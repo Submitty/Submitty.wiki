@@ -10,15 +10,21 @@ portion of the course directory structure to be regraded.
 
 1. For example, to regrade student smithj's 5th submission for hw02, run this command:
 
-   ```/usr/local/hss/bin/regrade.sh /var/local/hss/courses/f15/csci1200/submissions/hw02/smithj/5 ```
+   ```
+   /usr/local/hss/bin/regrade.sh /var/local/hss/courses/f15/csci1200/submissions/hw02/smithj/5
+   ```
 
 2. Instead to regrade every version of student smithj's hw02, run this command:
 
-   ```/usr/local/hss/bin/regrade.sh /var/local/hss/courses/f15/csci1200/submissions/hw02/smithj ```
+   ```
+   /usr/local/hss/bin/regrade.sh /var/local/hss/courses/f15/csci1200/submissions/hw02/smithj 
+   ```
 
 3. And to regrade all students submissions of hw02, run this command:
 
-   ```/usr/local/hss/bin/regrade.sh /var/local/hss/courses/f15/csci1200/submissions/hw02 ```
+   ```
+   /usr/local/hss/bin/regrade.sh /var/local/hss/courses/f15/csci1200/submissions/hw02 
+   ```
 
 4. Note that if the number of submissions matching the specified
    pattern is greater than 50, the script will require interactive
@@ -30,4 +36,6 @@ portion of the course directory structure to be regraded.
    to keep track of the progress in reprocessing a large set of
    submissions.
 
-   ```/usr/local/hss/bin/grading_done.sh ```
+   ```
+   /usr/local/hss/bin/grading_done.sh 
+   ```

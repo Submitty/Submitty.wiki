@@ -11,42 +11,45 @@ entry for gradeables: electronic submission, numeric, or checkboxes.
 
 
 3. To manually test your course and assignment configurations, follow
-   the student submitter instructions:
-
-   [STUDENT SUBMITTER]
-   (STUDENT-SUBMITTER)
+   the [ student submitter instructions ] (STUDENT-SUBMITTER)
 
 
 4. You can confirm that the files were received by checking this directory: 
 
-   ```/var/local/hss/courses/f15/csci1200/submissions/ASSIGNMENT_ID/USER_ID/VERSION ``` 
+   ```
+   /var/local/hss/courses/f15/csci1200/submissions/ASSIGNMENT_ID/USER_ID/VERSION
+   ``` 
 
    For direct file upload submissions (single file or .zip) this
    directory will contain all submitted files and any directory
    structure contained in the zip file.  In addition to the submitted
    files, in that directory you will also find a
-   ```.submit.timestamp``` file.  This is the time of submission, not
+   `.submit.timestamp` file.  This is the time of submission, not
    the time that automated grading started/finished.
 
    For submission via SVN, this directory will only contain the
-   ```.submit.timestamp``` file.  This timestamp will be used to
-   retrieve the state of the repo at the time of submission.  
+   `.submit.timestamp` file.  This timestamp will be used to retrieve
+   the state of the repo at the time of submission.
 
 
 4. For SVN submissions, you may also inspect an archive of the
    files/directory structure SVN repo at submission time in this
    directory:
 
-   ```/var/local/hss/courses/f15/csci1200/checkout/ASSIGNMENT_ID/USER_ID/VERSION ```    
+   ```
+   /var/local/hss/courses/f15/csci1200/checkout/ASSIGNMENT_ID/USER_ID/VERSION
+   ```    
 
 
 5. Once automated testing & grading has completed, you can inspect
    some behind the scenes details of the automated grading by looking
    in this directory:
 
-   ```/var/local/hss/courses/f15/csci1200/results/ASSIGNMENT_ID/USER_ID/VERSION ```
+   ```
+   /var/local/hss/courses/f15/csci1200/results/ASSIGNMENT_ID/USER_ID/VERSION
+   ```
 
-   In this directory you will find the ```.submit.grade``` summary of
+   In this directory you will find the `.submit.grade` summary of
    the automated grading results, and STDOUT, STDERR, execution
    logfiles for each test case.  You will also find log files for the
    compilation, runner, and validation components of automated grading
