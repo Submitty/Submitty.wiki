@@ -82,8 +82,7 @@ SIMILAR), ONCE WE HAVE REMOVE ALL OF THE OTHER FILES NAMED "SETUP"._
 _QUESTION:  Is the stuff below deprecated?  Should it be cut?_
 
 
-~~
-9. Customize paths in Docs/sample_bin/admin_scripts_setup if you are
+~~9. Customize paths in Docs/sample_bin/admin_scripts_setup if you are
    not using the defaults and then run
    ```Docs/sample_bin/admin_scripts_setup``` to install the scripts
    used in account creation and apache configuration updates
