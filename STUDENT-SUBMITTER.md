@@ -1,3 +1,7 @@
+_FIXME: THESE INSTRUCTIONS WILL NEED TO BE UPDATED WITH THE NEW
+INSTRUCTIONS AND SCREENSHOTS OF THE NEW USER INTERFACE_
+
+
 ### Accessing the Homework Submission Server
 
 1.  What is the Homework Submission Server URL for your course?  (Your
