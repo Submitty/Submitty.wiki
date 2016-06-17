@@ -13,6 +13,14 @@ the homework submission site.
    sudo /var/local/hss/bin/authonly.pl
    ```
 
+_NOTE: When you need to add a few late add students to your course,
+you only need to put the userids for the new accounts in this file.
+All previously added accounts are unchanged.  Similarly, if you
+include the userid of a student who already has an account, it will
+not change that account._
+
+_When finished creating accounts, delete all of the names from the
+file, so it is ready for the next instructor to add their students._
 
 
 ### For courses REQUIRING subversion repositories:
@@ -35,14 +43,6 @@ the homework submission site.
 
 ### Notes
 
-When you need to add a few late add students to your course, you only
-need to put the userids for the new accounts in this file.  All
-previously added accounts are unchanged.  Similarly, if you include
-the userid of a student who already has an account, it will not change
-that account.
-
-When finished creating accounts, delete all of the names from the
-file, so it is ready for the next instructor to add their students.
 
 
 
