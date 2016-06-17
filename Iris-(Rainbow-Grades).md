@@ -2,7 +2,6 @@
 
 
 1. **Export the grades from the TA grading system / database**    
-
    Go to the TA grading website.  From the top menu, select "Grading
    Tools" -> "Generate Grade Summaries", then Click "Generate Grade
    Summaries".  After a brief pause you should get confirmation that
@@ -15,8 +14,7 @@
    ```
 
 
-2. **Obtain the Rainbow Grades Chart Software**
-
+2. **Obtain the Rainbow Grades Chart Software**  
    On your local computer (recommended so you can preview the results
    before posting), checkout this repository so you have access to the
    [Rainbow Grades code]
@@ -25,10 +23,8 @@
    separate from the materials for a specific course.
 
 
-3. **Make a directory for preparing the grades**
-
-   This should not be within the RCOS repository checkout above.
-
+3. **Make a directory for preparing the grades**  
+   This should not be within the RCOS repository checkout above.  
    If you have a repository/dropbox for your course, put it there (and
    then you can backup the configuration files)
 
@@ -41,23 +37,27 @@
    `Makefile` & `customization.txt`.
 
 
-4. **Edit the Makefile**, to set the variables at the top of the file
-   (`USERNAME`, `RAINBOW_GRADES_DIRECTORY`, `HWSERVER`,
-   `REPORTS_DIRECTORY`)
+4. **Edit the Makefile**  
+   Set the variables at the top of the file
+   (`USERNAME`, `RAINBOW_GRADES_DIRECTORY`, `HWSERVER`, `REPORTS_DIRECTORY`)
 
 
-5. **Download the per student grade summary text files from the server**  Run:
+5. **Download the per student grade summary text files from the server**  
+   Run:
 
-   ``make pull`` 
+   ```
+   make pull
+   ``` 
 
    This should copy those files to this local directory:
 
-   ``grades_summary/raw_data/<username>_summary.txt``
+   ```
+   grades_summary/raw_data/<username>_summary.txt
+   ```
 
 
-6. **Customize**
-
-   Modify the ```customization.txt``` file with the # of
+6. **Customize**  
+   Modify the `customization.txt` file with the # of
    labs/hw/tests, max score per lab/hw/test, and optionally the
    minimum A-/B-/C-/D cutoffs per gradeable item.  NOTE: If you do not
    specify the cutoffs, the system will use 90%/80%/70%/60% of the max
@@ -66,25 +66,28 @@
 
 7. If you'd like to assign zones for the upcoming exam:
 
-   1. Uncomment the ``display exam_seating`` flag at the top of the
+   1. Uncomment the `display exam_seating` flag at the top of the
       file.
 
-   2. Uncomment the ``exam_seating`` option below.  This line includes
+   2. Uncomment the `exam_seating` option below.  This line includes
       the names of two files, the zone counts file and the seating
-      assignments file.  We'll use ``exam1_zone_counts.txt`` and
-      ``exam1_seating.txt`` in this example.
+      assignments file.  We'll use `exam1_zone_counts.txt` and
+      `exam1_seating.txt` in this example.
 
    3. Specify the number of seats you will have per zone in the
-      ``exam1_zone_counts.txt`` file.  Each line of this file should
+      `exam1_zone_counts.txt` file.  Each line of this file should
       be this format:
 
-      ``<ZONE> <BUILDING> <ROOM> <#>``
+      ```
+      <ZONE> <BUILDING> <ROOM> <#>
+      ```
 
       Make sure you provide enough total seats across all zones for
       your students.
 
+
    4. If you'd like to specify zone assignments, you may do so by
-      preparing the file ``exam1_seating.txt`` file yourself.  The
+      preparing the file `exam1_seating.txt` file yourself.  The
       program will check that the assignment are valid zones and do
       not exceed the # of students per zone.  If you do not provide
       the seating file, students will be randomly assigned to zones.
@@ -93,51 +96,68 @@
       seating file is overwritten to add any unassigned students.
 
       The format of each line of the seating file is:
+      
+      ```
+      <lastname>  <firstname>  <username>  <building>  <room>  <zone>  <time>
+      ```
 
-      ``<lastname>  <firstname>  <username>  <building>  <room>  <zone>  <time>``
 
    5. A zone will be assigned to each student in a valid section, who
       has a overall grade of at least 0.1.  Or you may specify your
       own minimum overall grade for zone assignment by adding this
-      line to your ``customization.txt`` file:
+      line to your `customization.txt` file:
 
-      ``min_overall_for_zone_assignment <MINIMUM GRADE>``
+      ```
+      min_overall_for_zone_assignment <MINIMUM GRADE>
+      ```
 
 
 8. **Generate the reports**.  Run
 
-   ``make``
+   ```
+   make
+   ```
 
    This will produce 1 master spreadsheet-like view for the instructor:
 
-   ``grades_summary/output.html`` 
+   ```
+   grades_summary/output.html
+   ``` 
 
-    Note: This file is automatically archived/backed up/saved with
-    today's date here:
+   Note: This file is automatically archived/backed up/saved with
+   today's date here:
 
-    ``grades_summary/all_students_summary_html/output.html_<month>_<day>_<year>.html``
+   ```
+   grades_summary/all_students_summary_html/output.html_<month>_<day>_<year>.html       
+   ```
 
-    It will also produce 2 files per student:
-
-    ``grades_summary/individual_summary_html/<student>_summary.html``
-
-    ``grades_summary/individual_summary_html/<student>_message.html``
-
-    Examine these files.  Change ```customization.txt``` & re-run ```make``` as needed.
-
-
-9. **Upload the files to the server**.  Run:
-
-   ```make push```
+   It will also produce 2 files per student:
+    
+   ```
+   grades_summary/individual_summary_html/<student>_summary.html
+   grades_summary/individual_summary_html/<student>_message.html
+   ```
+   
+   Examine these files.  Change `customization.txt` & re-run `make` as needed.
 
 
-10. Confirm the individual ``<username>_summary.html`` and
-    ``<username>_message.html`` files have been copied here:
+9. **Upload the files to the server**.  
+   Run:
 
-   ``/var/local/hss/courses/<semester>/<course>/reports/summary_html/``
+   ```
+   make push
+   ```
+
+
+10. Confirm the individual `<username>_summary.html` and
+    `<username>_message.html` files have been copied here:
+
+   ```
+   /var/local/hss/courses/<semester>/<course>/reports/summary_html/
+   ```
 
 
 11. View the student-facing submission site and confirm that the data
-    in ``<username>_message.html`` and ``<username>_summary.html`` is
+    in `<username>_message.html` and `<username>_summary.html` is
     presented to the student at the top & bottom of the page
     (respectively).
