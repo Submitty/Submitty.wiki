@@ -9,7 +9,9 @@ To start with a fresh grading library install and build, and to run
 the full test suite, pass the optional "clean" and "test" arguments to
 the INSTALL_SUBMITTY.sh script:
 
-``` sudo /usr/local/hss/INSTALL_SUBMITTY.sh clean test ```
+``` 
+sudo /usr/local/hss/INSTALL_SUBMITTY.sh clean test 
+```
 
 
 
@@ -19,7 +21,9 @@ As you are debugging and fixing grading library code and or editing or
 writing new test suite modules, you can run one or more select test
 modules from the test suite, pass those as additional arguments.
 
-``` sudo /usr/local/hss/INSTALL_SUBMITTY.sh test test_1 test_5 ```
+``` 
+sudo /usr/local/hss/INSTALL_SUBMITTY.sh test test_1 test_5 
+```
 
 
 
@@ -56,12 +60,16 @@ to be checked against the results of running grading code.
 
 The modules of the autograding test suite are located in the repository:
 
-``` REPOSITORY/tests/integrationTests/tests/TEST_MODULE_NAME ```
+``` 
+REPOSITORY/tests/integrationTests/tests/TEST_MODULE_NAME 
+```
 
 
 The test suite installation process copies this directory tree to:
 
-``` /usr/local/hss/test_suite/integrationTests/tests/TEST_MODULE_NAME ```
+``` 
+/usr/local/hss/test_suite/integrationTests/tests/TEST_MODULE_NAME 
+```
 
 (WARNING: Do not edit the files in the installation directory since
 they will be overwritten.)
