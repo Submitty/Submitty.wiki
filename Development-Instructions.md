@@ -17,7 +17,7 @@ branch).
 *  If you've changed any of the setup instructions
    (CONFIGURE_SUBMITTY.sh, INSTALL_SUBMITTY.sh, install_system.sh,
    etc.), you must do a full re-install to test those changes.  Exit
-   the VM, and from the Submitty git repository your host machine,
+   the VM, and from the Submitty git repository on your host machine,
    run:
 
    ```
