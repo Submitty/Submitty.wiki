@@ -50,7 +50,13 @@ branch).
 
     2. Delete the course database:
 
-       _FILL IN THESE INSTRUCTIONS_
+       ```
+export PGPASSWORD="hsdbu" # or whatever the DB password is
+
+psql -h localhost -u hsdbu -c 'SHOW DATABASES' 
+| grep hss_* 
+| xargs -I "@@" psql -h localhost -u hsdbu -c "DROP DATABASE \`@@\`"
+       ```
 
     4. Re-install Submitty
 
