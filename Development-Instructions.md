@@ -42,20 +42,18 @@ branch).
    instructions will not be written in a script!  Instead, you can
    copy paste them into your development VM._
 
-    1. Delete the course data:
+    1. Delete the all course data:
     
        ```
-       rm -rf /var/local/hss/courses
+       sudo rm -rf /var/local/hss/courses
        ```
 
-    2. Delete the course database:
+    2. Delete all course databases:
 
        ```
-export PGPASSWORD="hsdbu" # or whatever the DB password is
-
-psql -h localhost -u hsdbu -c 'SHOW DATABASES' 
-| grep hss_* 
-| xargs -I "@@" psql -h localhost -u hsdbu -c "DROP DATABASE \`@@\`"
+       export PGPASSWORD="hsdbu" 
+       psql -h localhost -U hsdbu --list | grep hss_* | awk '{print $1}' | xargs -I "@@" dropdb -h localhost -U hsdbu "@@"
+       unset PGPASSWORD
        ```
 
     4. Re-install Submitty
