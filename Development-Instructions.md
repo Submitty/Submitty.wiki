@@ -42,33 +42,25 @@ branch).
    instructions will not be written in a script!  Instead, you can
    copy paste them into your development VM._
 
-    1. Delete the all course data:
+   ```
+
+   # Delete the all course data:
+   sudo rm -rf /var/local/hss/courses
+
+   # Delete all course databases:
+   export PGPASSWORD="hsdbu" 
+   psql -h localhost -U hsdbu --list | grep hss_* | awk '{print $1}' | xargs -I "@@" dropdb -h localhost -U hsdbu "@@"
+   unset PGPASSWORD
+   
+   # Re-install Submitty
+   /usr/local/hss/INSTALL_SUBMITTY.sh clean
     
-       ```
-       sudo rm -rf /var/local/hss/courses
-       ```
+   # Recreate the default courses:
+   /usr/local/hss/GIT_CHECKOUT_Submitty/.setup/add_sample_courses.sh 
 
-    2. Delete all course databases:
+   ```
 
-       ```
-       export PGPASSWORD="hsdbu" 
-       psql -h localhost -U hsdbu --list | grep hss_* | awk '{print $1}' | xargs -I "@@" dropdb -h localhost -U hsdbu "@@"
-       unset PGPASSWORD
-       ```
-
-    4. Re-install Submitty
-
-       ```
-       /usr/local/hss/INSTALL_SUBMITTY.sh clean
-       ```
-
-    3. Recreate the default courses:
-
-       ```
-       /usr/local/hss/GIT_CHECKOUT_Submitty/.setup/add_sample_courses.sh 
-       ```
-
-       _PATH WILL CHANGE...  move all installation scripts to .setup_
+   _PATH WILL CHANGE...  move all installation scripts to .setup_
  
 ---
 
