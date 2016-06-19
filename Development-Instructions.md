@@ -64,7 +64,11 @@ branch).
 
     3. Recreate the default courses:
 
-       _FILL IN THESE INSTRUCTIONS_
+       ```
+       /usr/local/hss/GIT_CHECKOUT_Submitty/.setup/add_sample_courses.sh 
+       ```
+
+       _PATH WILL CHANGE...  move all installation scripts to .setup_
  
 ---
 
