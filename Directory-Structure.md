@@ -42,8 +42,8 @@
                        |       └── {students}
                        |           └── user_assignment_settings.json
                        |           └── {versions}
-                       |               └── {student source code, readme, timestamp if it is a single-part homework}
-                       |               └── {parts if it is a multi-part homework}  [e.g., "part1", "part2", "part3", ... ]
+                       |               └── {student source code, readme, timestamp (if single-part homework)}
+                       |               └── {parts if it is a multi-part homework}  [e.g., "part1", "part2", ... ]
                        |                   └── {student source code, readme, timestamp}
                        ├── test_code
                        |   └── {course assignments}
