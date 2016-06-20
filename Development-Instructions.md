@@ -53,7 +53,7 @@ branch).
    unset PGPASSWORD
    
    # Re-install Submitty
-   /usr/local/hss/INSTALL_SUBMITTY.sh clean
+   /usr/local/hss/INSTALL_SUBMITTY.sh
     
    # Recreate the default courses:
    /usr/local/hss/GIT_CHECKOUT_Submitty/.setup/add_sample_courses.sh 
