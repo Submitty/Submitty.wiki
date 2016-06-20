@@ -6,7 +6,7 @@
 2. Go to the top level directory for that course.  For example:
 
    ``` 
-   cd /var/local/hss/courses/f15/csci1200/ 
+   cd /var/local/hss/courses/s16/csci1200/ 
    ```
 
    _NOTE: If your course is cross-listed (e.g., 4000 level for

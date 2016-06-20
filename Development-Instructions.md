@@ -80,7 +80,7 @@ branch).
   you're using for testing:
 
   ```
-  /var/local/hss/courses/f15/csci1200/BUILD_csci1200.sh
+  /var/local/hss/courses/s16/csci1200/BUILD_csci1200.sh
   ```
 
   Or re-run the BUILD script for all courses:
@@ -111,7 +111,7 @@ branch).
   that uses that homework:
 
    ```
-   /var/local/hss/courses/f15/csci1200/BUILD_csci1200.sh
+   /var/local/hss/courses/s16/csci1200/BUILD_csci1200.sh
    ```
    
   See also [ Batch Regrade Homeworks ]

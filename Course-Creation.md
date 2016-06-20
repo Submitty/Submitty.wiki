@@ -65,7 +65,7 @@
    to create each new course.  For example:
 
    ``` 
-   sudo /usr/local/hss/bin/create_course.sh f15 csci1200 smithj course_csci1200_tas_www 
+   sudo /usr/local/hss/bin/create_course.sh s16 csci1200 smithj course_csci1200_tas_www 
    ```
 
    This creates a course for the Fall 2015 semester, with course ID
@@ -84,15 +84,15 @@
    be here:
  
    ``` 
-   /var/local/hss/courses/f15/csci1200/ 
+   /var/local/hss/courses/s16/csci1200/ 
    ```  
 
 
 ### Prepare the database for each course ###
 
 
-The database for your course will be named `hss_csci1200_f15`
-(replace `csci1200` and `f15` with your course id and term).
+The database for your course will be named `hss_csci1200_s16`
+(replace `csci1200` and `s16` with your course id and term).
 
 
 1. Become a DB superuser: 
@@ -124,10 +124,10 @@ The database for your course will be named `hss_csci1200_f15`
 
 
 5. Create database using the standard prefix, ```hss_```, followed by
-   the course id and term.  E.g., (e.g. ```hss_csci1200_f15```).
+   the course id and term.  E.g., (e.g. ```hss_csci1200_s16```).
 
    ``` 
-   sql create database hss_csci1200_f15 with owner hsdbu; 
+   sql create database hss_csci1200_s16 with owner hsdbu; 
    ```
 
 
@@ -141,7 +141,7 @@ The database for your course will be named `hss_csci1200_f15`
    (in /usr/local/hss/GIT_CHECKOUT_HWserver/TAGradingServer/data by default)  
 
    ``` 
-   psql -h {DATABASE_HOST} hss_csci1200_f15 -U hsdbu -f tables.sql
+   psql -h {DATABASE_HOST} hss_csci1200_s16 -U hsdbu -f tables.sql
    ```
 
    [sql file with database inserts]
@@ -151,7 +151,7 @@ The database for your course will be named `hss_csci1200_f15`
    default)
 
     ``` 
-    psql -h {DATABASE_HOST} hss_csci1200_f15 -U hsdbu -f inserts.sql 
+    psql -h {DATABASE_HOST} hss_csci1200_s16 -U hsdbu -f inserts.sql 
     ```
     
   
