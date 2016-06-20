@@ -202,6 +202,8 @@ INSTRUCTIONS FOR THE SYS ADMIN OF A LIVE INSTALLATION._
     _QUESTION: DOES THIS MATERIAL BELONG HERE?, OR IN SEMI-AUTOMATED
     INSTALL?, OR IS IT DEPRECATED?_
 
+    _RESPONSE (Matt): We want to keep this and disable certain functions within apache2/php.ini (like exec) while leaving it default in cgi/php.ini I think_
+
    Edit these files:
 
    ```
