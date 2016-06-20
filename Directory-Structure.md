@@ -43,7 +43,7 @@
                        |           └── user_assignment_settings.json
                        |           └── {versions}
                        |               └── {student code, readme, timestamp (if 1-part hw)}
-                       |               └── {parts (if multi-part)} [e.g."part1","part2",...]
+                       |               └── {parts (if multi-part)}[e.g."part1","part2",...]
                        |                   └── {student code, readme, timestamp}
                        ├── test_code
                        |   └── {course assignments}
