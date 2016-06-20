@@ -36,11 +36,9 @@ branch).
 *  If you've changed the script to create a new course, or the course
    database:
 
-   _FIXME: This procedure does not exist.  But this is a draft._
-
    _NOTE: To avoid accidental use on the live server, these
-   instructions will not be written in a script!  Instead, you can
-   copy paste them into your development VM._
+   instructions should not be saved to a repository script!  Instead, you can
+   copy paste them into your development VM terminal._
 
    ```
 
@@ -60,7 +58,7 @@ branch).
 
    ```
 
-   _PATH WILL CHANGE...  move all installation scripts to .setup_
+   _FIXME:  PATH WILL CHANGE...  move all installation scripts to .setup_
  
 ---
 
