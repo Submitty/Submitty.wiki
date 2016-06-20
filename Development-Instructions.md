@@ -51,10 +51,10 @@ branch).
    unset PGPASSWORD
    
    # Re-install Submitty
-   /usr/local/hss/INSTALL_SUBMITTY.sh
+   sudo /usr/local/hss/INSTALL_SUBMITTY.sh
     
    # Recreate the default courses:
-   /usr/local/hss/GIT_CHECKOUT_Submitty/.setup/add_sample_courses.sh 
+   sudo /usr/local/hss/GIT_CHECKOUT_Submitty/.setup/add_sample_courses.sh 
 
    ```
 
@@ -73,7 +73,7 @@ branch).
   In either case, run:
 
   ```
-  /usr/local/hss/INSTALL_SUBMITTY.sh clean
+  sudo /usr/local/hss/INSTALL_SUBMITTY.sh clean
   ```
 
   And also re-run the BUILD_coursename.sh script for any courses that
@@ -95,7 +95,7 @@ branch).
 * If you've changed any php/website files, re-install:
 
    ```
-   /usr/local/hss/INSTALL_SUBMITTY.sh
+   sudo /usr/local/hss/INSTALL_SUBMITTY.sh
    ```
    
    _FIXME: This is doing more work (taking more time) than necessary
