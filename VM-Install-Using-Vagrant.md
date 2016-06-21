@@ -4,7 +4,7 @@
    intensive, so more RAM and a fast disk is better.
 
 
-2. Enabling virtualization: http://tinyurl.com/enable-virtualization
+2. Enable [Virtualization](http://tinyurl.com/enable-virtualization)
 
 
 3. Download and install [Virtual Box](https://www.virtualbox.org/) and
@@ -16,8 +16,8 @@
    * On Windows 7 SP1:  Virtualbox 4.3.36 and Vagrant 1.8.1
 
    * On Windows 10 Education: Virtualbox 5.0.20 and
-     Vagrant 1.8.1 Note: Make sure to enable virtualization
-     on the host machine: http://tinyurl.com/enable-virtualization
+     Vagrant 1.8.1 Note: Make sure to [enable virtualization](http://tinyurl.com/enable-virtualization)
+     on the host machine.
 
    * On Mac 10.9.5:  VirtualBox 4.3.36 and Vagrant 1.8.1  
 
