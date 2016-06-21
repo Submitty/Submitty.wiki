@@ -10,7 +10,7 @@ the full test suite, pass the optional "clean" and "test" arguments to
 the INSTALL_SUBMITTY.sh script:
 
 ``` 
-sudo /usr/local/submitty/INSTALL_SUBMITTY.sh clean test 
+sudo /usr/local/submitty/.setup/INSTALL_SUBMITTY.sh clean test 
 ```
 
 
@@ -22,7 +22,7 @@ writing new test suite modules, you can run one or more select test
 modules from the test suite, pass those as additional arguments.
 
 ``` 
-sudo /usr/local/submitty/INSTALL_SUBMITTY.sh test test_1 test_5 
+sudo /usr/local/submitty/.setup/INSTALL_SUBMITTY.sh test test_1 test_5 
 ```
 
 

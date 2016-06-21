@@ -52,7 +52,7 @@ INSTRUCTIONS FOR THE SYS ADMIN OF A LIVE INSTALLATION._
    to ensure that system errors can be reported and addressed.
 
    See cron job details in [ INSTALL_SUBMITTY_template.sh ]
-   (../blob/master/bin/INSTALL_template.sh).
+   (../blob/master/bin/.setup/INSTALL_template.sh).
 
 
 ### Configure log rotation 
