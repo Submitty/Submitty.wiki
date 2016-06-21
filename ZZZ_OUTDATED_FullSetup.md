@@ -1,7 +1,7 @@
 ## Detailed instructions for installation on an Ubuntu 14.04 machine (or virtual machine)
 ### Create virtual network interfaces for hwgrading and subversion corresponding to DNS entries if needed
 
-### Set up apache to run with suphp in pre-fork mode since not all code is thread safe  
+### Set up apache to run with suphp in pre-fork mode since not all code thread is safe  
 apt-get install apache2 php5  
 apt-get install libapache2-mod-suphp  
 
@@ -48,7 +48,7 @@ account	required	pam_unix.so
 * find the entry for disable_functions and prepend the list of disabled functions with:  
 popen,pclose,proc_open,chmod,php_real_logo_guid,php_egg_logo_guid,php_ini_scanned_files,php_ini_loaded_file,readlink,symlink,link,set_file_buffer,proc_close,proc_terminate,proc_get_status,proc_nice,getmyuid,getmygid,getmyinode,putenv,get_current_user,magic_quotes_runtime,set_magic_quotes_runtime,import_request_variables,ini_alter,stream_socket_client,stream_socket_server,stream_socket_accept,stream_socket_pair,stream_get_transports,stream_wrapper_restore,mb_send_mail,openlog,syslog,closelog,pfsockopen,posix_kill,apache_child_terminate,apache_get_modules,apache_get_version,apache_lookup_uri,apache_reset_timeout,apache_response_headers,virtual,system,phpinfo,exec,shell_exec,passthru,
 
-### Setting up HSS  
+### Setting up SUBMITTY  
 
 adduser hwphp  
 adduser hwcron  
@@ -101,18 +101,18 @@ ssh-keygen -t rsa -b 4096
 ssh-copy-id hwcron@_subversionhostname_
 
 ### set up files and scripts for generating the apache config for subversion  
-mkdir -p /usr/hss  
+mkdir -p /usr/submitty  
 mkdir -p /root/bin  
-touch /usr/hss/rcslist
-touch /usr/hss/svnlist
+touch /usr/submitty/rcslist
+touch /usr/submitty/svnlist
 
 * copy HWserver/Docs/sample_bin/top.txt, bottom.txt, gen.middle, regen.apache to /root/bin/ and chgrp them to instructors  
-* copy HWserver/Docs/sample_bin/new.svnuser.pl and rcsonly.pl to /usr/hss/ and chgrp them to instructors  
+* copy HWserver/Docs/sample_bin/new.svnuser.pl and rcsonly.pl to /usr/submitty/ and chgrp them to instructors  
 * fix file permissions  
 chmod 750 /root/bin/gen.middle /root/bin/regen.apache  
-chmod 760 /usr/hss/rcslist /usr/hss/svnlist  
+chmod 760 /usr/submitty/rcslist /usr/submitty/svnlist  
 
 ### give limited sudo to instructors to create student accounts and repositories and reload the apache config after more repositories are added (if desired)  
 * use visudo to add a line at the bottom:  
-%instructors    ALL=(ALL:ALL) /usr/hss/new.svnuser.pl,/usr/hss/rcsonly.pl,/usr/sbin/apache2ctl  
+%instructors    ALL=(ALL:ALL) /usr/submitty/new.svnuser.pl,/usr/submitty/rcsonly.pl,/usr/sbin/apache2ctl  
 

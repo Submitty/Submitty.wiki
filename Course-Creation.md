@@ -45,7 +45,7 @@
    `visudo` and add an entry at the end:
 
    ```
-   %course_builders	ALL=(ALL:ALL) /var/local/hss/bin/new.svnuser.pl,/var/local/hss/bin/rcsonly.pl,/usr/sbin/apache2ctl,/var/local/hss/bin/validate.svn.pl,/var/local/hss/bin/validate.rcs.pl
+   %course_builders	ALL=(ALL:ALL) /var/local/submitty/bin/new.svnuser.pl,/var/local/submitty/bin/rcsonly.pl,/usr/sbin/apache2ctl,/var/local/submitty/bin/validate.svn.pl,/var/local/submitty/bin/validate.rcs.pl
    ```
 
    _FIXME: document what access/operations are allowed to these people.
@@ -65,7 +65,7 @@
    to create each new course.  For example:
 
    ``` 
-   sudo /usr/local/hss/bin/create_course.sh s16 csci1200 smithj course_csci1200_tas_www 
+   sudo /usr/local/submitty/bin/create_course.sh s16 csci1200 smithj course_csci1200_tas_www 
    ```
 
    This creates a course for the Fall 2015 semester, with course ID
@@ -84,15 +84,15 @@
    be here:
  
    ``` 
-   /var/local/hss/courses/s16/csci1200/ 
+   /var/local/submitty/courses/s16/csci1200/ 
    ```  
 
 
 ### Prepare the database for each course ###
 
 
-The database for your course will be named `hss_csci1200_s16`
-(replace `csci1200` and `s16` with your course id and term).
+The database for your course will be named `submitty_s16_csci1200`
+(replace `s16` and `csci1200` with the term and your course id).
 
 
 1. Become a DB superuser: 
@@ -119,15 +119,15 @@ The database for your course will be named `hss_csci1200_s16`
 4. If you need to wipe out the old course data drop the old database(s) with something like: 
 
    ``` 
-   drop database hss_csci1200_s15; 
+   drop database submitty_s16_csci1200;
    ```  
 
 
-5. Create database using the standard prefix, ```hss_```, followed by
-   the course id and term.  E.g., (e.g. ```hss_csci1200_s16```).
+5. Create database using the standard prefix, ```submitty_```, followed by
+   the course id and term.  E.g., (e.g. ```submitty_s16_csci1200```).
 
    ``` 
-   sql create database hss_csci1200_s16 with owner hsdbu; 
+   sql create database submitty_s16_csci1200 with owner hsdbu; 
    ```
 
 
@@ -138,20 +138,20 @@ The database for your course will be named `hss_csci1200_s16`
    [sql file with database schema] 
    (../blob/master/TAGradingServer/data/tables.sql) 
 
-   (in /usr/local/hss/GIT_CHECKOUT_HWserver/TAGradingServer/data by default)  
+   (in /usr/local/submitty/GIT_CHECKOUT_HWserver/TAGradingServer/data by default)  
 
    ``` 
-   psql -h {DATABASE_HOST} hss_csci1200_s16 -U hsdbu -f tables.sql
+   psql -h {DATABASE_HOST} submitty_s16_csci1200 -U hsdbu -f tables.sql
    ```
 
    [sql file with database inserts]
    (../blob/master/TAGradingServer/data/inserts.sql)
    
-   (in /usr/local/hss/GIT_CHECKOUT_HWserver/TAGradingServer/data by
+   (in /usr/local/submitty/GIT_CHECKOUT_HWserver/TAGradingServer/data by
    default)
 
     ``` 
-    psql -h {DATABASE_HOST} hss_csci1200_s16 -U hsdbu -f inserts.sql 
+    psql -h {DATABASE_HOST} submitty_s16_csci1200 -U hsdbu -f inserts.sql 
     ```
     
   

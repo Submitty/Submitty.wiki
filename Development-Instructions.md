@@ -43,18 +43,18 @@ branch).
    ```
 
    # Delete the all course data:
-   sudo rm -rf /var/local/hss/courses
+   sudo rm -rf /var/local/submitty/courses
 
    # Delete all course databases:
    export PGPASSWORD="hsdbu" 
-   psql -h localhost -U hsdbu --list | grep hss_* | awk '{print $1}' | xargs -I "@@" dropdb -h localhost -U hsdbu "@@"
+   psql -h localhost -U hsdbu --list | grep submitty_* | awk '{print $1}' | xargs -I "@@" dropdb -h localhost -U hsdbu "@@"
    unset PGPASSWORD
    
    # Re-install Submitty
-   sudo /usr/local/hss/INSTALL_SUBMITTY.sh
+   sudo /usr/local/submitty/INSTALL_SUBMITTY.sh
     
    # Recreate the default courses:
-   sudo /usr/local/hss/GIT_CHECKOUT_Submitty/.setup/add_sample_courses.sh 
+   sudo /usr/local/submitty/GIT_CHECKOUT_Submitty/.setup/add_sample_courses.sh 
 
    ```
 
@@ -73,14 +73,14 @@ branch).
   In either case, run:
 
   ```
-  sudo /usr/local/hss/INSTALL_SUBMITTY.sh clean
+  sudo /usr/local/submitty/INSTALL_SUBMITTY.sh clean
   ```
 
   And also re-run the BUILD_coursename.sh script for any courses that
   you're using for testing:
 
   ```
-  /var/local/hss/courses/s16/csci1200/BUILD_csci1200.sh
+  /var/local/submitty/courses/s16/csci1200/BUILD_csci1200.sh
   ```
 
   Or re-run the BUILD script for all courses:
@@ -95,7 +95,7 @@ branch).
 * If you've changed any php/website files, re-install:
 
    ```
-   sudo /usr/local/hss/INSTALL_SUBMITTY.sh
+   sudo /usr/local/submitty/INSTALL_SUBMITTY.sh
    ```
    
    _FIXME: This is doing more work (taking more time) than necessary
@@ -111,7 +111,7 @@ branch).
   that uses that homework:
 
    ```
-   /var/local/hss/courses/s16/csci1200/BUILD_csci1200.sh
+   /var/local/submitty/courses/s16/csci1200/BUILD_csci1200.sh
    ```
    
   See also [ Batch Regrade Homeworks ]

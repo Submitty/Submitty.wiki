@@ -10,14 +10,14 @@ SIMILAR), ONCE WE HAVE REMOVED ALL OF THE MANY OUTDATED FILES NAMED
 2. After installing the operating system, clone the git repository:  
 
    ```
-   mkdir -p /usr/local/hss  
-   git clone https://github.com/Submitty/Submitty.git /usr/local/hss/GIT_CHECKOUT_HWserver
+   mkdir -p /usr/local/submitty  
+   git clone https://github.com/Submitty/Submitty.git /usr/local/submitty/GIT_CHECKOUT_HWserver
    ```
 
 3. Run the automated portion of the install  
 
    ```
-   cd /usr/local/hss/GIT_CHECKOUT_HWserver  
+   cd /usr/local/submitty/GIT_CHECKOUT_HWserver  
    ./.setup/install_system.sh`
    ```
 
@@ -48,7 +48,7 @@ SIMILAR), ONCE WE HAVE REMOVED ALL OF THE MANY OUTDATED FILES NAMED
    More details are in other location...?
 
 
-6. Populate **/var/local/hss/instructors/valid** with a list of valid
+6. Populate **/var/local/submitty/instructors/valid** with a list of valid
    userids.  If all valid users already have an account on the
    machine, one way to do this is: 
 

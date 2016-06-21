@@ -4,13 +4,13 @@ the homework submission site.
 
 ### For course NOT REQUIRING subversion repositories:
 
-1. Edit `/var/local/hss/instructors/authlist` to contain a list of
+1. Edit `/var/local/submitty/instructors/authlist` to contain a list of
    new userids to add (one per line)
 
 2. Execute: 
 
    ```
-   sudo /var/local/hss/bin/authonly.pl
+   sudo /var/local/submitty/bin/authonly.pl
    ```
 
    _NOTE: When you need to add a few late add students to your course,
@@ -26,13 +26,13 @@ the homework submission site.
 
 ### For courses REQUIRING subversion repositories:
 
-1. Edit `/var/local/hss/instructors/svnlist` to contain a list of new
+1. Edit `/var/local/submitty/instructors/svnlist` to contain a list of new
    userids to add (one per line).
 
 2. Execute:
 
    ```
-   sudo /var/local/hss/bin/new.svnuser.pl
+   sudo /var/local/submitty/bin/new.svnuser.pl
    ```
 
    If there are no errors, then execute:

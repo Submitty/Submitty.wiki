@@ -10,7 +10,7 @@
    Those ascii text files are saved here:   
 
    ```
-   /var/local/hss/courses/<semester>/<course>/reports/all_grades/<username>_summary.txt
+   /var/local/submitty/courses/<semester>/<course>/reports/all_grades/<username>_summary.txt
    ```
 
 
@@ -154,7 +154,7 @@
     `<username>_message.html` files have been copied here:
 
    ```
-   /var/local/hss/courses/<semester>/<course>/reports/summary_html/
+   /var/local/submitty/courses/<semester>/<course>/reports/summary_html/
    ```
 
 

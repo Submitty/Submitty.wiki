@@ -6,7 +6,7 @@
 2. Go to the top level directory for that course.  For example:
 
    ``` 
-   cd /var/local/hss/courses/s16/csci1200/ 
+   cd /var/local/submitty/courses/s16/csci1200/ 
    ```
 
    _NOTE: If your course is cross-listed (e.g., 4000 level for
@@ -22,7 +22,7 @@
    ```
    var
    └── local
-       └── hss
+       └── submitty
            └── courses
                └── {semesters}          [e.g., "f15", "s16", "f16", ... ]
                    └── {courses}        [e.g., "csci1100", "csci1200", ... ]
@@ -105,7 +105,7 @@
    ```test_code```, ```test_input```, ```test_output```, and
    ```config```), and compiles the ```config.h``` file with the core
    grading code located in
-   [/usr/local/hss/src/grading/](https://github.com/Submitty/Submitty/tree/master/grading)
+   [/usr/local/submitty/src/grading/](https://github.com/Submitty/Submitty/tree/master/grading)
    to produce executables (stored in the ```bin``` diretory) that will
    be used for grading each submission.
 

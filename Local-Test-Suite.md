@@ -10,7 +10,7 @@ the full test suite, pass the optional "clean" and "test" arguments to
 the INSTALL_SUBMITTY.sh script:
 
 ``` 
-sudo /usr/local/hss/INSTALL_SUBMITTY.sh clean test 
+sudo /usr/local/submitty/INSTALL_SUBMITTY.sh clean test 
 ```
 
 
@@ -22,7 +22,7 @@ writing new test suite modules, you can run one or more select test
 modules from the test suite, pass those as additional arguments.
 
 ``` 
-sudo /usr/local/hss/INSTALL_SUBMITTY.sh test test_1 test_5 
+sudo /usr/local/submitty/INSTALL_SUBMITTY.sh test test_1 test_5 
 ```
 
 
@@ -68,7 +68,7 @@ REPOSITORY/tests/integrationTests/tests/TEST_MODULE_NAME
 The test suite installation process copies this directory tree to:
 
 ``` 
-/usr/local/hss/test_suite/integrationTests/tests/TEST_MODULE_NAME 
+/usr/local/submitty/test_suite/integrationTests/tests/TEST_MODULE_NAME 
 ```
 
 (WARNING: Do not edit the files in the installation directory since

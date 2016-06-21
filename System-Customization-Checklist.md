@@ -32,7 +32,7 @@ INSTRUCTIONS FOR THE SYS ADMIN OF A LIVE INSTALLATION._
    Specifically, the configuration, submission, and results data for all courses:
 
    ```
-   /var/local/hss/courses/
+   /var/local/submitty/courses/
    ```
 
    And the central location of the student SVN repositories (if used):

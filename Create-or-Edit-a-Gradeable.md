@@ -17,7 +17,7 @@ entry for gradeables: electronic submission, numeric, or checkboxes.
 4. You can confirm that the files were received by checking this directory: 
 
    ```
-   /var/local/hss/courses/s16/csci1200/submissions/ASSIGNMENT_ID/USER_ID/VERSION
+   /var/local/submitty/courses/s16/csci1200/submissions/ASSIGNMENT_ID/USER_ID/VERSION
    ``` 
 
    For direct file upload submissions (single file or .zip) this
@@ -37,7 +37,7 @@ entry for gradeables: electronic submission, numeric, or checkboxes.
    directory:
 
    ```
-   /var/local/hss/courses/s16/csci1200/checkout/ASSIGNMENT_ID/USER_ID/VERSION
+   /var/local/submitty/courses/s16/csci1200/checkout/ASSIGNMENT_ID/USER_ID/VERSION
    ```    
 
 
@@ -46,7 +46,7 @@ entry for gradeables: electronic submission, numeric, or checkboxes.
    in this directory:
 
    ```
-   /var/local/hss/courses/s16/csci1200/results/ASSIGNMENT_ID/USER_ID/VERSION
+   /var/local/submitty/courses/s16/csci1200/results/ASSIGNMENT_ID/USER_ID/VERSION
    ```
 
    In this directory you will find the `.submit.grade` summary of
@@ -88,7 +88,7 @@ _NOTE:  THIS WILL GO AWAY...  PROBABLY? RELEASE TA GRADES FOR ONE ASSIGNMENT_
 
 4. Confirm that the plaintext grade files were generated for each student:
 
-   ``/var/local/hss/courses/<SEMESTER>/<COURSE>/reports/<ASSIGNMENT>hw01/<STUDENT_USERNAME>.txt``
+   ``/var/local/submitty/courses/<SEMESTER>/<COURSE>/reports/<ASSIGNMENT>hw01/<STUDENT_USERNAME>.txt``
 
    Inspect these plaintext files, and make sure the full report from
    the autograder (including hidden grades) is pasted within the file,
@@ -98,7 +98,7 @@ _NOTE:  THIS WILL GO AWAY...  PROBABLY? RELEASE TA GRADES FOR ONE ASSIGNMENT_
 
 5. To publish these files to the students, edit:
 
-   ``/var/local/hss/courses/s16/csci1200/config/class.json``
+   ``/var/local/submitty/courses/s16/csci1200/config/class.json``
 
    For the specific homework, set this flag to true:
 
