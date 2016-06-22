@@ -66,7 +66,7 @@ branch).
   library, you must re-install the grading code (which rebuilds the
   grading library).  
 
-  Similarly if you've added or changed any of the sample provided
+  Similarly, if you've added or changed any of the sample provided
   assignments within the Submitty repository, they need to be copied
   from the repository to the installation location.
 
