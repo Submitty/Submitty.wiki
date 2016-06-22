@@ -207,7 +207,7 @@ The database for your course will be named `submitty_s16_csci1200`
 
     _FIXME: add sql commands..._
 
-    each non admin user has one line for each lab section they are assigned to.
+    each non-admin user has one line for each lab section they are assigned to.
 
     for lab data entry (and also test/quiz/other data entry?) non
     admin users are only shown the students in their sections
