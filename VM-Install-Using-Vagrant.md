@@ -1,7 +1,7 @@
 1. To develop with a Virtual Machine (VM), your computer should have
    at least 8GB of RAM and a 64-bit host OS.  AMD-V or Intel VT-x are
    also required (most computers have these).  Submitty is RAM and I/O
-   intensive, so more RAM and a fast disk is better.
+   intensive, so more RAM and a fast disk are better.
 
 
 2. Enable [Virtualization](http://tinyurl.com/enable-virtualization)
@@ -34,7 +34,7 @@
 
 2. Clone [the Submitty repository]
    (https://github.com/Submitty/Submitty) to a location on
-   your your computer (the "host").
+   your computer (the "host").
 
 
 3. Navigate to that directory on your computer in a shell/terminal and
@@ -51,14 +51,14 @@
 
 5. To stop and restart the VM:
 
-   * When you are finished working, you can suspend the virutal
+   * When you are finished working, you can suspend the virtual
      machine (save state, a little faster to restart):
 
      ```
      vagrant suspend
      ```
      
-     or halt the virtual machine (complete VM shitdown, a little
+     or halt the virtual machine (complete VM shutdown, a little
      slower to restart):
 
      ```
@@ -100,7 +100,7 @@
 7. When the VM is "up", you can go visit the homework submission
    website.
 
-   * From a web brower (Chrome, Firefox, IE, etc.) on your host
+   * From a web browser (Chrome, Firefox, IE, etc.) on your host
      computer, go to:  
      https://192.168.56.101/index.php?semester=s16&course=csci1100  
      Edit the semester and course url variables to access other courses.
@@ -134,7 +134,7 @@
 8. When the VM is "up", you can connect from your host computer to the
    virtual machine via ssh.  Windows users will need to install SSH
    software (e.g., Cygwin or Putty).  From a terminal in the
-   respository directory type:
+   repository directory type:
 
    ```
    vagrant ssh
