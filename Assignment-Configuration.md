@@ -72,7 +72,7 @@
    necessary directory structure) in this directory.
 
    _NOTE: The system creates a temporary directory for compilation, copies
-   the students files to this location, and then copies any
+   the students' files to this location, and then copies any
    files/directories from the ```test_code``` directory (thus allowing
    instructor files with not-to-be-modified provided code to overwrite
    student files of the same name)._
