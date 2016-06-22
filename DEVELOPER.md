@@ -1,4 +1,4 @@
-As a developer, you'll need to setup the full system on your own
+As a developer, you'll need to set up the full system on your own
 computer.  The easiest method is to [ run the system within a virtual
 machine (VM) ]
 (VM-Install-Using-Vagrant).
@@ -22,7 +22,7 @@ follow these steps:
      (Local-Test-Suite)
      locally.
 
-  2. Push your work to an appropriately named new branch on github.
+  2. Push your work to an appropriately named new branch on GitHub.
 
   3. When your code has passed all of the [Travis CI
      Tests](Travis-CI), then
