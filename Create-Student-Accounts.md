@@ -55,7 +55,7 @@ the homework submission site.
 
     * __RPI Computer Science Instructors:__
     
-        * Do _not_ edit the class list spreadhseet as given to you by
+        * Do _not_ edit the class list spreadsheet as given to you by
           a department administrative assistant.
 
         * You may upload the XLSX spreadsheet as is.  A CSV conversion
@@ -72,7 +72,7 @@ the homework submission site.
       your dept. sysadmin if you are having problems with uploading
       your spreadsheet.
      
-3. Log in to the hwgrading website.  (You must be an administrator for
+3. Log into the hwgrading website.  (You must be an administrator for
    that course.)
 
 4. Select "System Management", "Upload Classlist", and then Browse to
