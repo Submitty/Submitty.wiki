@@ -65,7 +65,7 @@ has configured the submission site to either:
 
 2.  Your "Active" submission is the version which will be graded by the teaching assistant and recorded in the gradebook.
 
-3.  If you would like to set a submission version other than your last submission as "Active", you may do so by selecting that version from the "Select Submission Version:" drop down menu, and then pressing the "Set Version XX as ACTIVE Submission Version" button.   
+3.  If you would like to set a submission version other than your last submission as "Active", you may do so by selecting that version from the "Select Submission Version:" drop-down menu, and then pressing the "Set Version XX as ACTIVE Submission Version" button.   
 
 4.  Note:  You may not change the "Active" version after TA grading has begun.
 
