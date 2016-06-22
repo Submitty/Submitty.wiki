@@ -77,7 +77,7 @@ _NOTE:  THIS WILL GO AWAY...  PROBABLY? RELEASE TA GRADES FOR ONE ASSIGNMENT_
 1. Log into the hwgrading website (Note: You must be an admin user for
    this course.)
 
-2. From the top menu, chooose "Grading Tools" -> "Homework Report"
+2. From the top menu, choose "Grading Tools" -> "Homework Report"
 
 3. Select which homework you want to publish grades for & press
    "Generate Homework Reports"
@@ -92,8 +92,8 @@ _NOTE:  THIS WILL GO AWAY...  PROBABLY? RELEASE TA GRADES FOR ONE ASSIGNMENT_
 
    Inspect these plaintext files, and make sure the full report from
    the autograder (including hidden grades) is pasted within the file,
-   the title, description, & numerical grades from each part of the TA
-   grading rubric are visible, and any custom notes from the TA appear
+   the title, description, & numerical grades (from each part of the TA
+   grading rubric) are visible, and any custom notes from the TA appear
    correctly.
 
 5. To publish these files to the students, edit:
