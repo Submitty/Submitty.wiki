@@ -4,7 +4,7 @@
 1. **Export the grades from the TA grading system / database**    
    Go to the TA grading website.  From the top menu, select "Grading
    Tools" -> "Generate Grade Summaries", then Click "Generate Grade
-   Summaries".  After a brief pause you should get confirmation that
+   Summaries".  After a brief pause, you should get confirmation that
    it created the grade summary report for each student.
 
    Those ascii text files are saved here:   
@@ -19,7 +19,7 @@
    before posting), checkout this repository so you have access to the
    [Rainbow Grades code]
    (https://github.com/Submitty/Submitty/tree/master/RainbowGrades).
-   We recommend you put this in a convenient top level directory,
+   We recommend you put this in a convenient top-level directory,
    separate from the materials for a specific course.
 
 
@@ -88,7 +88,7 @@
 
    4. If you'd like to specify zone assignments, you may do so by
       preparing the file `exam1_seating.txt` file yourself.  The
-      program will check that the assignment are valid zones and do
+      program will check that the assignment zones are valid and do
       not exceed the # of students per zone.  If you do not provide
       the seating file, students will be randomly assigned to zones.
       If you do not assign all of the students in valid sections to a
@@ -103,7 +103,7 @@
 
 
    5. A zone will be assigned to each student in a valid section, who
-      has a overall grade of at least 0.1.  Or you may specify your
+      has an overall grade of at least 0.1.  Or you may specify your
       own minimum overall grade for zone assignment by adding this
       line to your `customization.txt` file:
 
