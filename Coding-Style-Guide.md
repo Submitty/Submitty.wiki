@@ -4,7 +4,7 @@ To maintain a concise and consistent code base, we'll be trying to adopt a codin
 The main languages that undergo style critiques on code contributions are C++, Java, PHP, and Python. At some point in the future, for all languages, an appropriate linter (-Xlint for Java, Pylint for Python, etc.) may be added to ensure proper style on contributions.
 
 ### General Notes
-Code should mainly be "self-commenting" in that keeping code paths simple (breaking complex interactions into functions) and then commenting the functions as necessary. At a miminum, all functions should have comments that gives a short description of function usage, paramter details and return details (giving expected types if it's a dynamic language).
+Code should mainly be "self-commenting" in that keeping code paths simple (breaking complex interactions into functions) and then commenting the functions as necessary. At a minimum, all functions should have comments that give a short description of function usage, parameter details and return details (giving expected types if it's a dynamic language).
 
 ### PHP
 For PHP, please follow the PSR's as laid out by the language developers, except for the cases listed below. Primarily of interest is [PSR-1](http://www.php-fig.org/psr/psr-1/) and [PSR-2](http://www.php-fig.org/psr/psr-2/), though [PSR-4](http://www.php-fig.org/psr/psr-4/) does lay down some useful info about Namespaces in conjunction with autoloading (which is necessary for any new classes added to the system to ensure proper autoloading).
@@ -24,7 +24,7 @@ else {
 ```
 
 #### Variable Names
-Variable names should be all lowercase and have underscores for distinction between words in the variable.  
+Variable names should be all lowercase and contain underscores to distinguish between words in the variable.  
 ```$this_is_variable ```
 
 ### Javascript
@@ -53,7 +53,7 @@ When contributing to the homework server keep the following guidelines in mind.
 
 ### Commenting
 
-* Declaration comments describe use of the function; comments at the definition of a function describe operation.
+* Declaration comments describe use of the function; comments at the definition of a function describe its operation.
 * Non-function/non-class comments that describe some functionality of a block of code should be less than 60 characters
 
 ### Naming
