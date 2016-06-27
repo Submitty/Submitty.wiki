@@ -35,3 +35,5 @@ PostgreSQL Database.
    a new database for each course for each term and populate the
    database with the necessary tables and initial data.
 
+![](https://github.com/Submitty/submitty.github.io/blob/master/er/submitty-er.pdf)
+
