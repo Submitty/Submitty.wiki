@@ -67,9 +67,15 @@ entry for gradeables: electronic submission, numeric, or checkboxes.
    - the date/time the system opens to allow TAs to grade, and
 
    - the date/time that the TA grades will be released to students.
+   
+   - how grading is divided (into either registration or rotating sections) 
+
+   - the grading permissions (who can grade this gradeable)
 
 
+7. Gradeables can be assigned by either registration section or rotating section. Gradeables assigned by registration section are graded by a fixed set of users per section across all gradeables. For example, grader John is assigned to registration sections 1 and 2. For gradeables "g1", "g2", "g3", which are graded by registration section, John will always grade the same set of users, those assigned to registration section 1 and registration section 2. Gradeables assigned by rotating section are graded by a set of users per gradeable. For gradeables "g1", "g2", "g3", which are graded by rotating section, John may be assigned different sets of users to grade. For "g1" he may grade users assigned to rotating section 3, for "g2" he may grader users in rotating sections 1 and 2, and for "g3" he may not be assigned any rotating sections.    
 
+8. Grading permission denotes the lowest privileged user that may grade the gradeable. Grading permissions fall into 1 of 4 categories. The highest privileged is "instructor" who has unlimited access. Then next highest is "full access grader" who can view and edit grades for all sections. The third highest is "limited access grader" who can only see and grade sections or gradeables they are assigned to. The least privileged user is "student" who has no access to grading. Suppose that "full access grader" is specified. In this case, users who are "instructors", "limited access graders", or "full access graders" are permitted to grade this gradeable.   
 
 
 _NOTE:  THIS WILL GO AWAY...  PROBABLY? RELEASE TA GRADES FOR ONE ASSIGNMENT_
