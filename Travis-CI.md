@@ -1,31 +1,11 @@
-The current test framework for this project currently relies on the
-following technologies to be installed:
+We utilize the [Travis CI](http://travis-ci.org) platform to enable Continuous Integration on all commits and pull requests against the Github repository. We use this to ensure that that changes to tested code does not break anything when attempting to fix any bugs incase a developer forgets to run one of the local test suites themselves.
 
-* Apache
-* PHP >= 5.5  
-* php-xdebug
-* phpunit (with phpunit_selenium extension)
-* Postgres >= 9.3
-* Selenium 2+ (this can be downloaded via
-  [./tests/setup/local.sh](../blob/master/tests/setup/local.sh)
+Additionally, we can test against several different versions of libraries to ensure compatibility. This is primarily seen at the moment with the PHP versions as we build against PHP 5.5, 5.6, and 7.0 to ensure that there is no code that is invalid on any platform so that users can deploy the application confidently.
 
-By default, we ``` http://localhost/ ``` as a base url for testing the
-server, but you can specify a different base url by specifying
-TEST_URL as a commandline argument when running phpunit. For example,
-if you wanted to use the URL of ``` http://localhost/HWserver ```, you
-would use the command: ``` $ TEST_URL=http://localhost/HWserver
-phpunit --configuration tests/phpunit.xml ```
-
-For the database, you need to create the database ``` test_hwgrading ```
-and populate it with the following three .sql files:
-
-* [tables.sql](../blob/master/TAGradingServer/data/tables.sql)
-* [inserts.sql](../blob/master/TAGradingServer/data/inserts.sql)
-* [travis.sql](../blob/master/tests/setup/travis.sql)
-
-To then run the tests:
-
-``` phpunit --configuration tests/phpunit.xml ```
-
-This will run all unit tests and then all e2e tests (using only firefox).
-
+Currently, travis is setup using:
+```
+travis.yml
+.setup/travis.sh
+.setup/travis/*
+```
+scripts which contain the code necessary for installing the packages needed for execution, setting up apache, downloading and starting selenium, and then actually running the test suite.
