@@ -35,6 +35,6 @@ PostgreSQL Database.
    a new database for each course for each term and populate the
    database with the necessary tables and initial data.
 
-#### Displayed below is the Entity-Relation Diagram of the database
+#### Entity-Relation Diagram of the database
 ![](https://github.com/Submitty/submitty.github.io/blob/master/er/submitty-er.png)
 
