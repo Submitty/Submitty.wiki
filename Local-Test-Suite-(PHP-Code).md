@@ -4,7 +4,7 @@ To test the code, you should install [composer](https://getcomposer.org/) packag
 ```
 composer install
 ```
-at the root of the repository. This will download PHPUnit and PHPUnit-Selenium to the local machine and make available.
+at the root of the repository. This will download PHPUnit and PHPUnit-Selenium to the local machine and make it available via the vendor directory.
 
 From there, to run the unit test suite, you can run from the root:
 ```
