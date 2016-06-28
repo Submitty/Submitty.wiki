@@ -117,7 +117,7 @@ INSTRUCTIONS FOR THE SYS ADMIN OF A LIVE INSTALLATION._
    Ciphers aes256-ctr,aes192-ctr,aes128-ctr,arcfour256,arcfour128 
    ```
 
-   Block some brute-force ssh connections by typing the following at a command prompt:
+### Block some brute-force ssh connections by typing the following at a command prompt:
 
    ``` 
    sudo bash
