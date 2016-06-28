@@ -26,63 +26,7 @@ SIMILAR), ONCE WE HAVE REMOVED ALL OF THE MANY OUTDATED FILES NAMED
    asks questions (database host, user, password, etc) in
    here... right?  Add some explanation?_
 
-
-4. Edit the sites in /etc/apache2/sites-available/ to point to your SSL certificate(s).
-   (Using snake oil certificates will work, but you may run into problems with browsers not trusting them, so we recommend getting certificates from a recognized Certificate Authority.)
-
-5. You need to either comment out the system call to validate.auth.pl in /var/local/hss/bin/authonly.pl and
-   new.svn.user.pl or populate **/var/local/submitty/instructors/valid** with a list of valid userids.  
-   If all valid users already have an account on the machine, one way to do this is: 
-
-   ```
-   ls /home > /var/local/instructors/valid`
-   ```
-
-6. Set up ssh keys for hwcron to be able to connect to the subversion server without a password  
-
-   ```
-   su hwcron
-   ssh-keygen -t rsa -b 4096 
-   ssh-copy-id hwcron@`_svnhost_    
-   ```
-   
-   _FIXME MAYBE?  That last line looks fishy, is that a formatting typo?_
-
-
-7. Add postgres to the shadow group on your database machine so that
-   it can access the system file for authentication
-
-   ```
-   adduser postgres shadow
-   ```
-
-
-
-
----
-
-_QUESTION:  Is the stuff below deprecated?  Should it be cut?_
-
-
-~~9. Customize paths in Docs/sample_bin/admin_scripts_setup if you are
-   not using the defaults and then run
-   ```Docs/sample_bin/admin_scripts_setup``` to install the scripts
-   used in account creation and apache configuration updates~~
-
-
-~~10. Edit /root/bin/top.txt and /root/bin/bottom.txt to make sure they
-    are pointed at the right path, using the right SSL keys, and have
-    any customizations you need.  (edit SSLCertificateFile,
-    SSLCertificateKeyFile, and comment out SSLCertificatChainFile in
-    bottom.txt if you are using a snakeoil certificate)~~
-
-
-~~11. Edit /root/bin/gen.middle to make sure $dir is set correctly, the
-    AuthName reflects what you use, and that the "require group" line
-    has the right group name for your course.~~
-
-
-~~12. From checked out GIT repository:  ~~
+4. From checked out GIT repository:
   
     ```cp Docs/sample_apache_config /etc/apache2/sites-available/submit-ssl.conf```  
 
@@ -97,8 +41,43 @@ _QUESTION:  Is the stuff below deprecated?  Should it be cut?_
 
     to enable the configurations.
 
+5. Edit the sites in /etc/apache2/sites-available/ to point to your SSL certificate(s).
+   (Using snake oil certificates will work, but you may run into problems with browsers not trusting them, so we recommend getting certificates from a recognized Certificate Authority.)
 
-~~13. Test apache config with:  `apache2ctl -t`~~
+6. You need to either comment out the system call to validate.auth.pl in /var/local/hss/bin/authonly.pl and
+   new.svn.user.pl or populate **/var/local/submitty/instructors/valid** with a list of valid userids.  
+   If all valid users already have an account on the machine, one way to do this is: 
 
-~~14. If everything looks ok, restart apache with:  `service apache2 restart`~~
+   ```
+   ls /home > /var/local/instructors/valid`
+   ```
 
+7. Set up ssh keys for hwcron to be able to connect to the subversion server without a password  
+
+   ```
+   su hwcron
+   ssh-keygen -t rsa -b 4096 
+   ssh-copy-id hwcron@_svnhost_    
+   ```
+
+8. Add postgres to the shadow group on your database machine so that
+   it can access the system file for authentication
+
+   ```
+   adduser postgres shadow
+   ```
+
+9. Edit /root/bin/top.txt and /root/bin/bottom.txt to make sure they
+    are pointed at the right path, using the right SSL keys, and have
+    any customizations you need.  (edit SSLCertificateFile,
+    SSLCertificateKeyFile, and comment out SSLCertificatChainFile in
+    bottom.txt if you are using a snakeoil certificate)
+
+
+10. Edit /root/bin/gen.middle to make sure $dir is set correctly, the
+    AuthName reflects what you use, and that the "require group" line
+    has the right group name for your course.~~
+
+11. Test apache config with:  `apache2ctl -t`~~
+
+12. If everything looks ok, restart apache with:  `service apache2 restart'
