@@ -33,12 +33,7 @@ complete.
 ### Partitioning the disk
 
 If this is a standalone machine with no other information on the disk,
-it is ok to let it unmount partitions that are not in use.
-
-If you are just setting up a machine for development, it is sufficient
-to select "Guided Partitioning" and accept the defaults
-
-If you are setting up a production machine, you may want to select
+it is ok to let it unmount partitions that are not in use.  You may want to select
 manual partitioning and set up more partitions to keep submissions
 from filling up the root partition.
 
@@ -73,4 +68,3 @@ interface for a fee.
 It is fine to select "OpenSSH Server" from the menu, but do not have
 it set up LAMP/Apache from the menu.  You will need more control over
 the options and will do it later.
-
