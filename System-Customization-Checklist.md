@@ -40,8 +40,8 @@ INSTRUCTIONS FOR THE SYS ADMIN OF A LIVE INSTALLATION._
    ```
    /var/lib/svn/
    ```
-
-   _FIXME: add notes about exclusions?  or other things to backup?_
+   You may want to back up more of /var/local/submitty to save configurations and logs, but be sure to exclude
+      /var/local/submitty/to_be_graded_batch and to_be_graded_interactive
 
 
 ### Capture cron error messages
@@ -115,10 +115,7 @@ INSTRUCTIONS FOR THE SYS ADMIN OF A LIVE INSTALLATION._
 
 ### Secure SSH
 
-    _QUESTION: DOES THIS MATERIAL BELONG HERE?, OR IN SEMI-AUTOMATED
-    INSTALL?, OR IS IT DEPRECATED?_
-
-   Edit /etc/ssh/sshd_config to use only stronger encryption sets
+   We encourage you to edit /etc/ssh/sshd_config to use only stronger encryption sets along the lines of:
 
    ```
    Protocol 2
@@ -147,73 +144,3 @@ INSTRUCTIONS FOR THE SYS ADMIN OF A LIVE INSTALLATION._
    if you normally expect a lot of ssh connections from a given host.
    You may also opt to whitelist addresses or networks that are
    allowed to connect more frequently.
-
-
-
-
-### Clean up Apache configs
-
-    _QUESTION: DOES THIS MATERIAL BELONG HERE?, OR IN SEMI-AUTOMATED
-    INSTALL?, OR IS IT DEPRECATED?_
-
-   You may wish to first disable or remove the default configurations
-   to prevent unintended access to the web server (don’t do this if
-   the default site is already in use)
-
-   ```
-   rm /etc/apache2/sites-enabled/000-default.conf 
-   rm /etc/apache2/sites-enabled/default-ssl.conf
-   rm /etc/apache2/sites-available/000-default.conf
-   rm /etc/apache2/sites-available/default-ssl.conf
-   ```
-
-   You may also want to comment out the directory specific portions of
-   ``` /etc/apache2/apache2.conf ``` so that you do not risk
-   configuration conflicts with your other configurations.  (Things
-   that begin with <Directory and end with </Directory>).
-
-
-   Edit ``` /etc/apache2/conf-enabled/security.conf ``` and set the
-   following options to limit the information the server gives to
-   potential hackers:
-
-   ```
-   ServerTokens Prod
-   ServerSignature Off
-   ```
-
-
-### Set Apache to use PAM (Pluggable Authentication Module) for authentication
-
-    _QUESTION: DOES THIS MATERIAL BELONG HERE?, OR IN SEMI-AUTOMATED
-    INSTALL?, OR IS IT DEPRECATED?_
-
-   Create/edit ``` /etc/pam.d/httpd ``` with something along the lines of
-
-   ```
-   #%PAM-1.0
-   auth required pam_unix.so
-   account required pam_unix.so
-   ```
-
-
-### Edit PHP Settings
-
-    _QUESTION: DOES THIS MATERIAL BELONG HERE?, OR IN SEMI-AUTOMATED
-    INSTALL?, OR IS IT DEPRECATED?_
-
-    _RESPONSE (Matt): We want to keep this and disable certain functions within apache2/php.ini (like exec) while leaving it default in cgi/php.ini I think_
-
-   Edit these files:
-
-   ```
-   /etc/php5/cgi/php.ini 
-   /etc/php5/apache2/php.ini 
-   ```
-
-   Find the entry for disable_functions and prepend the list of disabled functions with:
-
-   ```popen,pclose,proc_open,chmod,php_real_logo_guid,php_egg_logo_guid,php_ini_scanned_files,php_ini_loaded_file,readlink,symlink,link,set_file_buffer,proc_close,proc_terminate,proc_get_status,proc_nice,getmyuid,getmygid,getmyinode,putenv,get_current_user,magic_quotes_runtime,set_magic_quotes_runtime,import_request_variables,ini_alter,stream_socket_client,stream_socket_server,stream_socket_accept,stream_socket_pair,stream_get_transports,stream_wrapper_restore,mb_send_mail,openlog,syslog,closelog,pfsockopen,posix_kill,apache_child_terminate,apache_get_modules,apache_get_version,apache_lookup_uri,apache_reset_timeout,apache_response_headers,virtual,system,phpinfo,exec,shell_exec,passthru,
-   ```
-
-
