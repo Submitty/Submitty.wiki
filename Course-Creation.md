@@ -143,7 +143,6 @@ The database for your course will be named `submitty_s16_csci1200`
 
    [sql file with database inserts]
    (../blob/master/TAGradingServer/data/inserts.sql)
-   _FIXME: is the above path actually used anywhere?
 
    (in /usr/local/submitty/GIT_CHECKOUT_HWserver/TAGradingServer/data by
    default)
