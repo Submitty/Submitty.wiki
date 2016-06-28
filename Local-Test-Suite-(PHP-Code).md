@@ -23,3 +23,5 @@ vendor/phpunit/phpunit/phpunit TEST_URL=https://192.168.56.103 --configuration t
 ```
 
 If you're using a different URL, you would need to change what ```TEST_URL``` points to.
+
+Right now, the testing relies on having specific data in the database from the [travis.sql](https://github.com/Submitty/Submitty/blob/master/tests/setup/travis.sql) file. 
