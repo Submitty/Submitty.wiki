@@ -1,13 +1,10 @@
 ### Users and Groups
 
-1. Create users for the instructor and TAs for this course:
+1. Make sure that `/var/local/instructors/valid` is up to date
 
-   _QUESTION: Do we need to add these new users to the list of valid
-   instructors in `/var/local/instructors/valid` ?  Should we suggest
-   they repeat that step?_
-
-
-2. Create a new groups for this course:
+2. Create users for the instructor and TAs for this course:
+ 
+3. Create a new groups for this course:
 
    _FIXME: add these instructions._
 
@@ -16,7 +13,7 @@
    documentation._
 
 
-3. Add the instructors and TAs into the course group:
+4. Add the instructors and TAs into the course group:
 
    ```
    adduser instructor course01
@@ -25,14 +22,14 @@
 
    _FIXME: might need to update this_
 
-4. Add special users `hwphp` and `hwcron` to the `course01_tas_www` group:
+5. Add special users `hwphp` and `hwcron` to the `course01_tas_www` group:
 
    ```
    adduser hwphp course01_tas_www
    adduser hwcron course01_tas_www
    ```
 
-4. Add the instructor (and head TA) to the course_builders group:
+6. Add the instructor (and head TA) to the course_builders group:
 
    ```
    adduser instructor course_builders
@@ -41,7 +38,7 @@
    _FIXME: document what access is allowed to people in this group._
 
 
-5. Give limited sudo to instructors and head TAs.  Update the sudoers file using
+7. Give limited sudo to instructors and head TAs.  Update the sudoers file using
    `visudo` and add an entry at the end:
 
    ```
@@ -51,7 +48,7 @@
    _FIXME: document what access/operations are allowed to these people.
 
 
-6. OPTIONAL: It has been helpful to create a dummy student account for
+8. OPTIONAL: It has been helpful to create a dummy student account for
    each instructor for testing purposes (e.g. `doej-stu`).
 
    _FIXME: fill in these instructions._
@@ -116,7 +113,7 @@ The database for your course will be named `submitty_s16_csci1200`
    ```  
 
 
-4. If you need to wipe out the old course data drop the old database(s) with something like: 
+4. If you need to wipe out the old course data, make a backup of the database server in case of error and then drop the old database(s) with something like: 
 
    ``` 
    drop database submitty_s16_csci1200;
@@ -146,7 +143,8 @@ The database for your course will be named `submitty_s16_csci1200`
 
    [sql file with database inserts]
    (../blob/master/TAGradingServer/data/inserts.sql)
-   
+   _FIXME: is the above path actually used anywhere?
+
    (in /usr/local/submitty/GIT_CHECKOUT_HWserver/TAGradingServer/data by
    default)
 
