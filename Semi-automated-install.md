@@ -57,7 +57,7 @@ SIMILAR), ONCE WE HAVE REMOVED ALL OF THE MANY OUTDATED FILES NAMED
    ```
    su hwcron
    ssh-keygen -t rsa -b 4096 
-   ssh-copy-id hwcron@_svnhost_    
+   ssh-copy-id hwcron@<svnhost>    
    ```
 
 8. Add postgres to the shadow group on your database machine so that
