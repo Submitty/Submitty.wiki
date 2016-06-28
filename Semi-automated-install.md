@@ -27,40 +27,18 @@ SIMILAR), ONCE WE HAVE REMOVED ALL OF THE MANY OUTDATED FILES NAMED
    here... right?  Add some explanation?_
 
 
-4. Install your ssl certificates and update the apache configs in
-   /etc/apache2/sites-available/ to use them
+4. Edit the sites in /etc/apache2/sites-available/ to point to your SSL certificate(s).
+   (Using snake oil certificates will work, but you may run into problems with browsers not trusting them, so we recommend getting certificates from a recognized Certificate Authority.)
 
-   _FIXME: Where do we describe the requirements for SSL certificates?
-   (# of certificates, & reason for requiring, etc.)_
-
-
-5. Edit **/etc/pam.d/common-password** to set your password
-   requirements On the first line of the "Primary" block, use
-   something along the lines of:
-
-   ``` 
-   password requisite pam_passwdqc.so min=disabled,disabled,15,12,12 similar=deny enforce=everyone retry=3
-   ``` 
-
-   _FIXME: Duplicate with info in 
-   [System Customization Checklist]
-   (System-Customization-Checklist)
-   More details are in other location...?
-
-
-6. Populate **/var/local/submitty/instructors/valid** with a list of valid
-   userids.  If all valid users already have an account on the
-   machine, one way to do this is: 
+5. You need to either comment out the system call to validate.auth.pl in /var/local/hss/bin/authonly.pl and
+   new.svn.user.pl or populate **/var/local/submitty/instructors/valid** with a list of valid userids.  
+   If all valid users already have an account on the machine, one way to do this is: 
 
    ```
    ls /home > /var/local/instructors/valid`
    ```
 
-   _QUESTION: Does this step allow login with system password instead
-   of RCS/PAM password?_
-
-
-7. Set up ssh keys for hwcron to be able to connect to the subversion server without a password  
+6. Set up ssh keys for hwcron to be able to connect to the subversion server without a password  
 
    ```
    su hwcron
@@ -71,7 +49,7 @@ SIMILAR), ONCE WE HAVE REMOVED ALL OF THE MANY OUTDATED FILES NAMED
    _FIXME MAYBE?  That last line looks fishy, is that a formatting typo?_
 
 
-8. Add postgres to the shadow group on your database machine so that
+7. Add postgres to the shadow group on your database machine so that
    it can access the system file for authentication
 
    ```
