@@ -3,7 +3,7 @@ Ubuntu 14.04 64-bit Server.  We are working towards support for Ubuntu
 16.04.  (We use the server edition of Ubuntu because it saves a lot of disk
 space and doesn't include a lot of extra packages which will require
 more frequent updates.  You also have more options in some cases, and
-you can always add a GUI to it after the fact.)
+you can always add a graphical display manager to it after the fact if needed.)
 
 After selecting your language, you can generally just select "Install
 Ubuntu Server".  (If you find you have hardware compatibility issues,
