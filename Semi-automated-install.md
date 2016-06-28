@@ -91,7 +91,7 @@ SIMILAR), ONCE WE HAVE REMOVED ALL OF THE MANY OUTDATED FILES NAMED
    If all valid users already have an account on the machine, one way to do this is: 
 
    ```
-   ls /home > /var/local/instructors/valid`
+   ls /home > /var/local/sumitty/instructors/valid`
    ```
 
 10. Set up ssh keys for hwcron to be able to connect to the subversion server without a password  
@@ -102,7 +102,7 @@ SIMILAR), ONCE WE HAVE REMOVED ALL OF THE MANY OUTDATED FILES NAMED
    ssh-copy-id hwcron@<svnhost>    
    ```
 
-11. Add postgres to the shadow group on your database machine so that
+11. Add the postgres user to the shadow group on your database machine so that
    it can access the system file for authentication
 
    ```
