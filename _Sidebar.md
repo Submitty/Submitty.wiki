@@ -11,7 +11,7 @@
 - [Coding Style Guide]  (Coding-Style-Guide)
 - [Local Test Suite (C++ code)]  (Local-Test-Suite)
 - [Local Test Suite (PHP code)]  (Local-Test-Suite-(PHP-Code))
-- [Travis CI (php code)]  (Travis-CI)
+- [Travis CI]  (Travis-CI)
 
 
 ### [SYSTEM ADMINISTRATOR] (SYSTEM-ADMINISTRATOR)
