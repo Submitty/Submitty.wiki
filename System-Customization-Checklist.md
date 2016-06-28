@@ -68,19 +68,13 @@ INSTRUCTIONS FOR THE SYS ADMIN OF A LIVE INSTALLATION._
 
 ### Set password policy
 
-
-   _FIXME: Duplicates info with 
-   [Semi Automated Install]
-   (Semi-automated-install),
-   but more info here..._
- 
    It is a good idea to enforce strong passwords and password aging
    Edit /etc/login.defs to set default password and account expiration
    and set the umask to block world readable/writable files by default
    (search for the keywords and update the values after them)
 
    ```     
-   UMASK 026
+   UMASK 027
 
    PASS_MAX_DAYS   730
    PASS_MIN_DAYS   0
