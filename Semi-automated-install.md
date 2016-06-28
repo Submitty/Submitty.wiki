@@ -76,8 +76,8 @@ SIMILAR), ONCE WE HAVE REMOVED ALL OF THE MANY OUTDATED FILES NAMED
 
 10. Edit /root/bin/gen.middle to make sure $dir is set correctly, the
     AuthName reflects what you use, and that the "require group" line
-    has the right group name for your course.~~
+    has the right group name for your course.
 
-11. Test apache config with:  `apache2ctl -t`~~
+11. Test apache config with:  `apache2ctl -t`
 
 12. If everything looks ok, restart apache with:  `service apache2 restart'
