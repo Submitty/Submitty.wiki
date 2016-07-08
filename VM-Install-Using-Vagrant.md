@@ -102,7 +102,7 @@
 
    * From a web browser (Chrome, Firefox, IE, etc.) on your host
      computer, go to:  
-     https://192.168.56.101/index.php?semester=s16&course=csci1100  
+     https://192.168.56.101/index.php?semester=f16&course=csci1100  
      Edit the semester and course url variables to access other courses.
 
    * NOTE: You will probably be warned that this is a security risk.
@@ -158,7 +158,7 @@
     | postgres | postgres |
 
 
-10. The VM has the following three courses by default and they are all part of semester `s16`:
+10. The VM has the following three courses by default and they are all part of semester `f16`:
 
     _FIXME:  This will change to "python course", "c++ course", "java course", etc._
 
