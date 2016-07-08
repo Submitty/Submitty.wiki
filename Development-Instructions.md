@@ -58,8 +58,6 @@ branch).
 
    ```
 
-   _FIXME:  PATH WILL CHANGE...  move all installation scripts to .setup_
- 
 ---
 
 * If you've changed the C++ code for the testing and autograding
