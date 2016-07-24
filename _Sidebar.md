@@ -8,6 +8,7 @@
 ### [DEVELOPER]  (DEVELOPER)
 - [VM Install using Vagrant] (VM-Install-Using-Vagrant)
 - [Development Instructions] (Development-Instructions)
+- [JSON Configuration Files] (JSON-Configuration-Files)
 - [Coding Style Guide]  (Coding-Style-Guide)
 - [Local Test Suite (C++ code)]  (Local-Test-Suite)
 - [Local Test Suite (PHP code)]  (Local-Test-Suite-(PHP-Code))
