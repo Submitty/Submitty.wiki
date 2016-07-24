@@ -70,6 +70,15 @@ The \* would be equivalent to the ```assignment_id``` field in ```class.json``` 
     "ta_pts": 42,
     "total_pts": 50,
     "num_testcases": 3,
+    // [Integer|1] Number of parts for submission, each part gets its own submission bucket
+    "num_parts": 3,
+    // [Array(String)|[]] Names for each part. If not set, defaults to "Part #" where # is the part number
+    "part_names": [
+        // [String] name for a given part to be shown in the upload zone for that part
+        "Part 1",
+        "Part 2",
+        "Part 3"
+    ],
     // [Array(Objects)|[]] array of test cases that represent how the assignment will be auto-graded
     "testcases": [
         {
