@@ -8,7 +8,7 @@ The system relies on several JSON data files to function. These files should com
 
 **submission.json**: All data about a specific user submission [{results}/hw1/smithj/1/submission.json]
 
-**form.\<gradeable_id\>.json**: The last set of data exported from the "Gradeable" form when a gradeable is created/updated. These files may be imported in bulk from the "Import From JSON" option. [{config}/form/form.\<gradeble_id\>.json] 
+**form_\<gradeable_id\>.json**: The last set of data exported from the "Gradeable" form when a gradeable is created/updated. These files may be imported in bulk from the "Import From JSON" option. [{config}/form/form_\<gradeble_id\>.json] 
 
 **.grade.timestamp**: Timestamp data about a specific user submission [{results}/hw1/smithj/1/submission.json
 
@@ -26,83 +26,82 @@ The system relies on several JSON data files to function. These files should com
     "assignments": [
         {
             // [String] id of the assignment, should match the id of a created gradeable in TA Grading. 
-            // If this is missing, skip assignment
+           // If this is missing, skip assignment
             "assignment_id": "hw1",
             // [String|""] name of the assignment. 
             "assignment_name": "Homework 1",
-            "released": "boolean for if normal users can submit to this assignment"
-            "ta_grade_released": "boolean for if to show TA grade details on submission"
-            "due_date": "string timestamp for when assignment is due. Ex: 2016-07-22  23:59:59.0"
+            // [Boolean|false] is the assignment available for submission by non dev team users
+            "released": true,
+            // [Boolean|false] is the user allowed to see the TA grade details for assignment (if it exists)
+            "ta_grade_released": "boolean for if to show TA grade details on submission",
+            // [String] Due date of the assignment
+            "due_date": "2016-07-22  23:59:59.0"
         }
     ],
-    "ta_grades": "boolean for if any TA grades should be shown, regardless of individual assignment settings. defaults to true",
-    "grade_summary": "boolean for showing rainbow grades to the user. defaults to true",
-    "download_readme": "boolean for allowing to download the readme. Not currently used anywhere in the system.",
-    "download_files": "boolean for allowing users to download all files in a submission. defaults to false."
-
+    // [Boolean|true] should any TA grades be displayed to the user (overrides setting for individual assignments)
+    "ta_grades": true,
+    // [Boolean|true] should the rainbow grades chart be displayed to the user
+    "grade_summary": true,
+    // [Boolean|false] doesn't do anything
+    "download_readme": false,
+    // [Boolean|false] sets whether user can download files from a given version of a submitted assignment
+    "download_files": false
 }
 ```
 
 ## \*_assignment_config.json
+The \* would be equivalent to the ```assignment_id``` field in ```class.json``` as well as the ```id``` field in this json file. This file is generated when you build an assignment from it's ```config.json``` file.
 ```
 {
-	"id": "Id of the asisgnment, corresponds to \* in filename as well as corresponding id in class.json",
-	"assignment_message": "Message to show to the user above any submission results",
-	"max_submissions": 20,
-	"max_submission_size": 100000,
-	"auto_pts": 8,
-	"points_visible": 8,
-	"ta_pts": 42,
-	"total_pts": 50,
-	"num_testcases": 3,
-	"testcases": [
-	{
-		"title": "Test 1 README",
-		"details": "",
-		"points": 2,
-		"hidden": false,
-		"extracredit": false,
-		"visible": true,
-		"points_visible": false,
-	},
-	{
-		"title": "Test 2 Compilation",
-		"details": "",
-		"points": 3,
-		"hidden": false,
-		"extracredit": false,
-		"visible": true,
-		"points_visible": false,
-	},
-	{
-		"title": "Test 3 left justify example",
-		"details": "./justify.exe example.txt output.txt 16 flush_left",
-		"points": 3,
-		"hidden": false,
-		"extracredit": false,
-		"visible": true,
-		"points_visible": false,
-	} ]
+    // [String] assignment id, should match the first part of the filename as well as field in class.json
+    "id": "hw01",
+    // [String|""] message to show to the user above any of their submission results
+    "assignment_message": "Be sure to upload the assignment to the right bucket to get full credit",
+    // [int|20] max number of submissions allowed by the server for an assignment before user 
+    // would lose credit for each additional submission attempt
+    "max_submissions": 20,
+    // [Numeric] max size of the submission of all files added together. for zips, we open the zip 
+    //and add up the size of all contained files
+    "max_submission_size": 100000,
+    "auto_pts": 8,
+    "points_visible": 8,
+    "ta_pts": 42,
+    "total_pts": 50,
+    "num_testcases": 3,
+    // [Array(Objects)|[]] array of test cases that represent how the assignment will be auto-graded
+    "testcases": [
+        {
+            // [String|""] Name of the test case to be displayed to the user
+            "title": "Test 1 README",
+            // [String|""] Additional details about the test such as command used to run the test case 
+            "details": "",
+            // [Numeric|0] How many points is this test case worth
+            "points": 2,
+            // [Boolean|false] Is the results (including score) hidden from the user
+            "hidden": false,
+            // [Boolean|false] Is this test case worth extra credit or regular credit
+            "extracredit": false,
+            // [Boolean|true] Doesn't do anything?
+            "visible": true,
+            // [Boolean|true] Doesn't do anything?
+            "points_visible": true
+        }
+    ]
 }
-
 ```
 
 ## user_assignment_settings.json
 ```
 {
-    "active_assignment": "current active assignment. should be >= 0 where 0 is 'cancelled assignment' and > 0 are valid submissions",
+    // [Integer] What's the active version of the assignment, a 0 signifies that it's been cancelled
+    "active_assignment": 1,
+    // [Array(Objects)|[]] history of the active version changes that a user has done. This is ordered earliest to latest.
     "history": [
         {
+            // [Integer] Version that user had changed to
             "version": 1,
+            // [String] Timestamp of when user changed to this particular version
             "time": "2016-07-24 12:05:35"
-        },
-        {
-            "version": 2,
-            "time": "2016-07-24 12:06:47"
-        },
-        {
-            "version": 3,
-            "time": "2016-07-24 12:11:49"
         }
     ]
 }
@@ -165,8 +164,8 @@ The system relies on several JSON data files to function. These files should com
     "text-label-1": "Completeness",
     "opt-ta-messg": "no",
     "section-type": "reg-section",
-    "date_grade": "07\/24\/2016 11:00:00",
-    "date_released": "07\/24\/2016 11:00:00",
+    "date_grade": "07/24/2016 11:00:00",
+    "date_released": "07/24/2016 11:00:00",
     "gradeable-buckets": "exam",
     "minimum-grading-group": "2"
 }
@@ -179,7 +178,7 @@ The system relies on several JSON data files to function. These files should com
   "assignment_deadline"            : "Fri Jul 22 23:59:59 EDT 2016",
   // [String] Timestamp for when this version was submitted
   "submission_time"                : "Sun Jul 24 12:11:49 EDT 2016",
-  // [int] Days the version is late (difference between deadline and submission time, rounded up to next day)
+  // [Integer] Days the version is late (difference between deadline and submission time, rounded up to next day)
   "days_late_(before_extensions)"  : "2",
   // [String] timestamp on when the version entered the grading queue
   "queue_time"                     : "Sun Jul 24 12:11:49 EDT 2016",
