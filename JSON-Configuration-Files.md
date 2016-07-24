@@ -30,6 +30,8 @@ The system relies on several JSON data files to function. These files should com
             "assignment_id": "hw1",
             // [String|""] name of the assignment. 
             "assignment_name": "Homework 1",
+            // [Boolean|false] is the assignment using SVN or normal upload
+            "svn_checkout": false,
             // [Boolean|false] is the assignment available for submission by non dev team users
             "released": true,
             // [Boolean|false] is the user allowed to see the TA grade details for assignment (if it exists)
