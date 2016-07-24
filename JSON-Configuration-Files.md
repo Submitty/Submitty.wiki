@@ -1,4 +1,4 @@
-The system relies on several JSON data files to function. These files should compose of all the necessary information to display anything to the user (with the exception of test-specific data files). For demonstration purposes we assume the system has a user "smithj" and assignment "hw1". We give all paths relative to the root of a given course (ex: ```/var/local/submitty/f16/csci1100/```). Listed are first the JSON files and then examples of these JSON files. Each line is preceded by a comment in the structure of ```// [type|required/optional(|default)] comment``` (default may be omitted from some fields)
+The system relies on several JSON data files to function. These files should compose of all the necessary information to display anything to the user (with the exception of test-specific data files). For demonstration purposes we assume the system has a user "smithj" and assignment "hw1". We give all paths relative to the root of a given course (ex: ```/var/local/submitty/f16/csci1100/```). Listed are first the JSON files and then examples of these JSON files. Each line is preceded by a comment in the structure of ```// [type|default] comment```
 
 **class.json**: Data regarding class as a whole [{config}/class.json]
 
@@ -13,16 +13,21 @@ The system relies on several JSON data files to function. These files should com
 ## class.json
 ```
 {
-    // array of user ids that are 'dev team' and can see/submit to unopened assignments
+    // [Array(String)|[]] array of user ids that are 'dev team' and can see/submit to unopened assignments
     "dev_team": [
         "doej",
         "clarkd"
     ],
+    // [String|""] 
     "upload_message": "Message to display above the upload area to the user."
+    // [Array(Object)|[]] Array of objects that represent an assignment in the system
     "assignments": [
         {
-            "assignment_id": "id of the assignment, should match the id of a created gradeable",
-            "assignment_name": "Name of homework to show to user in assignment select and page",
+            // [String] id of the assignment, should match the id of a created gradeable in TA Grading. 
+            // If this is missing, skip assignment
+            "assignment_id": "hw1",
+            // [String|""] name of the assignment. 
+            "assignment_name": "Homework 1",
             "released": "boolean for if normal users can submit to this assignment"
             "ta_grade_released": "boolean for if to show TA grade details on submission"
             "due_date": "string timestamp for when assignment is due. Ex: 2016-07-22  23:59:59.0"
