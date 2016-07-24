@@ -8,7 +8,7 @@ The system relies on several JSON data files to function. These files should com
 
 **submission.json**: All data about a specific user submission [{results}/hw1/smithj/1/submission.json]
 
-**form.[gradeable_id].json**: The last set of data exported from the "Gradeable" form when a gradeable is created/updated. These files may be imported in bulk from the "Import From JSON" option. [{config}/form/form.<gradeble_id>.json] 
+**form.\<gradeable_id\>.json**: The last set of data exported from the "Gradeable" form when a gradeable is created/updated. These files may be imported in bulk from the "Import From JSON" option. [{config}/form/form.\<gradeble_id\>.json] 
 
 **.grade.timestamp**: Timestamp data about a specific user submission [{results}/hw1/smithj/1/submission.json
 
