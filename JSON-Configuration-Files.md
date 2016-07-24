@@ -139,13 +139,21 @@ The system relies on several JSON data files to function. These files should com
 ## .grade.timestamp
 ```
 {
-  "assignment_deadline"            : "Timestamp for when homework is due",
-  "submission_time"                : "Timestamp for when homework was submitted",
-  "days_late_(before_extensions)"  : "Number of late days used for a homework (difference between deadline and submission time)",
-  "queue_time"                     : "Timestamp for when homework entered the grading queue",
-  "grading_began"                  : "Timestamp for when homework started begin graded",
-  "wait_time"                      : "time in seconds for how long homework was in the grading queue",
-  "grading_finished"               : "Timestamp for when homework was finished being graded",
-  "grade_time"                     : "Time spent being graded"
+  // [String] Timestamp for when the assignment is due
+  "assignment_deadline"            : "Fri Jul 22 23:59:59 EDT 2016",
+  // [String] Timestamp for when this version was submitted
+  "submission_time"                : "Sun Jul 24 12:11:49 EDT 2016",
+  // [int] Days the version is late (difference between deadline and submission time, rounded up to next day)
+  "days_late_(before_extensions)"  : "2",
+  // [String] timestamp on when the version entered the grading queue
+  "queue_time"                     : "Sun Jul 24 12:11:49 EDT 2016",
+  // [String] timestamp on when the version left the grading queue and started being graded
+  "grading_began"                  : "Sun Jul 24 12:11:50 EDT 2016",
+  // [String] number of seconds that the assignment was in the queue
+  "wait_time"                      : "1 seconds",
+  // [String] timestamp when grading for the version was finished
+  "grading_finished"               : "Sun Jul 24 12:11:50 EDT 2016",
+  // [String] number of seconds that the assignment took to be graded
+  "grade_time"                     : "0 seconds"
 }
 ```
