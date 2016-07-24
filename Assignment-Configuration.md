@@ -80,19 +80,53 @@
    copied to the temporary directory for running/testing the code.
 
 ## Writing a test case
+Below is an example of the three main types of test cases. All the different types of validation are not shown.
+```
+{
+    "type" : "FileExists",
+    "title" : "README",
+    "filename" : "README.txt",
+    "points" : 2
+},
+{
+    "type" : "Compilation",
+    "title" : "Compilation",
+    "command" : "/usr/bin/clang++ -Wall -o a.out -- *.cpp",
+    "executable_name" : "a.out",
+    "points" : 3
+},
+{
+    "title" : "Regular char by char comparision",
+    "details" : "./byChar.exe input.txt output.txt",
+    "command" : "./a.out CatBreeds.txt output.txt",
+    "points" : 4,
+    // Array of validations to run against the output of the executed command.
+    "validation" : [
+        {
+            "method" : "myersDiffbyLinebyChar",
+            "filename" : "output.txt",
+            "instructor_file" : "inst_output.txt",
+            "deduction" : 1.0
+        },
+    ]
+}
+```
 These are the available ways to have test cases:
-Types of tests:
-* FileExists
-* Compilation
-* Validation
+### Types of tests:
+* FileExists - Simple check for file existance
+* Compilation - Compiles the code and checks for warnings/errors from the compiler and the existance of the file specified in ```executable_name``` (for C++ and Java)
+* Validation - Validate the output of running student code in some way (see below)
 
 These are specified in the "type" field in the config.json file. If no type is specified it defaults to using validation. If validation is specified, then you must also specify a "validation" field which is an array of validation methods where at least "method" and "filename" are specified with optionally "instructor_file" and "deduction".
 
-Methods for Validation:
+### Methods for Validation:
+These first four methods only require that you specify a filename.
 * warnIfNotEmpty - Will throw a warning, but not cause the test to fail if the specified file is not empty
 * errorIfNotEmpty - Will cause the test to fail if the specified file is not empty
 * warnIfEmpty - Will throw a warning, but not cause the test to fail if the specified file is empty
 * errorIfEmpty - Will cause the test to fail if the specified file is empty
+
+These methods require a filename, instructor_file and optionally a deduction to be applied against the percentage of the file that is different.
 * myersDiffbyLinebyWord - Runs the diff on a line by line basis focusing only on whole words being different
 * myersDiffbyLineNoWhite - Runs the diff ignoring white space?
 * myersDiffbyLine - Runs the diff on a line by line basis marking only the lines as different, not the exact contents that are different
@@ -100,4 +134,7 @@ Methods for Validation:
 * myersDiffbyLinebyCharExtraStudentOutputOk  - Same as the above diff, but ignores extra lines that are in the student's output that aren't in the expected output
 * diffLineSwapOk - Runs the diff, but allows the order of lines to be different between expected and the actual
 
-
+The two methods are available only when running a java program (and using the associated JARS):
+* EmmaCoverageReportGrader
+* JUnitTestGrader
+* MultipleJUnitTestGrader
