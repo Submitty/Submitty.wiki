@@ -54,23 +54,6 @@
    [grading/seccomp_functions.cpp]
    (../blob/master/grading/seccomp_functions.cpp)  
 
-Types of tests:
-* FileExists
-* Compilation
-* Validation
-
-Methods for Validation:
-* warnIfNotEmpty - Will throw a warning, but not cause the test to fail if the specified file is not empty
-* errorIfNotEmpty - Will cause the test to fail if the specified file is not empty
-* warnIfEmpty - Will throw a warning, but not cause the test to fail if the specified file is empty
-* errorIfEmpty - Will cause the test to fail if the specified file is empty
-* myersDiffbyLinebyWord - Runs the diff on a line by line basis focusing only on whole words being different
-* myersDiffbyLineNoWhite - Runs the diff ignoring white space?
-* myersDiffbyLine - Runs the diff on a line by line basis marking only the lines as different, not the exact contents that are different
-* myersDiffbyLinebyChar - Runs the diff on a line by line basis marking the exact characters that differ
-* myersDiffbyLinebyCharExtraStudentOutputOk  - Same as the above diff, but ignores extra lines that are in the student's output that aren't in the expected output
-* diffLineSwapOk - Runs the diff, but allows the order of lines to be different between expected and the actual
-
 5. If running/testing the assignment requires input text (or similar)
    files, place them in a ```test_input``` directory.  After
    compilation is completed, these files will be copied into the
@@ -96,6 +79,25 @@ Methods for Validation:
    After compilation is completed, only the executable files are
    copied to the temporary directory for running/testing the code.
 
+## Writing a test case
+These are the available ways to have test cases:
+Types of tests:
+* FileExists
+* Compilation
+* Validation
 
+These are specified in the "type" field in the config.json file. If no type is specified it defaults to using validation. If validation is specified, then you must also specify a "validation" field which is an array of validation methods where at least "method" and "filename" are specified with optionally "instructor_file" and "deduction".
+
+Methods for Validation:
+* warnIfNotEmpty - Will throw a warning, but not cause the test to fail if the specified file is not empty
+* errorIfNotEmpty - Will cause the test to fail if the specified file is not empty
+* warnIfEmpty - Will throw a warning, but not cause the test to fail if the specified file is empty
+* errorIfEmpty - Will cause the test to fail if the specified file is empty
+* myersDiffbyLinebyWord - Runs the diff on a line by line basis focusing only on whole words being different
+* myersDiffbyLineNoWhite - Runs the diff ignoring white space?
+* myersDiffbyLine - Runs the diff on a line by line basis marking only the lines as different, not the exact contents that are different
+* myersDiffbyLinebyChar - Runs the diff on a line by line basis marking the exact characters that differ
+* myersDiffbyLinebyCharExtraStudentOutputOk  - Same as the above diff, but ignores extra lines that are in the student's output that aren't in the expected output
+* diffLineSwapOk - Runs the diff, but allows the order of lines to be different between expected and the actual
 
 
