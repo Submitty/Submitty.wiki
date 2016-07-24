@@ -138,6 +138,40 @@ The system relies on several JSON data files to function. These files should com
 }
 ```
 
+## form.[gradeable_id].json
+```
+{
+    "gradeable_id": "gradeable1",
+    "gradeable_title": "Gradeable 1",
+    "ta_instructions": "Recursion must be used in each response.",
+    "team-assignment": "no",
+    "gradeable-type": "Numeric",
+    "num-numeric-items": "5",
+    "num-text-items": "1",
+    "numeric-label-0": "0",
+    "max-score-0": "0",
+    "numeric-label-1": "1",
+    "max-score-1": "25",
+    "numeric-label-2": "2",
+    "max-score-2": "25",
+    "numeric-label-3": "3",
+    "max-score-3": "25",
+    "numeric-label-4": "4",
+    "max-score-4": "25",
+    "numeric-label-5": "5",
+    "max-score-5": "5",
+    "numeric-extra-5": "",
+    "text-label-0": "0",
+    "text-label-1": "Completeness",
+    "opt-ta-messg": "no",
+    "section-type": "reg-section",
+    "date_grade": "07\/24\/2016 11:00:00",
+    "date_released": "07\/24\/2016 11:00:00",
+    "gradeable-buckets": "exam",
+    "minimum-grading-group": "2"
+}
+```
+
 ## .grade.timestamp
 ```
 {
