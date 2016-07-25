@@ -137,5 +137,5 @@ These methods require a filename, instructor_file and optionally a deduction to 
 The two methods are available only when running a java program (and using the associated JARS):
 * EmmaCoverageReportGrader - This uses the additional field ```coverage_threshold``` to compare against for test success
 * EmmaInstrumentationGrader
-* JUnitTestGrader - This uses the additional field ```num_tests``` for the number of JUnit tests that are run against
-* MultipleJUnitTestGrader
+* JUnitTestGrader - This is for when running a test file directly through JUnit. The ```num_tests``` field should be defined as the expected number of JUnit tests to be run.
+* MultipleJUnitTestGrader - This should used when using the provided TestRunner command which when passed a folder scans through and runs JUnit programmatically on files
