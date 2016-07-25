@@ -118,11 +118,17 @@ The \* would be equivalent to the ```assignment_id``` field in ```class.json``` 
 }
 ```
 
+Proposed changes:
+* change ```active_assignment``` to ```active_version```
+
 ## submission.json
 ```
 {
     "submission_number": 1,
-    "points_awarded": 25,
+    "points_awarded": 0,
+    "nonhidden_points_awarded": 0,
+    "extra_credit_points_awarded": 0,
+    "non_extra_credit_points_awarded": 0,
     "submission_time": "2012-07-08 11:59:0.0",
     "testcases": [
         {
