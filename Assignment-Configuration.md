@@ -135,6 +135,7 @@ These methods require a filename, instructor_file and optionally a deduction to 
 * diffLineSwapOk - Runs the diff, but allows the order of lines to be different between expected and the actual
 
 The two methods are available only when running a java program (and using the associated JARS):
-* EmmaCoverageReportGrader
-* JUnitTestGrader
+* EmmaInstrumentationGrader
+* EmmaCoverageReportGrader - This uses the additional field ```coverage_threshold``` to compare against for test success
+* JUnitTestGrader - This uses the additional field ```num_tests``` for the number of JUnit tests that are run against
 * MultipleJUnitTestGrader
