@@ -70,17 +70,25 @@
      vagrant up --no-provision
      ```
 
+   * If you just want to restart the VM (same as halt/up), type:
+     ```
+     vagrant reload
+     ```
+
      The `--no-provision` argument is required so that Vagrant doesn't
      try to rebuild the whole VM from scratch (and may also cause
      problems with the networking configuration).
+
+     If you wish to rebuild part of the VM (such as users, all courses,
+     etc.), you should use the --provision flag. This is will be faster
+     than using destroy/up combination.
 
      NOTE: when resuming work, you may see this warning several
      times, `default: Warning: Remote connection
      disconnect. Retrying..  .` These warnings are not harmful and can
      be ignored.
 
-
-6. To completely delete the virtual machine (and start over from
+6. To completely delete the virtual machine (such as to start over from
    scratch with a fresh VM), type:
 
    ```
@@ -92,8 +100,6 @@
    ```
    vagrant up
    ```
-
-
 
 
 7. When the VM is "up", you can go visit the homework submission
