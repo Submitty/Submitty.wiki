@@ -16,10 +16,23 @@ branch).
 
 *  If you've changed any of the setup instructions
    (CONFIGURE_SUBMITTY.sh, INSTALL_SUBMITTY.sh, install_system.sh,
-   etc.), you must do a full re-install to test those changes.  Exit
-   the VM, and from the Submitty git repository on your host machine,
-   run:
+   etc.), you will have to re-setup your VM. You should be able to
+   just reprovision your machine by exitting the VM and running the
+   following command from the Submitty git repository:
 
+   ```
+   vagrant reload --provision
+   ```
+
+   If the vagrant box is not running, you would run the command:
+   
+   ```
+   vagrant up --provision
+   ```
+
+   If something appears to be broken on the VM, it might be best to completely
+   start over by running the following commands:
+  
    ```
    vagrant destroy
    vagrant up
