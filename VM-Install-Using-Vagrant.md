@@ -7,8 +7,7 @@
 2. Enable [Virtualization](http://tinyurl.com/enable-virtualization)
 
 
-3. Download and install [Virtual Box](https://www.virtualbox.org/) and
-   [Vagrant](https://www.vagrantup.com).
+3. Download and install [Virtual Box](https://www.virtualbox.org/), [Vagrant](https://www.vagrantup.com), and [vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest) (optional, but helpful for guest additions).
 
    These versions and "host" operating system combinations have been
    tested:
