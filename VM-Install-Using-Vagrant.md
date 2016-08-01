@@ -104,7 +104,7 @@
 
 7. When the VM is "up", you can go visit the homework submission
    website.
-
+   
    * From a web browser (Chrome, Firefox, IE, etc.) on your host
      computer, go to:  
      https://192.168.56.101/index.php?semester=f16&course=csci1100  
@@ -127,8 +127,7 @@
      https://github.com/Submitty/Submitty/tree/master/sample_files/sample_submissions
 
    * Similarly, the TA grading website can be accessed with this URL:  
-     https://192.168.56.103/index.php?course=csci1100
-
+     https://192.168.56.103/index.php?semester=f16&course=csci1100
 
    * These URLS are configured:  
      https://192.168.56.101 (submission)  
