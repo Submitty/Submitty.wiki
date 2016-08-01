@@ -96,7 +96,9 @@ branch).
 
   Or re-run the BUILD script for all courses:
 
-  _FILL IN THESE INSTRUCTIONS_
+  ```
+  for s in /var/local/submitty/courses/*; do for c in `ls $s`; do ${s}/${c}/BUILD_${c}.sh; done; done
+  ```
 
   And see also [ Batch Regrade Homeworks ]
   (Batch-Regrade-Homework)
