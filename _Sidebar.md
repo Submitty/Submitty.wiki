@@ -8,6 +8,7 @@
 ### [DEVELOPER]  (DEVELOPER)
 - [VM Install using Vagrant] (VM-Install-Using-Vagrant)
 - [Development Instructions] (Development-Instructions)
+- [Log Files]  (Log-Files)
 - [JSON Configuration Files] (JSON-Configuration-Files)
 - [Coding Style Guide]  (Coding-Style-Guide)
 - [Local Test Suite (C++ code)]  (Local-Test-Suite)
