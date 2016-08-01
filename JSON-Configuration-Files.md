@@ -1,55 +1,28 @@
-The system relies on several JSON data files to function. These files should compose of all the necessary information to display anything to the user (with the exception of test-specific data files). For demonstration purposes we assume the system has a user "smithj" and assignment "hw1". We give all paths relative to the root of a given course (ex: ```/var/local/submitty/f16/csci1100/```). Listed are first the JSON files and then examples of these JSON files. Each line is preceded by a comment in the structure of ```// [type|default] comment```
+The system configuration and state are stored in several different
+types of JSON data files.  demonstration purposes we assume the system
+has a user "smithj" and assignment "hw1".  The examples below are
+relative to a top level course path
+```/var/local/submitty/f16/csci1100/```, for assignment ```hw1``` and
+student ```smithj```. Listed are first the JSON files and then
+examples of these JSON files.
 
-**class.json**: Data regarding class as a whole [{config}/class.json]
+Each line is preceded by a comment in the structure of ```//
+[type|default] comment```
 
-**\*_assignment_config.json**: Data regarding each assignment [{config}/*_assignment_config.json]
+
+**config/form/form_\<gradeable_id\>.json**: The last set of data exported from the "Gradeable" form when a gradeable is created/updated. These files may be imported in bulk from the "Import From JSON" option. [{config}/form/form_\<gradeble_id\>.json] 
+
+**config/build/build_\<gradeable_id\>.json**: Details on specific automated tests for this assignment
 
 **user_assignment_settings.json**: Data for which version the user wants to submit as the final assignment as well as history of version changes [{submission}/hw1/smithj/user_assignment_settings.json]
 
 **submission.json**: All data about a specific user submission [{results}/hw1/smithj/1/submission.json]
 
-**form_\<gradeable_id\>.json**: The last set of data exported from the "Gradeable" form when a gradeable is created/updated. These files may be imported in bulk from the "Import From JSON" option. [{config}/form/form_\<gradeble_id\>.json] 
 
 **.grade.timestamp**: Timestamp data about a specific user submission [{results}/hw1/smithj/1/submission.json
 
-## class.json
-```
-{
-    // [Array(String)|[]] array of user ids that are 'dev team' and can see/submit to unopened assignments
-    "dev_team": [
-        "doej",
-        "clarkd"
-    ],
-    // [String|""] 
-    "upload_message": "Message to display above the upload area to the user."
-    // [Array(Object)|[]] Array of objects that represent an assignment in the system
-    "assignments": [
-        {
-            // [String] id of the assignment, should match the id of a created gradeable in TA Grading. 
-           // If this is missing, skip assignment
-            "assignment_id": "hw1",
-            // [String|""] name of the assignment. 
-            "assignment_name": "Homework 1",
-            // [Boolean|false] is the assignment using SVN or normal upload
-            "svn_checkout": false,
-            // [Boolean|false] is the assignment available for submission by non dev team users
-            "released": true,
-            // [Boolean|false] is the user allowed to see the TA grade details for assignment (if it exists)
-            "ta_grade_released": "boolean for if to show TA grade details on submission",
-            // [String] Due date of the assignment
-            "due_date": "2016-07-22  23:59:59.0"
-        }
-    ],
-    // [Boolean|true] should any TA grades be displayed to the user (overrides setting for individual assignments)
-    "ta_grades": true,
-    // [Boolean|true] should the rainbow grades chart be displayed to the user
-    "grade_summary": true,
-    // [Boolean|false] doesn't do anything
-    "download_readme": false,
-    // [Boolean|false] sets whether user can download files from a given version of a submitted assignment
-    "download_files": false
-}
-```
+
+
 
 ## \*_assignment_config.json
 The \* would be equivalent to the ```assignment_id``` field in ```class.json``` as well as the ```id``` field in this json file. This file is generated when you build an assignment from it's ```config.json``` file.
