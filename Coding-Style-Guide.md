@@ -31,7 +31,7 @@ Variable names should be all lowercase and contain underscores to distinguish be
 We will follow the jQuery style guide for styling our code. All the Javascript code will be minified when in production so readability is the main goal so things like liberal use of spacing and the like are preferred.
 
 ### Python
-For Python, please follow the guidelines laid out in [PEP-8](https://www.python.org/dev/peps/pep-0008/). Your code should pass through [Pylint](http://www.pylint.org/) without issue. Additionally, all code written should be runnable by both Python 2 and Python 3 (until such a time as the minimum supported Ubuntu version is 16.04 which has python 3 only be default.
+For Python, please follow the guidelines laid out in [PEP-8](https://www.python.org/dev/peps/pep-0008/). Your code should pass through [Pylint](http://www.pylint.org/) without issue. Additionally, all code written should be runnable by both Python 2 and Python 3. You can use this [cheatsheet](http://python-future.org/compatible_idioms.html) to aid in this endeavor.
 
 ### Java
 For Java, please follow the guidelines laid out in the [Oracle Style Guide](http://www.oracle.com/technetwork/java/javase/documentation/codeconvtoc-136057.html).
