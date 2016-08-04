@@ -67,7 +67,7 @@ branch).
    sudo /usr/local/submitty/.setup/INSTALL_SUBMITTY.sh
     
    # Recreate the default courses:
-   sudo /usr/local/submitty/GIT_CHECKOUT_Submitty/.setup/add_sample_courses.sh 
+   sudo /usr/local/submitty/GIT_CHECKOUT_Submitty/.setup/add_sample_courses.py
 
    ```
 
