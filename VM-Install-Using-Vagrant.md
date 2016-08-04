@@ -174,6 +174,13 @@
     * csci2600
 
 
+11. Currently, there are four user accounts that can be used that have different permission levels within the system. Their password is the same as their username:
+   
+    * developer
+    * instructor
+    * ta
+    * student
+
 11. Things that currently need to be done manually on Vagrant VM:
 
     * Setup SVN for one of the courses
