@@ -154,18 +154,21 @@
     | vagrant | vagrant |
     | root | vagrant |
     | hsdbu | hsdbu |
+    | hwcgi | hwcgi |
     | hwphp | hwphp |
     | hwcron | hwcron |
     | instructor | instructor |
     | ta | ta |
     | developer | developer |
     | postgres | postgres |
+    | student | student |
 
 
 10. The VM has the following three courses by default and they are all part of semester `f16`:
 
     _FIXME:  This will change to "python course", "c++ course", "java course", etc._
-
+    
+    * csci1000
     * csci1100
     * csci1200
     * csci2600
