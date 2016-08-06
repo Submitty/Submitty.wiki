@@ -1,27 +1,29 @@
-To test the PHP code, we utilize [PHPUnit](https://phpunit.de/) and [PHPUnit-Selenium](https://github.com/giorgiosironi/phpunit-selenium) packages.
+There are two different areas of testing currently done for the PHP code: _Unit Testing_ and _End-to-End Testing_. The unit tests require [PHPUnit](https://phpunit.de/) while the e2e tests require PHPUnit, [PHPUnit-Selenium](https://github.com/giorgiosironi/phpunit-selenium), [Selenium](http://www.seleniumhq.org/), and [PhantomJS](http://phantomjs.org/).
 
-To test the code, you should install [composer](https://getcomposer.org/) package manager and then type
+You can either get the .phar files from each individually or much more easily use [Composer](https://getcomposer.org/) to handle this for you. From the root of the repository, simply run:
 ```
 composer install
 ```
-at the root of the repository. This will download PHPUnit and PHPUnit-Selenium to the local machine and make it available via the vendor directory.
+This will download PHPUnit and PHPUnit-Selenium to the local machine and make it available via the vendor directory.
+
+Note: If you're using PHP 5.5, you'll first need to run the command ```cp composer_55.json composer.json```
 
 From there, to run the unit test suite, you can run from the root:
 ```
 vendor/phpunit/phpunit/phpunit --configuration tests/phpunit.xml
 ```
 
-To run the e2e test suite, you need to also configure and run Selenium. This can be accomplished on a unix system by running:
+To run the e2e test suite, you need to download and run Selenium. This can be accomplished on a unix system by running:
 ```
 .setup/local.sh
 ```
-This will download selenium jar to the ```.setup``` directory (if the jar does not exist) and then spin it up. 
+This will download selenium jar (defined in .setup/common/common-env.sh) to the ```.setup``` directory it it doesn't exist and then run it. It should be straightforward to do this in Windows as well manually. You will have to install the phantomjs binary to your computer as well.
 
-To then run the test suite, you need to get the url of an actively running URL of the TAGrading side of Submitty (we assume you're using the Vagrant setup so you have a url of ```https://192.168.56.103```:
+Once done, you can run the e2e suite in the same way you did the unit tests, this time using a different configuration file (as it specifies a slightly modified bootstrap file for the tests):
 ```
-vendor/phpunit/phpunit/phpunit TEST_URL=https://192.168.56.103 --configuration tests/phpunit_e2e.xml
+vendor/phpunit/phpunit/phpunit --configuration tests/phpunit_e2e.xml
 ```
 
-If you're using a different URL, you would need to change what ```TEST_URL``` points to.
+It will use http://192.168.56.104 for the test url path, so you should have your vagrant vm up and running.
 
-Right now, the testing relies on having specific data in the database from the [travis.sql](https://github.com/Submitty/Submitty/blob/master/tests/setup/travis.sql) file. 
+If you wish to use Firefox instead of PhantomJS for testing, edit ```tests/e2e/BaseTestCase.php``` setting the ```browserName``` to be ```"firefox"``` instead of ```"phantomjs"```
