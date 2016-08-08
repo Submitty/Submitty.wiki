@@ -130,34 +130,35 @@ Proposed changes:
 ## form.[gradeable_id].json
 ```
 {
-    "gradeable_id": "gradeable1",
-    "gradeable_title": "Gradeable 1",
-    "ta_instructions": "Recursion must be used in each response.",
-    "team-assignment": "no",
-    "gradeable-type": "Numeric",
-    "num-numeric-items": "5",
-    "num-text-items": "1",
-    "numeric-label-0": "0",
-    "max-score-0": "0",
-    "numeric-label-1": "1",
-    "max-score-1": "25",
-    "numeric-label-2": "2",
-    "max-score-2": "25",
-    "numeric-label-3": "3",
-    "max-score-3": "25",
-    "numeric-label-4": "4",
-    "max-score-4": "25",
-    "numeric-label-5": "5",
-    "max-score-5": "5",
-    "numeric-extra-5": "",
-    "text-label-0": "0",
-    "text-label-1": "Completeness",
-    "opt-ta-messg": "no",
-    "section-type": "reg-section",
-    "date_grade": "07/24/2016 11:00:00",
-    "date_released": "07/24/2016 11:00:00",
-    "gradeable-buckets": "exam",
-    "minimum-grading-group": "2"
+    "gradeable_id": "cpp_custom",
+    "gradeable_title": "CPP Custom",
+    "gradeable_type": "Electronic File",
+    "date_submit": "07/30/2016 00:00:01",
+    "instructions_url": "https://github.com/Submitty/Submitty/tree/master/sample_files/sample_submissions/cpp_custom",
+    "date_due": "08/07/2016 23:59:59",
+    "eg_late_days": 2,
+    "upload_type": "Upload File",
+    "config_path": "/usr/local/submitty/sample_files/sample_assignment_config/cpp_custom/config.json",
+    "point_precision": 0.5,
+    "ta_grading": true,
+    "comment_title": [
+        "Uses non-trivial recursion"
+    ],
+    "ta_comment": [
+        "Subtract 2 pts for static variables. No credit if no recursion was used."
+    ],
+    "student_comment": [
+        "Made use of recursion without static variables"
+    ],
+    "points": [
+        5
+    ],
+    "minimum_grading_group": 1,
+    "ta_instructions": "",
+    "section_type": "reg_section",
+    "date_grade": "08/11/2016 23:59:59",
+    "date_released": "08/08/2016 23:59:59",
+    "gradeable_buckets": "homework"
 }
 ```
 
