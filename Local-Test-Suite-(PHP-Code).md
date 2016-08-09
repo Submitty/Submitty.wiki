@@ -1,3 +1,6 @@
+# General Instructions
+These are general details and instructions for testing the PHP code (both Unit and End-to-End). How you could setup things on specific OSes is shown below.
+
 There are two different areas of testing currently done for the PHP code: _Unit Testing_ and _End-to-End Testing_. The unit tests require [PHPUnit](https://phpunit.de/) while the e2e tests require PHPUnit, [PHPUnit-Selenium](https://github.com/giorgiosironi/phpunit-selenium), [Selenium](http://www.seleniumhq.org/), and [PhantomJS](http://phantomjs.org/) (but can be configured to use Firefox if so desired, see below).
 
 You can either get the .phar files from each individually or much more easily use [Composer](https://getcomposer.org/) to handle this for you. From the root of the repository, simply run:
