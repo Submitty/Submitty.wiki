@@ -139,7 +139,7 @@
      https://github.com/Submitty/Submitty/tree/master/sample_files/sample_submissions
 
    * Similarly, the TA grading website can be accessed with this URL:  
-     https://192.168.56.103/account/index.php?semester=f16&course=csci1100 
+     https://192.168.56.103/index.php?semester=f16&course=csci1100 
 
    * These URLS are configured:  
      https://192.168.56.101 (submission)  
