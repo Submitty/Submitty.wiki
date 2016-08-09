@@ -1,4 +1,4 @@
-# General Instructions
+## General Instructions
 These are general details and instructions for testing the PHP code (both Unit and End-to-End). How you could setup things on specific OSes is shown below.
 
 There are two different areas of testing currently done for the PHP code: _Unit Testing_ and _End-to-End Testing_. The unit tests require [PHPUnit](https://phpunit.de/) while the e2e tests require PHPUnit, [PHPUnit-Selenium](https://github.com/giorgiosironi/phpunit-selenium), [Selenium](http://www.seleniumhq.org/), and [PhantomJS](http://phantomjs.org/) (but can be configured to use Firefox if so desired, see below).
@@ -39,7 +39,7 @@ If you wish to use Firefox instead of PhantomJS for testing, edit `tests/e2e/Bas
     );
 ```
 
-### Mac Installation
+## Mac Installation
 If using a mac computer, the following commands can be run to set everything up for you for testing (assuming you've installed [Homebrew](http://brew.sh/):
 ```
 brew tap homebrew/dupes
