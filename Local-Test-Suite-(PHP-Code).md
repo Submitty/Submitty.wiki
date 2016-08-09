@@ -26,4 +26,12 @@ vendor/phpunit/phpunit/phpunit --configuration tests/phpunit_e2e.xml
 
 It will use http://192.168.56.104 for the test url path, so you should have your vagrant vm up and running.
 
-If you wish to use Firefox instead of PhantomJS for testing, edit ```tests/e2e/BaseTestCase.php``` setting the ```browserName``` to be ```"firefox"``` instead of ```"phantomjs"```
+If you wish to use Firefox instead of PhantomJS for testing, edit `tests/e2e/BaseTestCase.php` setting the `browserName` to be `firefox` instead of `phantomjs` in the `$browsers` array as so:
+```
+    public static $browsers = array(
+        array(
+            'browserName' => 'firefox',
+            'sessionStrategy' => 'shared'
+        )
+    );
+```
