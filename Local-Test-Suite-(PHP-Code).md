@@ -10,7 +10,7 @@ Note: If you're using PHP 5.5, you'll first need to run the command ```cp compos
 
 From there, to run the unit test suite, you can run from the root:
 ```
-vendor/phpunit/phpunit/phpunit --configuration tests/phpunit.xml
+vendor/bin/phpunit --configuration tests/phpunit.xml
 ```
 
 To run the e2e test suite, you need to download and run Selenium. This can be accomplished on a unix system by running:
@@ -21,7 +21,7 @@ This will download selenium jar (defined in .setup/common/common-env.sh) to the 
 
 Once done, you can run the e2e suite in the same way you did the unit tests, this time using a different configuration file (as it specifies a slightly modified bootstrap file for the tests):
 ```
-vendor/phpunit/phpunit/phpunit --configuration tests/phpunit_e2e.xml
+vendor/bin/phpunit --configuration tests/phpunit_e2e.xml
 ```
 
 It will use http://192.168.56.104 for the test url path, so you should have your vagrant vm up and running.
@@ -34,4 +34,17 @@ If you wish to use Firefox instead of PhantomJS for testing, edit `tests/e2e/Bas
             'sessionStrategy' => 'shared'
         )
     );
+```
+
+### Mac Installation
+If using a mac computer, the following commands can be run to set everything up for you for testing (assuming you've installed [Homebrew](http://brew.sh/):
+```
+brew tap homebrew/dupes
+brew tap homebrew/versions
+brew tap homebrew/homebrew-php
+brew install php56
+brew install composer
+composer install
+vendor/bin/phpunit --configuration tests/phpunit.xml
+vendor/bin/phpunit --configuration tests/phpunit_e2e.xml
 ```
