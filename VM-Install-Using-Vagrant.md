@@ -7,33 +7,42 @@
 2. Enable [Virtualization](http://tinyurl.com/enable-virtualization)
 
 
-3. Download and install [Virtual Box](https://www.virtualbox.org/), [Vagrant](https://www.vagrantup.com), and [vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest).
+3. Download and install [Virtual Box](https://www.virtualbox.org/), [Vagrant](https://www.vagrantup.com), and [vagrant-vbguest](https://github.com/dotless-de/vagrant-vbguest). 
 
-   These versions and "host" operating system combinations have been
-   tested:
+    These versions and "host" operating system combinations have been tested and known to work for the project:
 
-   * On Windows 7 SP1:  Virtualbox 4.3.36 and Vagrant 1.8.1
+    | OS                    | VirtualBox Version | Vagrant Version | Notes  |
+    |-----------------------|--------------------|-----------------|--------|
+    | Windows 7 SP1         | 4.3.36             | 1.8.1           | |
+    | Windows 10 Education  | 5.0.20             | 1.8.1           | Be sure to [enable virtualization](http://tinyurl.com/enable-virtualization) |
+    | Mac 10.9.5            | 4.3.36             | 1.8.1           | |
+    | Mac 10.11.6           | 5.1.2              | 1.8.5           | |
+    | ~~Fedora 22~~         | ~~4.3~~            | ~~1.7.2~~       | Didn't work, conflict with installed vmware? |
 
-   * On Windows 10 Education: Virtualbox 5.0.20 and
-     Vagrant 1.8.1 Note: Make sure to [enable virtualization](http://tinyurl.com/enable-virtualization)
-     on the host machine.
+    Below are quick steps to get everything installed and running. You can just go to the respective sites and downloaded the necessary binary (which you must do for Windows).
 
-   * On Mac 10.9.5:  VirtualBox 4.3.36 and Vagrant 1.8.1  
-
-   * On Mac 10.11.3:  VirtualBox 5.0.3 and Vagrant 1.8.1
-
-   * On Fedora 22: VirtualBox 4.3 and Vagrant 1.7.2 (networking to
-     host didn't work... might be conflict w/ vmware?)
-
-
-   _FIXME ALL: Please add your system details to the above list, and
-   any notes about installation that would be helpful to a newbie
-   developer._
-
+    #### Mac Installation
+    Install [homebrew](http://brew.sh/) if you don't have it and then run:
+    ```
+    brew cask install virtualbox
+    brew cask install vagrant
+    sudo vagrant plugin install vagrant-vbguest
+    ```
+   
+    #### Ubuntu Installation
+    ```
+    sudo apt-get install virtualbox
+    sudo apt-get install vagrant
+    sudo vagrant plugin install vagrant-vbguest
+    ```
 
 2. Clone [the Submitty repository]
    (https://github.com/Submitty/Submitty) to a location on
    your computer (the "host").
+    
+   ```
+   git clone https://github.com/Submitty/Submitty.git
+   ```
 
 
 3. Navigate to that directory on your computer in a shell/terminal and
@@ -67,7 +76,7 @@
    * To resume work on a VM that is suspended or halted:
 
      ```
-     vagrant up --no-provision
+     vagrant up
      ```
 
    * If you just want to restart the VM (same as halt/up), type:
@@ -75,13 +84,12 @@
      vagrant reload
      ```
 
-     The `--no-provision` argument is required so that Vagrant doesn't
-     try to rebuild the whole VM from scratch (and may also cause
-     problems with the networking configuration).
-
-     If you wish to rebuild part of the VM (such as users, all courses,
-     etc.), you should use the --provision flag. This is will be faster
-     than using destroy/up combination.
+     If you haven't made any drastic changes to the build script, 
+     you should be able to just re-provision the VM. You can do this by
+     using the `--provision` flag with either `up` or  `reload`. This is 
+     will be faster than doing a full `destroy`/`up`, however depending on
+     the changes you've done to the VM, could leave it potentially unstable.
+     If the VM breaks, simply `destroy`/`up` as normal.
 
      NOTE: when resuming work, you may see this warning several
      times, `default: Warning: Remote connection
