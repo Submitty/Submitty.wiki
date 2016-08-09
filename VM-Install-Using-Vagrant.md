@@ -14,7 +14,7 @@
     | OS                    | VirtualBox Version | Vagrant Version | Notes  |
     |-----------------------|--------------------|-----------------|--------|
     | Windows 7 SP1         | 4.3.36             | 1.8.1           | |
-    | Windows 10 Education  | 5.0.20             | 1.8.1           | Be sure to [enable virtualization](http://tinyurl.com/enable-virtualization) |
+    | Windows 10 Education  | 5.0.20             | 1.8.1           | |
     | Mac 10.9.5            | 4.3.36             | 1.8.1           | |
     | Mac 10.11.6           | 5.1.2              | 1.8.5           | |
     | ~~Fedora 22~~         | ~~4.3~~            | ~~1.7.2~~       | Didn't work, conflict with installed vmware? |
