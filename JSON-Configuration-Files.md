@@ -78,7 +78,7 @@ The \* would be equivalent to the ```assignment_id``` field in ```class.json``` 
 ```
 {
     // [Integer] What's the active version of the assignment, a 0 signifies that it's been cancelled
-    "active_assignment": 1,
+    "active_version": 1,
     // [Array(Objects)|[]] history of the active version changes that a user has done. This is ordered earliest to latest.
     "history": [
         {
