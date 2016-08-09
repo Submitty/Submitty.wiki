@@ -64,7 +64,7 @@ branch).
    unset PGPASSWORD
    
    # Re-install Submitty
-   sudo /usr/local/submitty/.setup/INSTALL_SUBMITTY.sh
+   sudo /usr/local/submitty/.setup/INSTALL_SUBMITTY.sh clean
     
    # Recreate the default courses:
    sudo /usr/local/submitty/GIT_CHECKOUT_Submitty/.setup/add_sample_courses.py
