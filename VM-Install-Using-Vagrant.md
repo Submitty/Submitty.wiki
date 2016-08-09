@@ -110,6 +110,10 @@
      https://192.168.56.101/index.php?semester=f16&course=csci1100  
      Edit the semester and course url variables to access other courses.
 
+     NEW URL:
+     http://192.168.56.104/index.php?semester=f16&course=csci1100  
+
+
    * NOTE: You will probably be warned that this is a security risk.
 
      On Chrome it will say something like "Your connection is not
