@@ -16,7 +16,7 @@
     | Windows 7 SP1         | 4.3.36             | 1.8.1           | |
     | Windows 10 Education  | 5.0.20             | 1.8.1           | |
     | Mac 10.9.5            | 4.3.36             | 1.8.1           | |
-    | Mac 10.11.6           | 5.0.26             | 1.8.3           | |
+    | Mac 10.11.6           | 5.0.26             | 1.8.4           | |
     | ~~Mac 10.11.6~~       | ~~5.1.2~~          | ~~1.8.5~~       | Could not establish link to VM on vagrant (broken shared folder) |
     | ~~Fedora 22~~         | ~~4.3~~            | ~~1.7.2~~       | Didn't work, conflict with installed vmware? |
 
