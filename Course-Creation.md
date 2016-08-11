@@ -170,8 +170,7 @@ The database for your course will be named `submitty_s16_csci1200`
 
 
 8.  Populate the sections table.  Add the appropriate number of
-    sections, one per lab, plus an extra section or two for students
-    who drop as needed.
+    sections, one per registration section.
 
     active example:  
     ```
