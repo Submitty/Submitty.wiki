@@ -116,14 +116,12 @@
    
    * From a web browser (Chrome, Firefox, IE, etc.) on your host
      computer, go to:  
-     https://192.168.56.101/index.php?semester=f16&course=csci1100  
+     http://192.168.56.104/index.php?semester=f16&course=csci1100  
      Edit the semester and course url variables to access other courses.
 
-     NEW URL:
-     http://192.168.56.104/index.php?semester=f16&course=csci1100  
 
-
-   * NOTE: You will probably be warned that this is a security risk.
+   * (below is not true anymore since we are http not https?)
+     NOTE: You will probably be warned that this is a security risk.
 
      On Chrome it will say something like "Your connection is not
      private".  You can override this check by clicking on "Advanced"
@@ -141,6 +139,8 @@
 
    * Similarly, the TA grading website can be accessed with this URL:  
      https://192.168.56.103/index.php?semester=f16&course=csci1100 
+
+     (this still gives the security warning above?)
 
    * These URLS are configured:  
      https://192.168.56.101 (submission)  
