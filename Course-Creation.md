@@ -124,7 +124,7 @@ The database for your course will be named `submitty_s16_csci1200`
    the course id and term.  E.g., (e.g. ```submitty_s16_csci1200```).
 
    ``` 
-   sql create database submitty_s16_csci1200 with owner hsdbu; 
+   create database submitty_s16_csci1200 with owner hsdbu; 
    ```
 
 
@@ -133,23 +133,13 @@ The database for your course will be named `submitty_s16_csci1200`
    `csdb3.cs.rpi.edu`)
 
    [sql file with database schema] 
-   (../blob/master/TAGradingServer/data/tables.sql) 
+   (../blob/master/site/data/tables.sql) 
 
-   (in /usr/local/submitty/GIT_CHECKOUT_HWserver/TAGradingServer/data by default)  
+   (in /usr/local/submitty/GIT_CHECKOUT_HWserver/site/data by default)  
 
    ``` 
    psql -h {DATABASE_HOST} submitty_s16_csci1200 -U hsdbu -f tables.sql
    ```
-
-   [sql file with database inserts]
-   (../blob/master/TAGradingServer/data/inserts.sql)
-
-   (in /usr/local/submitty/GIT_CHECKOUT_HWserver/TAGradingServer/data by
-   default)
-
-    ``` 
-    psql -h {DATABASE_HOST} submitty_s16_csci1200 -U hsdbu -f inserts.sql 
-    ```
     
   
 7.  Populate the users table.  Insert a row for instructor & each
@@ -158,9 +148,8 @@ The database for your course will be named `submitty_s16_csci1200`
     For an admin user:  
 
     ``` 
-    sql insert into users
-      (user_firstname,user_lastname,user_rcs,user_email,user_is_administrator)
-      values ('First','Last','userid','email@domain',1); 
+    INSERT INTO users (user_id, user_firstname, user_lastname, user_email, user_group, registration_section, rotating_section)
+    VALUES ('admin', 'FirstName', 'LastName', 'email_address@example.come', 1, NULL, NULL); 
     ```
 
     NOTE: The admin user has extra options from the web interface, to
@@ -173,12 +162,11 @@ The database for your course will be named `submitty_s16_csci1200`
     For a non-admin user:  
 
     ```
-    sql insert into users 
-      (user_firstname,user_lastname,user_rcs,user_email,user_is_administrator)
-      values ('First','Last','userid','email@domain',0);
+    INSERT INTO users (user_id, user_firstname, user_lastname, user_email, user_group, registration_section, rotating_section)
+    VALUES ('non_admin', 'FirstName', 'LastName', 'email_address@example.come', 2, NULL, NULL); 
     ```
         
-    NOTE: Most TAs should be non-admin users. 
+    NOTE: Most TAs should be non-admin users. There is an additional group "3" which are "graders" which do not have access to see students outside of their assigned sections for a given gradeable. 
 
 
 8.  Populate the sections table.  Add the appropriate number of
@@ -187,25 +175,16 @@ The database for your course will be named `submitty_s16_csci1200`
 
     active example:  
     ```
-    sql insert into sections 
-      (section_title,section_is_enabled)
-      values ('Section 1',1);
+    INSERT INTO sections_registration(sections_registration_id)
+    VALUES (1);
     ```
-
-    inactive example:  
-    ```
-    sql insert into sections 
-      (section_title,section_is_enabled)
-      values ('Section 2',0);
-    ```
-
 
 9.  Populate the relationships_users table
 
-    _FIXME: add sql commands..._
+    ```
+    INSERT INTO grading_registration(sections_registration_id, user_id)
+    VALUES(1, 'non_admin');
+    ```
 
     each non-admin user has one line for each lab section they are assigned to.
-
-    for lab data entry (and also test/quiz/other data entry?) non
-    admin users are only shown the students in their sections
 
