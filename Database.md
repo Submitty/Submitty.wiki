@@ -36,5 +36,5 @@ PostgreSQL Database.
    database with the necessary tables and initial data.
 
 #### Entity-Relation Diagram of the database
-![](https://github.com/Submitty/submitty.github.io/blob/master/er/submitty-er.png)
+![](http://i.imgur.com/xZDJ7R6.png)
 
