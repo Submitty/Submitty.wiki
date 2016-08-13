@@ -25,7 +25,14 @@ modules from the test suite, pass those as additional arguments.
 sudo /usr/local/submitty/.setup/INSTALL_SUBMITTY.sh test test_1 test_5 
 ```
 
+### Run Only Select Test Cases
 
+If you are currently only focusing on one test case, you can specify it by 
+putting the module name, a period, and then the test name as an argument
+to test suite. Capitalization doesn't matter for matching on the test name.
+
+```
+sudo /usr/local/submitty/.setup/INSTALL_SUBMITTY.sh test test_1.test_name 
 
 ### Test Suite Directory Structure
 
