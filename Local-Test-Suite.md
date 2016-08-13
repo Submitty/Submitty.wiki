@@ -33,6 +33,8 @@ to test suite. Capitalization doesn't matter for matching on the test name.
 
 ```
 sudo /usr/local/submitty/.setup/INSTALL_SUBMITTY.sh test test_1.test_name 
+```
+
 
 ### Test Suite Directory Structure
 
