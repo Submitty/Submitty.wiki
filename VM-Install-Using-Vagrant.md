@@ -119,19 +119,6 @@
      http://192.168.56.101/index.php?semester=f16&course=csci1100  
      Edit the semester and course url variables to access other courses.
 
-
-   * (below is not true anymore since we are http not https?)
-     NOTE: You will probably be warned that this is a security risk.
-
-     On Chrome it will say something like "Your connection is not
-     private".  You can override this check by clicking on "Advanced"
-     and then "Proceed to 192.168.0.101(unsafe)".
-
-     On Firefox, it will say something like "Your connection is
-     untrusted".  You can override this check by clicking on "I
-     understand the risks" and then "Add Exception" and "Confirm
-     Security Exception".
-
    * You can test the submission, autograding, and viewing of the
      grades details by uploading sample submissions from the Submitty
      repository, located in this directory:  
@@ -143,9 +130,10 @@
      (this still gives the security warning above?)
 
    * These URLS are configured:  
-     https://192.168.56.101 (submission)  
-     https://192.168.56.103 (ta grading)  
-     https://192.168.56.102 (svn)  
+     http://192.168.56.101 (submission)  
+     http://192.168.56.102 (cgi-bin scripts)  
+     http://192.168.56.104 (ta grading)  
+     https://192.168.56.103 (svn)  
 
 
 8. When the VM is "up", you can connect from your host computer to the
