@@ -142,6 +142,8 @@ The database for your course will be named `submitty_s16_csci1200`
    ```
 
    For example at RPI:
+
+   ```
    psql -h csdb3.cs.rpi.edu -d submitty_f16_csci1200 -U hsdbu -f /usr/local/submitty/GIT_CHECKOUT_Submitty/site/data/tables.sql
    ```
     
