@@ -138,7 +138,11 @@ The database for your course will be named `submitty_s16_csci1200`
    (in /usr/local/submitty/GIT_CHECKOUT_HWserver/site/data by default)  
 
    ``` 
-   psql -h {DATABASE_HOST} submitty_s16_csci1200 -U hsdbu -f tables.sql
+   psql -h {DATABASE_HOST} submitty_f16_csci1200 -U hsdbu -f tables.sql
+   ```
+
+   For example at RPI:
+   psql -h csdb3.cs.rpi.edu -d submitty_f16_csci1200 -U hsdbu -f /usr/local/submitty/GIT_CHECKOUT_Submitty/site/data/tables.sql
    ```
     
   
