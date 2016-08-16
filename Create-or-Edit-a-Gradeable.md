@@ -17,7 +17,7 @@ entry for gradeables: electronic submission, numeric, or checkboxes.
 4. You can confirm that the files were received by checking this directory: 
 
    ```
-   /var/local/submitty/courses/s16/csci1200/submissions/ASSIGNMENT_ID/USER_ID/VERSION
+   /var/local/submitty/courses/f16/csci1200/submissions/ASSIGNMENT_ID/USER_ID/VERSION
    ``` 
 
    For direct file upload submissions (single file or .zip) this
@@ -37,7 +37,7 @@ entry for gradeables: electronic submission, numeric, or checkboxes.
    directory:
 
    ```
-   /var/local/submitty/courses/s16/csci1200/checkout/ASSIGNMENT_ID/USER_ID/VERSION
+   /var/local/submitty/courses/f16/csci1200/checkout/ASSIGNMENT_ID/USER_ID/VERSION
    ```    
 
 
@@ -46,7 +46,7 @@ entry for gradeables: electronic submission, numeric, or checkboxes.
    in this directory:
 
    ```
-   /var/local/submitty/courses/s16/csci1200/results/ASSIGNMENT_ID/USER_ID/VERSION
+   /var/local/submitty/courses/f16/csci1200/results/ASSIGNMENT_ID/USER_ID/VERSION
    ```
 
    In this directory you will find the `.submit.grade` summary of
@@ -104,7 +104,7 @@ _NOTE:  THIS WILL GO AWAY...  PROBABLY? RELEASE TA GRADES FOR ONE ASSIGNMENT_
 
 5. To publish these files to the students, edit:
 
-   ``/var/local/submitty/courses/s16/csci1200/config/class.json``
+   ``/var/local/submitty/courses/f16/csci1200/config/class.json``
 
    For the specific homework, set this flag to true:
 

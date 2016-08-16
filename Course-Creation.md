@@ -2,6 +2,8 @@
 
 1. Make sure that `/var/local/instructors/valid` is up to date
 
+   _FIXME: add these instructions?_
+
 2. Create users for the instructor and TAs for this course:
  
 3. Create a new groups for this course:
@@ -62,7 +64,7 @@
    to create each new course.  For example:
 
    ``` 
-   sudo /usr/local/submitty/bin/create_course.sh s16 csci1200 smithj course_csci1200_tas_www 
+   sudo /usr/local/submitty/bin/create_course.sh f16 csci1200 smithj course_csci1200_tas_www 
    ```
 
    This creates a course for the Fall 2015 semester, with course ID
@@ -81,56 +83,82 @@
    be here:
  
    ``` 
-   /var/local/submitty/courses/s16/csci1200/ 
+   /var/local/submitty/courses/f16/csci1200/ 
    ```  
 
 
 ### Prepare the database for each course ###
 
 
-The database for your course will be named `submitty_s16_csci1200`
-(replace `s16` and `csci1200` with the term and your course id).
+The database for your course will be named `submitty_f16_csci1200`
+(replace `f16` and `csci1200` with the term and your course id).
+
+1. If you're on the VM, or if your database is hosted on the same machine:
 
 
-1. Become a DB superuser: 
+   a. Become a DB superuser: 
 
-   ``` 
-   sudo su postgres 
-   ```  
-
-
-2. Enter PostgreSQL: 
-
-   ``` 
-   psql 
-   ```  
+      ``` 
+      sudo su postgres 
+      ```  
 
 
-3. If this is a new install and hsdbu does not exist yet, 
+   b. Enter PostgreSQL: 
 
-   ``` 
-   create user hsdbu; 
-   ```  
-
-
-4. If you need to wipe out the old course data, make a backup of the database server in case of error and then drop the old database(s) with something like: 
-
-   ``` 
-   drop database submitty_s16_csci1200;
-   ```  
+      ``` 
+      psql 
+      ```  
 
 
-5. Create database using the standard prefix, ```submitty_```, followed by
-   the course id and term.  E.g., (e.g. ```submitty_s16_csci1200```).
+   c. If this is a new install and hsdbu does not exist yet, 
 
-   ``` 
-   create database submitty_s16_csci1200 with owner hsdbu; 
-   ```
+      ``` 
+      create user hsdbu; 
+      ```  
 
 
-6. Run the sql file for that course (replace `{DATABASE_HOST}`
-   with database's hostname.  e.g. `localhost`,
-   `csdb3.cs.rpi.edu`)
+   d. If you need to wipe out the old course data, make a backup of
+      the database server in case of error and then drop the old
+      database(s) with something like:
+
+      ``` 
+      drop database submitty_f16_csci1200;
+      ```  
+
+
+   e. Create database using the standard prefix, ```submitty_```,
+      followed by the course id and term.  E.g.,
+      (e.g. ```submitty_f16_csci1200```).
+
+      ``` 
+      create database submitty_f16_csci1200 with owner hsdbu; 
+      ```
+
+   f. Continue with the commands below....
+
+
+
+2.  Here's how you reset it to the initial (empty) state.
+
+    Connect to the database:
+
+    ```
+    psql -h csdb3.cs.rpi.edu -d submitty_f16_csci1200 -U hsdbu
+    ```
+
+    Then delete all of the tables (assuming the database is owned by hsdbu):
+    ```
+    DROP SCHEMA public CASCADE;
+    CREATE SCHEMA public;
+    GRANT ALL ON SCHEMA public TO postgres;
+    GRANT ALL ON SCHEMA public TO public;
+    ```
+
+
+
+3. Starting from an empty database, run the sql file for that course
+   (replace `{DATABASE_HOST}` with database's hostname.
+   e.g. `localhost`, `csdb3.cs.rpi.edu`)
 
    [sql file with database schema] 
    (../blob/master/site/data/tables.sql) 
@@ -146,9 +174,12 @@ The database for your course will be named `submitty_s16_csci1200`
    ```
    psql -h csdb3.cs.rpi.edu -d submitty_f16_csci1200 -U hsdbu -f /usr/local/submitty/GIT_CHECKOUT_Submitty/site/data/tables.sql
    ```
+
+
+
     
   
-7.  Populate the users table.  Insert a row for instructor & each
+4.  Populate the users table.  Insert a row for instructor & each
     TA...  (instructor & head TA should be admin)
 
     For an admin user:  
@@ -175,7 +206,7 @@ The database for your course will be named `submitty_s16_csci1200`
     NOTE: Most TAs should be non-admin users. There is an additional group "3" which are "graders" which do not have access to see students outside of their assigned sections for a given gradeable. 
 
 
-8.  Populate the sections table.  Add the appropriate number of
+5.  Populate the sections table.  Add the appropriate number of
     sections, one per registration section.
 
     active example:  
@@ -184,7 +215,8 @@ The database for your course will be named `submitty_s16_csci1200`
     VALUES (1);
     ```
 
-9.  Populate the relationships_users table
+
+6.  Populate the relationships_users table
 
     ```
     INSERT INTO grading_registration(sections_registration_id, user_id)

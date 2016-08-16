@@ -6,7 +6,7 @@
 2. Go to the top level directory for that course.  For example:
 
    ``` 
-   cd /var/local/submitty/courses/s16/csci1200/ 
+   cd /var/local/submitty/courses/f16/csci1200/ 
    ```
 
    _NOTE: If your course is cross-listed (e.g., 4000 level for
@@ -24,7 +24,7 @@
    └── local
        └── submitty
            └── courses
-               └── {semesters}          [e.g., "f15", "s16", "f16", ... ]
+               └── {semesters}          [e.g., "f15", "s16", "f16", "s17", ... ]
                    └── {courses}        [e.g., "csci1100", "csci1200", ... ]
                        ├── BUILD_{course_name}.sh
                        ├── bin
