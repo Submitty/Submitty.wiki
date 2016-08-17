@@ -198,10 +198,10 @@ password.
    (../blob/master/site/data/tables.sql) 
 
    Which is stored in
-   /usr/local/submitty/GIT_CHECKOUT_HWserver/site/data by default.
+   /usr/local/submitty/GIT_CHECKOUT_Submitty/site/data by default.
 
    ``` 
-   psql -h {DATABASE_HOST} submitty_f16_csci1200 -U hsdbu -f /usr/local/submitty/GIT_CHECKOUT_HWserver/site/data/tables/sql
+   psql -h {DATABASE_HOST} submitty_f16_csci1200 -U hsdbu -f /usr/local/submitty/GIT_CHECKOUT_Submitty/site/data/tables.sql
    ```
 
   
