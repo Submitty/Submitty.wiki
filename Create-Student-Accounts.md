@@ -2,6 +2,20 @@ The instructions below will grant access to students in your course to
 the homework submission site.
 
 
+### FOR RPI, STARTING FALL 2016
+
+We are working with the registrar and campus IT to receive on a daily
+feed of students per course section.  We will use this data and a
+nightly cron job to automatically add students your course database
+and create login accounts to the submission server.  This should
+remove the need to run the steps below for all registered students.
+We expect a delay of 1-2 days for students who add the course late.
+
+Below are the instructions to manually add students who are not
+traditionally registered, to immediately add a student who registered
+late, or if the feed is not available for your course.
+
+
 ### For course NOT REQUIRING subversion repositories:
 
 1. Edit `/var/local/submitty/instructors/authlist` to contain a list of
