@@ -13,7 +13,7 @@
    
    ```
    csci_1200_hw01
-   ├── config.h
+   ├── config.json
    ├── test_input                    [ optional ]
    │   └── input_1.txt
    │   └── input_2.txt
@@ -35,7 +35,7 @@
 
 
 4. Each assignment configuration will have a top level directory with
-   a ```config.h``` file.  The configuration file enumerates the
+   a ```config.json``` file.  The configuration file enumerates the
    sequence of test cases that are essentially LINUX command lines
    that should be run while testing the student's program.  Each
    command line is accompanied by one or more comparison functions

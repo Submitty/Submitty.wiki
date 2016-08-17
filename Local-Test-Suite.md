@@ -49,7 +49,7 @@ detailing test function in the directory root, along with several
 directories: `assignment_config`, `build`, `data`, and `validation`.
 
 The `assignment_config` directory should contain a C++ header file
-`config.h` (see [Assignment
+`config.json` (see [Assignment
 Configuration](Assignment-Configuration))
 specifying the details of the assignment upon which testing will be
 performed.
