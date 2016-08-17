@@ -2,12 +2,12 @@ A "Gradeable" is any single item that will be graded automatically
 and/or manually by the instructor/TAs.  We offer 3 basic types of data
 entry for gradeables: electronic submission, numeric, or checkboxes.
 
-_Electronic Submission_ should be used for homework/project/exercise
+**_Electronic Submission_** should be used for homework/project/exercise
 file uploads (e.g., code, .pdfs, images, etc.).  Electronic Submission
 can be automatically graded, fully manually graded, or a combination
-of both.  _Numeric_ is used for data entry of quizzes or exams where
+of both.  **_Numeric_** is used for data entry of quizzes or exams where
 the scores for each student are a simple array of one or more numbers
-(possibly with a short text comment).  Finally, _Checkpoints_ should
+(possibly with a short text comment).  Finally, **_Checkpoints_** should
 be used for items graded simply as full, half, or no credit.
 
 
