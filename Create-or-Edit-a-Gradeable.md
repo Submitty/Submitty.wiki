@@ -24,6 +24,69 @@ be used for items graded simply as full, half, or no credit.
     "instructor" for this course in the database._
 
 
+2. From the create/edit a gradeable page you can specify (or change):
+
+   - the date/time the homework assignment should open to receive
+     student submissions, 
+
+   - the due date/time (plus allowed "late day" submissions), 
+
+   - the date/time the system opens to allow TAs/mentors/graders to
+     grade, and
+
+   - the date/time that the TA/mentor grades will be released to
+     students.
+   
+   - how the grading is distributed/assigned to the
+     TAs/mentors/graders (into either registration or rotating
+     sections)
+
+   - the grading permissions (who can grade this gradeable)
+
+
+
+3. Gradeables can be assigned by either **_Registration Section_** or
+   **_Rotating Section_**.
+
+   Gradeables assigned by registration section are
+   graded by a fixed set of one or more graders per section across all
+   gradeables for the entire term.  For example, grader John is
+   assigned to registration sections 1 and 2.  For gradeables "g1",
+   "g2", "g3", which are graded by registration section, John will
+   always grade the same set of students, those assigned to
+   registration section 1 and registration section 2. 
+
+   _NOTE: Typically registration section grading should be used for
+   lab checkpoint data entry, and exam data entry._
+
+   Gradeables assigned by rotating section are graded by a set of
+   users per gradeable (not fixed for the entire term).  For
+   gradeables "g4", "g5", "g6", which are graded by rotating section,
+   John may be assigned different sets of users to grade. For "g4" he
+   may grade users assigned to rotating section 3, for "g5" he may
+   grade users in rotating sections 1 and 2, and for "g6" he may not
+   be assigned any rotating sections.
+
+   _NOTE: Often rotating section grading is useful for homework
+   grading.  This way each student receives feedback from multiple TAs
+   throughout the term.  It can even out differences in grading
+   between the TAs and is perceived by the students as being more fair
+   (you're not always graded by the "mean" TA)._
+
+
+8. Grading permission denotes the lowest privileged user that may
+   grade the gradeable. Grading permissions fall into 1 of 4
+   categories. The highest privileged is "instructor" who has
+   unlimited access. Then next highest is "full access grader" who can
+   view and edit grades for all sections. The third highest is
+   "limited access grader" who can only see and grade sections or
+   gradeables they are assigned to. The least privileged user is
+   "student" who has no access to grading. Suppose that "full access
+   grader" is specified. In this case, users who are "instructors",
+   "limited access graders", or "full access graders" are permitted to
+   grade this gradeable.
+
+
 2.  Fill out this information (more details below) and press "Add
     Gradeable".
 
@@ -35,24 +98,52 @@ be used for items graded simply as full, half, or no credit.
 
     __FIXME: FILL IN PATH__
 
-    _NOTE: You can edit some of this information later (e.g., dates,
-    and title).  But you can't change the id, or type of gradeable
-    after you hit save.  And you shouldn't edit the TA rubric after
-    the TAs have begun grading!  To edit an existing gradeable, from
-    your main page select the "Edit" box at the end of the row for
-    that gradeable.
 
 
-3.  After adding one or more new electronic submission, or if you have
-    modified any of the assignment configurations, you must re-run the
-    BUILD_csciXXXX.sh script.
 
 
-3. To manually test your course and assignment configurations, follow
+
+### Edit an Existing Gradeable
+
+To edit an existing gradeable, from your main page select the "Edit"
+box at the end of the row for that gradeable.
+
+You can change some of the Gradeable information later (e.g., dates
+and title).  But you can't change the id, or type of gradeable after
+you initially save.  You shouldn't edit the TA rubric after the TAs
+have begun grading!
+
+
+### Build/Debug all Grading Configurations
+
+After adding one or more new electronic submission gradeables, or if
+you have modified any of the assignment configuration files, you must
+re-run the BUILD_csciXXXX.sh script.
+
+1.  Log in to the server.  Navigate to your top level directory, e.g.
+
+    ```
+    /var/local/submitty/courses/f16/csci1200/
+    ``` 
+
+2.  Run the script, e.g.:
+
+    ```
+    ./BUILD_csci1200.sh
+    ``` 
+
+3.  Fix any errors in your configurations, and re-run as necessary.
+
+
+
+### Test your Assignment Configurations
+
+1. To manually test your course and assignment configurations, follow
    the [ student submitter instructions ] (STUDENT-SUBMITTER)
 
 
-4. You can confirm that the files were received by checking this directory: 
+2. You can confirm that the files were received by checking this
+   directory:
 
    ```
    /var/local/submitty/courses/f16/csci1200/submissions/ASSIGNMENT_ID/USER_ID/VERSION
@@ -87,7 +178,7 @@ be used for items graded simply as full, half, or no credit.
    /var/local/submitty/courses/f16/csci1200/results/ASSIGNMENT_ID/USER_ID/VERSION
    ```
 
-   In this directory you will find the `.submit.grade` summary of
+   In this directory you will find the `results_grade.txt` summary of
    the automated grading results, and STDOUT, STDERR, execution
    logfiles for each test case.  You will also find log files for the
    compilation, runner, and validation components of automated grading
@@ -95,48 +186,6 @@ be used for items graded simply as full, half, or no credit.
 
 
 
-6. From the create/edit a gradeable page you can specify (or change):
-
-   - the date/time the homework assignment should open to receive
-     student submissions, 
-
-   - the due date/time (plus allowed "late day" submissions), 
-
-   - the date/time the system opens to allow TAs to grade, and
-
-   - the date/time that the TA grades will be released to students.
-   
-   - how grading is divided (into either registration or rotating sections) 
-
-   - the grading permissions (who can grade this gradeable)
-
-
-7. Gradeables can be assigned by either registration section or
-   rotating section. Gradeables assigned by registration section are
-   graded by a fixed set of users per section across all
-   gradeables. For example, grader John is assigned to registration
-   sections 1 and 2. For gradeables "g1", "g2", "g3", which are graded
-   by registration section, John will always grade the same set of
-   users, those assigned to registration section 1 and registration
-   section 2. Gradeables assigned by rotating section are graded by a
-   set of users per gradeable. For gradeables "g1", "g2", "g3", which
-   are graded by rotating section, John may be assigned different sets
-   of users to grade. For "g1" he may grade users assigned to rotating
-   section 3, for "g2" he may grade users in rotating sections 1 and
-   2, and for "g3" he may not be assigned any rotating sections.
-
-
-8. Grading permission denotes the lowest privileged user that may
-   grade the gradeable. Grading permissions fall into 1 of 4
-   categories. The highest privileged is "instructor" who has
-   unlimited access. Then next highest is "full access grader" who can
-   view and edit grades for all sections. The third highest is
-   "limited access grader" who can only see and grade sections or
-   gradeables they are assigned to. The least privileged user is
-   "student" who has no access to grading. Suppose that "full access
-   grader" is specified. In this case, users who are "instructors",
-   "limited access graders", or "full access graders" are permitted to
-   grade this gradeable.
 
 
 _NOTE:  THIS WILL GO AWAY...  PROBABLY? RELEASE TA GRADES FOR ONE ASSIGNMENT_
