@@ -201,7 +201,7 @@ password.
    /usr/local/submitty/GIT_CHECKOUT_HWserver/site/data by default.
 
    ``` 
-   psql -h {DATABASE_HOST} submitty_f16_csci1200 -U hsdbu -f tables.sql
+   psql -h {DATABASE_HOST} submitty_f16_csci1200 -U hsdbu -f /usr/local/submitty/GIT_CHECKOUT_HWserver/site/data/tables/sql
    ```
 
   
