@@ -11,12 +11,35 @@ the scores for each student are a simple array of one or more numbers
 be used for items graded simply as full, half, or no credit.
 
 
-1.  Use the "create/edit a gradeable" form to create a new gradeable.
+1.  To create a new gradeable, from the black bar at the top of the
+    instructor page, select "Manage Gradeables" then "Create New
+    Gradeable".  NOTE: This will collapased into a single click soon!
+
     _NOTE: In order to use this form, the user must be marked as
     "instructor" for this course in the database._
 
-2.  If you have modified or added a new electronic submission, you
-    must re-run the BUILD_csciXXXX.sh script.
+
+2.  Fill out this information and press "Add Gradeable"
+
+    For Electronic File uploads you must specify the autograding
+    configuration path.  This is the full path to the config.json
+    file.  If you do not need any automated testing or grading, if you
+    are collecting files for the TAs to fully manually grade, choose
+    one of the sample assignments.
+
+    __FIXME: FILL IN PATH__
+
+    _NOTE: You can edit some of this information later (e.g., dates,
+    and title).  But you can't change the id, or type of gradeable
+    after you hit save.  And you shouldn't edit the TA rubric after
+    the TAs have begun grading!  To edit an existing gradeable, from
+    your main page select the "Edit" box at the end of the row for
+    that gradeable.
+
+
+3.  After adding one or more new electronic submission, or if you have
+    modified any of the assignment configurations, you must re-run the
+    BUILD_csciXXXX.sh script.
 
 
 3. To manually test your course and assignment configurations, follow
@@ -82,9 +105,32 @@ be used for items graded simply as full, half, or no credit.
    - the grading permissions (who can grade this gradeable)
 
 
-7. Gradeables can be assigned by either registration section or rotating section. Gradeables assigned by registration section are graded by a fixed set of users per section across all gradeables. For example, grader John is assigned to registration sections 1 and 2. For gradeables "g1", "g2", "g3", which are graded by registration section, John will always grade the same set of users, those assigned to registration section 1 and registration section 2. Gradeables assigned by rotating section are graded by a set of users per gradeable. For gradeables "g1", "g2", "g3", which are graded by rotating section, John may be assigned different sets of users to grade. For "g1" he may grade users assigned to rotating section 3, for "g2" he may grade users in rotating sections 1 and 2, and for "g3" he may not be assigned any rotating sections.    
+7. Gradeables can be assigned by either registration section or
+   rotating section. Gradeables assigned by registration section are
+   graded by a fixed set of users per section across all
+   gradeables. For example, grader John is assigned to registration
+   sections 1 and 2. For gradeables "g1", "g2", "g3", which are graded
+   by registration section, John will always grade the same set of
+   users, those assigned to registration section 1 and registration
+   section 2. Gradeables assigned by rotating section are graded by a
+   set of users per gradeable. For gradeables "g1", "g2", "g3", which
+   are graded by rotating section, John may be assigned different sets
+   of users to grade. For "g1" he may grade users assigned to rotating
+   section 3, for "g2" he may grade users in rotating sections 1 and
+   2, and for "g3" he may not be assigned any rotating sections.
 
-8. Grading permission denotes the lowest privileged user that may grade the gradeable. Grading permissions fall into 1 of 4 categories. The highest privileged is "instructor" who has unlimited access. Then next highest is "full access grader" who can view and edit grades for all sections. The third highest is "limited access grader" who can only see and grade sections or gradeables they are assigned to. The least privileged user is "student" who has no access to grading. Suppose that "full access grader" is specified. In this case, users who are "instructors", "limited access graders", or "full access graders" are permitted to grade this gradeable.   
+
+8. Grading permission denotes the lowest privileged user that may
+   grade the gradeable. Grading permissions fall into 1 of 4
+   categories. The highest privileged is "instructor" who has
+   unlimited access. Then next highest is "full access grader" who can
+   view and edit grades for all sections. The third highest is
+   "limited access grader" who can only see and grade sections or
+   gradeables they are assigned to. The least privileged user is
+   "student" who has no access to grading. Suppose that "full access
+   grader" is specified. In this case, users who are "instructors",
+   "limited access graders", or "full access graders" are permitted to
+   grade this gradeable.
 
 
 _NOTE:  THIS WILL GO AWAY...  PROBABLY? RELEASE TA GRADES FOR ONE ASSIGNMENT_
