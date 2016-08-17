@@ -24,7 +24,7 @@ entry for gradeables: electronic submission, numeric, or checkboxes.
 
 1.  To create a new gradeable, from the black bar at the top of the
     instructor page, select "Manage Gradeables" then "Create New
-    Gradeable".  NOTE: This will collapased into a single click soon!
+    Gradeable".  NOTE: This will collapsed into a single click soon!
 
     _NOTE: In order to use this form, the user must be marked as
     "instructor" for this course in the database._
@@ -51,15 +51,17 @@ entry for gradeables: electronic submission, numeric, or checkboxes.
 
 
 3.  For Electronic File uploads you must specify the autograding
-    configuration path.  This is the full path to the config.json
-    file.  If you do not need any automated testing or grading, if you
-    are collecting files for the TAs to fully manually grade, choose
-    one of the sample assignments.
+    configuration path.  This is the full path to the config.json file
+    stored on the submission server.
+
+    Read more about these automated grading configurations here:
+    [Assignment Configuration](Assignment-Configuration)
+    
+    If you do not need any automated testing or grading; that is, if
+    you are collecting files for the TAs to fully manually grade,
+    choose one of the sample assignments.
 
     __FIXME: FILL IN PATH__
-
-
-
 
 
 
