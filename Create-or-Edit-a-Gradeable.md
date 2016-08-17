@@ -204,9 +204,9 @@ re-run the BUILD_csciXXXX.sh script.
 
 
 
+### RELEASE TA GRADES FOR ONE ASSIGNMENT
 
-
-_NOTE:  THIS WILL GO AWAY...  PROBABLY? RELEASE TA GRADES FOR ONE ASSIGNMENT_
+_NOTE:  THIS WILL GO AWAY...  PROBABLY? _
 
 1. Log into the hwgrading website (Note: You must be an admin user for
    this course.)
