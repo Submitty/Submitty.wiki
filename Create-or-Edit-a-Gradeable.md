@@ -48,30 +48,30 @@ be used for items graded simply as full, half, or no credit.
 3. Gradeables can be assigned by either **_Registration Section_** or
    **_Rotating Section_**.
 
-   a. Gradeables assigned by **_Registration Section_** are graded by
-      a fixed set of one or more graders per section across all
-      gradeables for the entire term.  For example, grader John is
-      assigned to registration sections 1 and 2.  For gradeables "g1",
-      "g2", "g3", which are graded by registration section, John will
-      always grade the same set of students, those assigned to
-      registration section 1 and registration section 2.
+   *   Gradeables assigned by **_Registration Section_** are graded by
+       a fixed set of one or more graders per section across all
+       gradeables for the entire term.  For example, grader John is
+       assigned to registration sections 1 and 2.  For gradeables
+       "g1", "g2", "g3", which are graded by registration section,
+       John will always grade the same set of students, those assigned
+       to registration section 1 and registration section 2.
 
-      _NOTE: Typically registration section grading should be used for
-      lab checkpoint data entry, and exam data entry._
+       _NOTE: Typically registration section grading should be used for
+       lab checkpoint data entry, and exam data entry._
 
-   b. Gradeables assigned by **_Rotating Section_** are graded by a
-      set of users per gradeable (not fixed for the entire term).  For
-      gradeables "g4", "g5", "g6", which are graded by rotating
-      section, John may be assigned different sets of users to
-      grade. For "g4" he may grade users assigned to rotating section
-      3, for "g5" he may grade users in rotating sections 1 and 2, and
-      for "g6" he may not be assigned any rotating sections.
+   *   Gradeables assigned by **_Rotating Section_** are graded by a
+       set of users per gradeable (not fixed for the entire term).  For
+       gradeables "g4", "g5", "g6", which are graded by rotating
+       section, John may be assigned different sets of users to
+       grade. For "g4" he may grade users assigned to rotating section
+       3, for "g5" he may grade users in rotating sections 1 and 2, and
+       for "g6" he may not be assigned any rotating sections.
 
-      _NOTE: Often rotating section grading is useful for homework
-      grading.  This way each student receives feedback from multiple
-      TAs throughout the term.  It can even out differences in grading
-      between the TAs and is perceived by the students as being more
-      fair (you're not always graded by the "mean" TA)._
+       _NOTE: Often rotating section grading is useful for homework
+       grading.  This way each student receives feedback from multiple
+       TAs throughout the term.  It can even out differences in grading
+       between the TAs and is perceived by the students as being more
+       fair (you're not always graded by the "mean" TA)._
 
 
 8. Grading permission denotes the lowest privileged user that may
