@@ -54,7 +54,7 @@ entry for gradeables: electronic submission, numeric, or checkboxes.
     configuration path.  This is the full path to the config.json file
     stored on the submission server.
 
-    Read more about these automated grading configurations here:
+    Read more about these automated grading configurations here:  
     [Assignment Configuration](Assignment-Configuration)
     
     If you do not need any automated testing or grading; that is, if
@@ -68,6 +68,7 @@ entry for gradeables: electronic submission, numeric, or checkboxes.
 4. Gradeables can be assigned by either **_Registration Section_** or
    **_Rotating Section_**.
 
+
    *   Gradeables assigned by **_Registration Section_** are graded by
        a fixed set of one or more graders per section across all
        gradeables for the entire term.  For example, grader John is
@@ -78,6 +79,7 @@ entry for gradeables: electronic submission, numeric, or checkboxes.
 
        _NOTE: Typically registration section grading should be used for
        lab checkpoint data entry, and exam data entry._
+
 
    *   Gradeables assigned by **_Rotating Section_** are graded by a
        set of users per gradeable (not fixed for the entire term).  For
