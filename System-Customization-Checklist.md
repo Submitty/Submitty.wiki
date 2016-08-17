@@ -106,6 +106,9 @@ INSTRUCTIONS FOR THE SYS ADMIN OF A LIVE INSTALLATION._
    3 classes, 4 classes.
 
 
+   __Note: If you would like to allow local machine passwords for pam
+   authentication, make sure the hwcgi user is in the shadow group.__
+
 
 ### Secure SSH
 
