@@ -1,3 +1,5 @@
+### Types of Gradeables
+
 A "Gradeable" is any single item that will be graded automatically
 and/or manually by the instructor/TAs.  We offer 3 basic types of data
 entry for gradeables: electronic submission, numeric, or checkboxes.
@@ -11,6 +13,9 @@ the scores for each student are a simple array of one or more numbers
 be used for items graded simply as full, half, or no credit.
 
 
+
+### Create a New Gradeable
+
 1.  To create a new gradeable, from the black bar at the top of the
     instructor page, select "Manage Gradeables" then "Create New
     Gradeable".  NOTE: This will collapased into a single click soon!
@@ -19,7 +24,8 @@ be used for items graded simply as full, half, or no credit.
     "instructor" for this course in the database._
 
 
-2.  Fill out this information and press "Add Gradeable"
+2.  Fill out this information (more details below) and press "Add
+    Gradeable".
 
     For Electronic File uploads you must specify the autograding
     configuration path.  This is the full path to the config.json
