@@ -44,8 +44,20 @@ be used for items graded simply as full, half, or no credit.
    - the grading permissions (who can grade this gradeable)
 
 
+3.  For Electronic File uploads you must specify the autograding
+    configuration path.  This is the full path to the config.json
+    file.  If you do not need any automated testing or grading, if you
+    are collecting files for the TAs to fully manually grade, choose
+    one of the sample assignments.
 
-3. Gradeables can be assigned by either **_Registration Section_** or
+    __FIXME: FILL IN PATH__
+
+
+
+
+
+
+4. Gradeables can be assigned by either **_Registration Section_** or
    **_Rotating Section_**.
 
    *   Gradeables assigned by **_Registration Section_** are graded by
@@ -74,32 +86,27 @@ be used for items graded simply as full, half, or no credit.
        fair (you're not always graded by the "mean" TA)._
 
 
-8. Grading permission denotes the lowest privileged user that may
-   grade the gradeable. Grading permissions fall into 1 of 4
-   categories. The highest privileged is "instructor" who has
-   unlimited access. Then next highest is "full access grader" who can
-   view and edit grades for all sections. The third highest is
-   "limited access grader" who can only see and grade sections or
-   gradeables they are assigned to. The least privileged user is
-   "student" who has no access to grading. Suppose that "full access
-   grader" is specified. In this case, users who are "instructors",
-   "limited access graders", or "full access graders" are permitted to
-   grade this gradeable.
+5.  Grading permission denotes the lowest privileged user that may
+    grade the gradeable. Grading permissions fall into 1 of 4
+    categories. The highest privileged is (1), "instructor" who has
+    unlimited access. Then next highest is (2), "full access grader"
+    who can view and edit grades for all sections. The third highest
+    is (3), "limited access grader" who can only see and grade
+    sections or gradeables they are assigned to. The least privileged
+    user is (4) "student" who has no access to grading.
+
+    Both full access graders and limited access graders are assigned
+    sections of students to grade for each gradeable (by registration
+    or rotating section, see above).  When these users log in to the
+    system they are presented with only the grading work they have not
+    yet completed.  The difference between these grading types is that
+    full access graders can navigate to inspect or regrade any student
+    for that gradeable (even sections they are not assigned).  Limited
+    access graders are restricted.
 
 
-2.  Fill out this information (more details below) and press "Add
+6.  When you've finished filling out this information press "Add
     Gradeable".
-
-    For Electronic File uploads you must specify the autograding
-    configuration path.  This is the full path to the config.json
-    file.  If you do not need any automated testing or grading, if you
-    are collecting files for the TAs to fully manually grade, choose
-    one of the sample assignments.
-
-    __FIXME: FILL IN PATH__
-
-
-
 
 
 
@@ -112,6 +119,7 @@ You can change some of the Gradeable information later (e.g., dates
 and title).  But you can't change the id, or type of gradeable after
 you initially save.  You shouldn't edit the TA rubric after the TAs
 have begun grading!
+
 
 
 ### Build/Debug all Grading Configurations
