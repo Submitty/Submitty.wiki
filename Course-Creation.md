@@ -186,10 +186,10 @@ password.
    ```
 
    To quit the postgres prompt:
-
-   '''
-   \q
-   '''
+   
+   ```
+   \q   
+   ```
 
 
 2. Starting from an empty database, run the sql file for that course:
