@@ -28,9 +28,9 @@
 ### [INSTRUCTOR] (INSTRUCTOR)
 - [Create Student Accounts](Create-Student-Accounts)
 - [Course Configuration](Course-Configuration)
+- [Create or Edit a Gradeable](Create-or-Edit-a-Gradeable)
 - [Directory Structure](Directory-Structure)
 - [Assignment Configuration](Assignment-Configuration)
-- [Create or Edit a Gradeable](Create-or-Edit-a-Gradeable)
 - [Batch Regrade Homework](Batch-Regrade-Homework)
 - [Iris (Rainbow Grades)] (Iris-(Rainbow-Grades))
 
