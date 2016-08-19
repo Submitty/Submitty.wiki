@@ -21,7 +21,7 @@ function saveUrl(url) {
 <iframe id="submitty" src="{$submitty_url}/index.php?course={$course}&semester{$semester}" onLoad="saveUrl('document.getElementById(\"submitty\").contentWindow.location.href');"></iframe>
 ```
 
-As stated above this does require that you are on the same domain as Submitty to be able to do this (otherwise it's cross-scripting and that's not allowed for security reasons on all major browsers). You can change the url that Submitty uses on a course basis by changing the course config.ini file and adding a new field to the `[hidden_details]` section with the key `course_url`. This will override the `base_url` that is set in the master.ini file.
+As stated above this does require that you are on the same domain as Submitty to be able to do this (otherwise it's cross-scripting and that's not allowed for security reasons on all major browsers). You can change the url that Submitty uses on a course by course basis by changing the config.ini file for a particular course and adding a new field to the `[hidden_details]` section with the key `course_url`. This will override the `base_url` that is set in the master.ini file.
 
 The top of the config.ini file would then look something like this:
 ```
@@ -30,4 +30,4 @@ database_name=SOME_DATABASE_NAME
 course_url=SOME_ALTERNATE_URL
 ```
 
-Of course, this URL must still be fully interchangeable with the regular base url to ensure that Submitty still works as expected.
+Of course, this URL must still be fully interchangeable with the regular base url from master.ini to ensure that Submitty still works as expected.
