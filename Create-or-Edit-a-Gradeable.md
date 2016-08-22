@@ -67,11 +67,9 @@ are collecting files for the TAs to fully manually grade, choose the
 "no autograding" sample assignment configuration:
 
 
-   '''
-
-   /usr/local/submitty/sample_files/sample_assignment_config/no_autograding/
-
-   '''
+```
+/usr/local/submitty/sample_files/sample_assignment_config/no_autograding/
+```
 
 
 ### Gradeable Dates & Times
