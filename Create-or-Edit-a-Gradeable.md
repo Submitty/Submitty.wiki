@@ -63,8 +63,8 @@ Read more about these automated grading configurations here:
 [Assignment Configuration](Assignment-Configuration)
     
 If you do not need any automated testing or grading; that is, if you
-are collecting files for the TAs to fully manually grade, choose one
-of the sample assignments.
+are collecting files for the TAs to fully manually grade, choose the
+"no autograding" sample assignment configuration:
 
 '''
 /usr/local/submitty/sample_files/sample_assignment_config/no_autograding/
