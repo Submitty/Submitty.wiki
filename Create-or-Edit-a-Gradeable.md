@@ -1,3 +1,21 @@
+### Create a New Gradeable
+
+1.  Only "instructor" level users can create a new gradeable.  After
+    logging in, instructors have a black bar at the top of the page
+    with various course configuration and maintenance options.
+
+2.  To create a new gradeable, instructor users should click the "New
+    Gradeable" button in the top right corner, under the Submitty logo
+    (not in the black bar).
+
+3.  Fill out this form.  Most of the fields can be changed later.  2
+    fields cannot be changed after the initial gradeable creation.  
+
+    * Unique id of the gradeable.  This name should not have spaces.
+
+    * Type of gradeable.  (see below)
+
+
 ### Types of Gradeables
 
 A "Gradeable" is any single item that will be graded automatically
@@ -29,14 +47,6 @@ gradeables: electronic submission, numeric, or checkboxes.
 
 
 
-### Create a New Gradeable
-
-1.  To create a new gradeable, from the black bar at the top of the
-    instructor page, select "Manage Gradeables" then "Create New
-    Gradeable".  NOTE: This will collapsed into a single click soon!
-
-    _NOTE: In order to use this form, the user must be marked as
-    "instructor" for this course in the database._
 
 
 2. From the create/edit a gradeable page you can specify (or change):
