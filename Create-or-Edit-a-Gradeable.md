@@ -68,7 +68,9 @@ are collecting files for the TAs to fully manually grade, choose the
 
 
    '''
+
    /usr/local/submitty/sample_files/sample_assignment_config/no_autograding/
+
    '''
 
 
