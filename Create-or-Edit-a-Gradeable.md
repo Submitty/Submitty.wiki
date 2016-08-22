@@ -8,14 +8,12 @@ Fill out this form (details in the following sections).  Most of the
 fields can be changed later.  2 fields cannot be changed after the
 initial gradeable creation.
 
+* Unique id of the gradeable.  This id should not have spaces.  This
+  id will be used as the name of the subdirectory storing files for
+  this gradeable, etc.  We suggest "hw01", "lab_12", "midterm",
+  "lecture_quiz_2a", etc.
 
-    *   Unique id of the gradeable.  This id should not have spaces.
-      This id will be used as the name of the subdirectory storing
-      files for this gradeable, etc.  We suggest "hw01", "lab_12",
-      "midterm", "lecture_quiz_2a", etc.
-
-    *   Type of gradeable.  (see below)
-
+* Type of gradeable.  (see below)
 
 When you've finished filling out this information press "Add
 Gradeable".
