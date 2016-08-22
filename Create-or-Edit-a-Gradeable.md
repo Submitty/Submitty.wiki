@@ -76,23 +76,17 @@ are collecting files for the TAs to fully manually grade, choose the
 
 From the create/edit a gradeable page you can specify (or change):
 
-   * the date/time the homework assignment should open to receive
-     student submissions, 
+* the date/time the homework assignment should open to receive student
+  submissions,
 
-   * the due date/time (plus allowed "late day" submissions), 
+* the due date/time (plus allowed "late day" submissions), 
 
-   * the date/time the system opens to allow TAs/mentors/graders to
-     grade, and
+* the date/time the system opens to allow TAs/mentors/graders to
+  grade, and
 
-   * the date/time that the TA/mentor grades will be released to
-     students.
+* the date/time that the TA/mentor grades will be released to
+  students.
    
-   - how the grading is distributed/assigned to the
-     TAs/mentors/graders (into either registration or rotating
-     sections)
-
-   - the grading permissions (who can grade this gradeable)
-
 
 
 ### Grading User Groups
@@ -100,21 +94,21 @@ From the create/edit a gradeable page you can specify (or change):
 Grading permission denotes the lowest privileged user that may grade
 the gradeable. Grading permissions fall into 1 of 4 categories.
 
-    * The highest privileged is (1), "instructor" who has unlimited
-      access.
+* The highest privileged is (1), "instructor" who has unlimited
+  access.
 
-    * Then next highest is (2), "full access grader" who can view and
-      edit grades for all sections. 
+* Then next highest is (2), "full access grader" who can view and edit
+  grades for all sections.
 
-    * The third highest is (3), "limited access grader" who can only
-      see and grade sections or gradeables they are assigned to. 
+* The third highest is (3), "limited access grader" who can only see
+  and grade sections or gradeables they are assigned to.
 
-    * The least privileged user is (4) "student" who has no access to
-      grading.
+* The least privileged user is (4) "student" who has no access to
+  grading.
 
 Both full access graders and limited access graders are assigned
 sections of students to grade for each gradeable (by registration or
-rotating section, see above).  When these users log in to the system
+rotating section, see below).  When these users log in to the system
 they are presented with only the grading work they have not yet
 completed.  The difference between these grading types is that full
 access graders can navigate to inspect or regrade any student for that
@@ -122,35 +116,34 @@ gradeable (even sections they are not assigned).  Limited access
 graders are restricted.
 
 
-
 ###  Grading by **_Registration Section_** or **_Rotating Section_**.
 
 
-   *   Gradeables assigned by **_Registration Section_** are graded by
-       a fixed set of one or more graders per section across all
-       gradeables for the entire term.  For example, grader John is
-       assigned to registration sections 1 and 2.  For gradeables
-       "g1", "g2", "g3", which are graded by registration section,
-       John will always grade the same set of students, those assigned
-       to registration section 1 and registration section 2.
+* Gradeables assigned by **_Registration Section_** are graded by a
+  fixed set of one or more graders per section across all gradeables
+  for the entire term.  For example, grader John is assigned to
+  registration sections 1 and 2.  For gradeables "g1", "g2", "g3",
+  which are graded by registration section, John will always grade the
+  same set of students, those assigned to registration section 1 and
+  registration section 2.
 
-       _NOTE: Typically registration section grading should be used for
-       lab checkpoint data entry, and exam data entry._
+  _NOTE: Typically registration section grading should be used for lab
+  checkpoint data entry, and exam data entry._
 
 
-   *   Gradeables assigned by **_Rotating Section_** are graded by a
-       set of users per gradeable (not fixed for the entire term).  For
-       gradeables "g4", "g5", "g6", which are graded by rotating
-       section, John may be assigned different sets of users to
-       grade. For "g4" he may grade users assigned to rotating section
-       3, for "g5" he may grade users in rotating sections 1 and 2, and
-       for "g6" he may not be assigned any rotating sections.
+* Gradeables assigned by **_Rotating Section_** are graded by a set of
+  users per gradeable (not fixed for the entire term).  For gradeables
+  "g4", "g5", "g6", which are graded by rotating section, John may be
+  assigned different sets of users to grade. For "g4" he may grade
+  users assigned to rotating section 3, for "g5" he may grade users in
+  rotating sections 1 and 2, and for "g6" he may not be assigned any
+  rotating sections.
 
-       _NOTE: Often rotating section grading is useful for homework
-       grading.  This way each student receives feedback from multiple
-       TAs throughout the term.  It can even out differences in grading
-       between the TAs and is perceived by the students as being more
-       fair (you're not always graded by the "mean" TA)._
+  _NOTE: Often rotating section grading is useful for homework
+  grading.  This way each student receives feedback from multiple TAs
+  throughout the term.  It can even out differences in grading between
+  the TAs and is perceived by the students as being more fair (you're
+  not always graded by the "mean" TA)._
 
 
 
