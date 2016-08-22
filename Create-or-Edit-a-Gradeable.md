@@ -4,9 +4,12 @@ Only "instructor" level users can create a new gradeable.  To create a
 new gradeable, instructor users should click the "New Gradeable"
 button in the top right corner, under the Submitty logo.
 
-Fill out this form (details in the following sections).  Most of the
-fields can be changed later.  2 fields cannot be changed after the
-initial gradeable creation.
+Fill out this form (details in the following sections) and press "Add
+Gradeable".
+
+Most of the fields can be changed later (return to this form by
+pressing the "Edit" button at the end of the row for this gradeable).
+2 fields cannot be changed after the initial gradeable creation.
 
 * Unique id of the gradeable.  This id should not have spaces.  This
   id will be used as the name of the subdirectory storing files for
@@ -15,8 +18,8 @@ initial gradeable creation.
 
 * Type of gradeable (more details below)
 
-When you've finished filling out this information press "Add
-Gradeable".
+_NOTE: You should not change the TA Grading rubric after TAs have
+started grading._
 
 
 ### Types of Gradeables
@@ -94,16 +97,16 @@ From the create/edit a gradeable page you can specify (or change):
 Grading permission denotes the lowest privileged user that may grade
 the gradeable. Grading permissions fall into 1 of 4 categories.
 
-* The highest privileged is (1), "instructor" who has unlimited
+* The highest privileged is "instructor" (1), who has unlimited
   access.
 
-* Then next highest is (2), "full access grader" who can view and edit
+* Then next highest is "full access grader" (2), who can view and edit
   grades for all sections.
 
-* The third highest is (3), "limited access grader" who can only see
+* The third highest is "limited access grader" (3), who can only see
   and grade sections or gradeables they are assigned to.
 
-* The least privileged user is (4) "student" who has no access to
+* The least privileged user is "student" (4), who has no access to
   grading.
 
 Both full access graders and limited access graders are assigned
@@ -116,7 +119,7 @@ gradeable (even sections they are not assigned).  Limited access
 graders are restricted.
 
 
-###  Grading by **_Registration Section_** or **_Rotating Section_**.
+###  Grading by **_Registration Section_** or **_Rotating Section_**
 
 
 * Gradeables assigned by **_Registration Section_** are graded by a
