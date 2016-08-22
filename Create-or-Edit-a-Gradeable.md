@@ -1,15 +1,17 @@
 ### Create a New Gradeable
 
-Only "instructor" level users can create a new gradeable.  To create a
-new gradeable, instructor users should click the "New Gradeable"
-button in the top right corner, under the Submitty logo.
+Only "instructor" level users can create a new gradeable or edit an
+existing gradeable.  
 
+To create a new gradeable, instructor users should click the "New
+Gradeable" button in the top right corner, under the Submitty logo.
 Fill out this form (details in the following sections) and press "Add
 Gradeable".
 
-Most of the fields can be changed later (return to this form by
-pressing the "Edit" button at the end of the row for this gradeable).
-2 fields cannot be changed after the initial gradeable creation.
+Most of the fields on the Create/Edit Gradeable form can be changed
+later.  You can return to this form from the main page by pressing the
+"Edit" button at the end of the row for this gradeable.  Two fields
+cannot be changed after the initial gradeable creation:
 
 * Unique id of the gradeable.  This id should not have spaces.  This
   id will be used as the name of the subdirectory storing files for
@@ -18,8 +20,8 @@ pressing the "Edit" button at the end of the row for this gradeable).
 
 * Type of gradeable (more details below)
 
-_NOTE: You should not change the TA Grading rubric after TAs have
-started grading!_
+_IMPORTANT NOTE: You should not change the TA Grading rubric after
+TAs have started grading!_
 
 
 ### Types of Gradeables
