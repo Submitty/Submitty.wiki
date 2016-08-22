@@ -19,7 +19,7 @@ pressing the "Edit" button at the end of the row for this gradeable).
 * Type of gradeable (more details below)
 
 _NOTE: You should not change the TA Grading rubric after TAs have
-started grading._
+started grading!_
 
 
 ### Types of Gradeables
@@ -151,18 +151,6 @@ graders are restricted.
 
 
 
-### Edit an Existing Gradeable
-
-To edit an existing gradeable, from your main page select the "Edit"
-box at the end of the row for that gradeable.
-
-You can change some of the Gradeable information later (e.g., dates
-and title).  But you can't change the id, or type of gradeable after
-you initially save.  You shouldn't edit the TA rubric after the TAs
-have begun grading!
-
-
-
 ### Build/Debug all Grading Configurations
 
 After adding one or more new electronic submission gradeables, or if
@@ -234,44 +222,3 @@ re-run the BUILD_csciXXXX.sh script.
    that are helpful in debugging assignment configurations.
 
 
-
-### RELEASE TA GRADES FOR ONE ASSIGNMENT
-
-_NOTE:  THIS WILL GO AWAY...  PROBABLY? _
-
-1. Log into the hwgrading website (Note: You must be an admin user for
-   this course.)
-
-2. From the top menu, choose "Grading Tools" -> "Homework Report"
-
-3. Select which homework you want to publish grades for & press
-   "Generate Homework Reports"
- 
-    _FIXME:  need to explain the checkbox options... _
-
-    After a short pause, you should get a popup saying that the reports were successfully generated.
-
-4. Confirm that the plaintext grade files were generated for each student:
-
-   ``/var/local/submitty/courses/<SEMESTER>/<COURSE>/reports/<ASSIGNMENT>hw01/<STUDENT_USERNAME>.txt``
-
-   Inspect these plaintext files, and make sure the full report from
-   the autograder (including hidden grades) is pasted within the file,
-   the title, description, & numerical grades (from each part of the TA
-   grading rubric) are visible, and any custom notes from the TA appear
-   correctly.
-
-5. To publish these files to the students, edit:
-
-   ``/var/local/submitty/courses/f16/csci1200/config/class.json``
-
-   For the specific homework, set this flag to true:
-
-   ``"ta_grade_released":true,``
-
-6. The file should now be visible on the submission page for that
-   assignment, just below the testing/autograde information.
-
-7. If a TA regrades a student to change the grade or comments to the
-   student, the new grade won't be visible until the reports are
-   re-generated.
