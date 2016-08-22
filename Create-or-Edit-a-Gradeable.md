@@ -13,7 +13,7 @@ initial gradeable creation.
   this gradeable, etc.  We suggest "hw01", "lab_12", "midterm",
   "lecture_quiz_2a", etc.
 
-* Type of gradeable.  (see below)
+* Type of gradeable (more details below)
 
 When you've finished filling out this information press "Add
 Gradeable".
@@ -66,9 +66,10 @@ If you do not need any automated testing or grading; that is, if you
 are collecting files for the TAs to fully manually grade, choose the
 "no autograding" sample assignment configuration:
 
-'''
-/usr/local/submitty/sample_files/sample_assignment_config/no_autograding/
-'''
+
+   '''
+   /usr/local/submitty/sample_files/sample_assignment_config/no_autograding/
+   '''
 
 
 ### Gradeable Dates & Times
