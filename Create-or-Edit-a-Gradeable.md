@@ -8,12 +8,19 @@
     Gradeable" button in the top right corner, under the Submitty logo
     (not in the black bar).
 
-3.  Fill out this form.  Most of the fields can be changed later.  2
-    fields cannot be changed after the initial gradeable creation.  
+3.  Fill out this form (details in the following sections).  Most of
+    the fields can be changed later.  2 fields cannot be changed after
+    the initial gradeable creation.
 
-    * Unique id of the gradeable.  This name should not have spaces.
+    * Unique id of the gradeable.  This id should not have spaces.
+      This id will be used as the name of the subdirectory storing
+      files for this gradeable, etc.  We suggest "hw01", "lab_12",
+      "midterm", "lecture_quiz_2a", etc.
 
     * Type of gradeable.  (see below)
+
+4.  When you've finished filling out this information press "Add
+    Gradeable".
 
 
 ### Types of Gradeables
@@ -39,37 +46,20 @@ gradeables: electronic submission, numeric, or checkboxes.
    electronic format.
 
 
-* **_Checkpoints_** should be used for items graded simply as full,
-   half, or no credit.  This is commonly used for in class exercises
-   (e.g., lab or recitation) where the TAs verify the students have
-   completed the exercise and demonstrated sufficient competency with
-   the material.
+* **_Checkpoints_** should be used for manually graded items with one
+   or more parts that are marked as full, half, or no credit.  This is
+   commonly used for in class exercises (e.g., lab or recitation)
+   where the TAs verify the students have completed the exercise and
+   demonstrated sufficient competency with the material.  Similar to
+   numeric gradeables, we provide a spreadsheet-like interface for
+   manual data entry.
 
 
 
 
+### Autograding Configuration Path
 
-2. From the create/edit a gradeable page you can specify (or change):
-
-   - the date/time the homework assignment should open to receive
-     student submissions, 
-
-   - the due date/time (plus allowed "late day" submissions), 
-
-   - the date/time the system opens to allow TAs/mentors/graders to
-     grade, and
-
-   - the date/time that the TA/mentor grades will be released to
-     students.
-   
-   - how the grading is distributed/assigned to the
-     TAs/mentors/graders (into either registration or rotating
-     sections)
-
-   - the grading permissions (who can grade this gradeable)
-
-
-3.  For Electronic File uploads you must specify the autograding
+ For Electronic File uploads you must specify the autograding
     configuration path.  This is the full path to the config.json file
     stored on the submission server.
 
@@ -84,8 +74,58 @@ gradeables: electronic submission, numeric, or checkboxes.
 
 
 
-4. Gradeables can be assigned by either **_Registration Section_** or
-   **_Rotating Section_**.
+### Gradeable Dates & Times
+
+From the create/edit a gradeable page you can specify (or change):
+
+   * the date/time the homework assignment should open to receive
+     student submissions, 
+
+   * the due date/time (plus allowed "late day" submissions), 
+
+   * the date/time the system opens to allow TAs/mentors/graders to
+     grade, and
+
+   * the date/time that the TA/mentor grades will be released to
+     students.
+   
+   - how the grading is distributed/assigned to the
+     TAs/mentors/graders (into either registration or rotating
+     sections)
+
+   - the grading permissions (who can grade this gradeable)
+
+
+
+### Grading User Groups
+
+Grading permission denotes the lowest privileged user that may grade
+the gradeable. Grading permissions fall into 1 of 4 categories.
+
+    * The highest privileged is (1), "instructor" who has unlimited
+      access.
+
+    * Then next highest is (2), "full access grader" who can view and
+      edit grades for all sections. 
+
+    * The third highest is (3), "limited access grader" who can only
+      see and grade sections or gradeables they are assigned to. 
+
+    * The least privileged user is (4) "student" who has no access to
+      grading.
+
+Both full access graders and limited access graders are assigned
+sections of students to grade for each gradeable (by registration or
+rotating section, see above).  When these users log in to the system
+they are presented with only the grading work they have not yet
+completed.  The difference between these grading types is that full
+access graders can navigate to inspect or regrade any student for that
+gradeable (even sections they are not assigned).  Limited access
+graders are restricted.
+
+
+
+###  Grading by **_Registration Section_** or **_Rotating Section_**.
 
 
    *   Gradeables assigned by **_Registration Section_** are graded by
@@ -114,28 +154,6 @@ gradeables: electronic submission, numeric, or checkboxes.
        between the TAs and is perceived by the students as being more
        fair (you're not always graded by the "mean" TA)._
 
-
-5.  Grading permission denotes the lowest privileged user that may
-    grade the gradeable. Grading permissions fall into 1 of 4
-    categories. The highest privileged is (1), "instructor" who has
-    unlimited access. Then next highest is (2), "full access grader"
-    who can view and edit grades for all sections. The third highest
-    is (3), "limited access grader" who can only see and grade
-    sections or gradeables they are assigned to. The least privileged
-    user is (4) "student" who has no access to grading.
-
-    Both full access graders and limited access graders are assigned
-    sections of students to grade for each gradeable (by registration
-    or rotating section, see above).  When these users log in to the
-    system they are presented with only the grading work they have not
-    yet completed.  The difference between these grading types is that
-    full access graders can navigate to inspect or regrade any student
-    for that gradeable (even sections they are not assigned).  Limited
-    access graders are restricted.
-
-
-6.  When you've finished filling out this information press "Add
-    Gradeable".
 
 
 
