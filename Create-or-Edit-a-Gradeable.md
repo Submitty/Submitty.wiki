@@ -1,16 +1,12 @@
 ### Create a New Gradeable
 
-1.  Only "instructor" level users can create a new gradeable.  After
-    logging in, instructors have a black bar at the top of the page
-    with various course configuration and maintenance options.
+Only "instructor" level users can create a new gradeable.  To create a
+new gradeable, instructor users should click the "New Gradeable"
+button in the top right corner, under the Submitty logo.
 
-2.  To create a new gradeable, instructor users should click the "New
-    Gradeable" button in the top right corner, under the Submitty logo
-    (not in the black bar).
-
-3.  Fill out this form (details in the following sections).  Most of
-    the fields can be changed later.  2 fields cannot be changed after
-    the initial gradeable creation.
+Fill out this form (details in the following sections).  Most of the
+fields can be changed later.  2 fields cannot be changed after the
+initial gradeable creation.
 
     * Unique id of the gradeable.  This id should not have spaces.
       This id will be used as the name of the subdirectory storing
@@ -19,8 +15,8 @@
 
     * Type of gradeable.  (see below)
 
-4.  When you've finished filling out this information press "Add
-    Gradeable".
+When you've finished filling out this information press "Add
+Gradeable".
 
 
 ### Types of Gradeables
@@ -59,19 +55,20 @@ gradeables: electronic submission, numeric, or checkboxes.
 
 ### Autograding Configuration Path
 
- For Electronic File uploads you must specify the autograding
-    configuration path.  This is the full path to the config.json file
-    stored on the submission server.
+For Electronic File uploads you must specify the autograding
+configuration path.  This is the full path to the config.json file
+stored on the submission server.
 
-    Read more about these automated grading configurations here:  
-    [Assignment Configuration](Assignment-Configuration)
+Read more about these automated grading configurations here:
+[Assignment Configuration](Assignment-Configuration)
     
-    If you do not need any automated testing or grading; that is, if
-    you are collecting files for the TAs to fully manually grade,
-    choose one of the sample assignments.
+If you do not need any automated testing or grading; that is, if you
+are collecting files for the TAs to fully manually grade, choose one
+of the sample assignments.
 
-    __FIXME: FILL IN PATH__
-
+'''
+/usr/local/submitty/sample_files/sample_assignment_config/no_autograding/
+'''
 
 
 ### Gradeable Dates & Times
