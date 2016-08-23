@@ -1,15 +1,33 @@
-1. To allow backups and re-use of assignment configurations, we
-   recommend that assignment configurations be prepared in a separate
-   directory/repository.  
+### Where to Store your Assignment Configurations
 
-   Because the assignment configuration may contain hidden input
-   examples, solution output, and/or solution code that should
-   not be publicly available to students, so this repository should be
-   private or shared only with other instructors or teaching
-   assistants.
+To allow backups and re-use of assignment configurations, we recommend
+that assignment configurations be prepared in a separate
+directory/repository.  
+
+Because the assignment configuration may contain hidden input
+examples, solution output, and/or solution code that should not be
+publicly available to students, so this repository should be private
+or shared only with other instructors or teaching assistants.
 
 
-2. Here is the general structure of a homework configuration directory:
+We suggest storing these per course private repositories here:
+
+```
+/var/local/submitty/private_course_repositories/computer_science_1/
+/var/local/submitty/private_course_repositories/data_structures/
+etc.
+```
+
+
+### Overall Structure of an Assignment Configuration
+
+
+You can study the provided sample assignments here:
+[sample_files/sample_assignment_config]
+(https://github.com/Submitty/Submitty/tree/master/sample_files/sample_assignment_config)
+directory.
+
+Here is the general structure of a homework configuration directory:
    
    ```
    csci_1200_hw01
@@ -28,31 +46,15 @@
    ```
 
 
-3. Study the provided sample assignments here:
-   [sample_files/sample_assignment_config]
-   (https://github.com/Submitty/Submitty/tree/master/sample_files/sample_assignment_config)
-   directory.
+
+Each assignment configuration will have a top level directory with a
+```config.json``` file.
 
 
-4. Each assignment configuration will have a top level directory with
-   a ```config.json``` file.  The configuration file enumerates the
-   sequence of test cases that are essentially LINUX command lines
-   that should be run while testing the student's program.  Each
-   command line is accompanied by one or more comparison functions
-   that award points to the result of that test case.
 
-   The instructor can override various resource limitations for the
-   testing process.  The default values for these resource limits are
-   specified here: [grading/default_config.h]
-   (../blob/master/grading/default_config.h)
 
-   The instructor can also override the default restrictions on use of
-   system call within the student code by whitelisting additional
-   categories of system calls:
-   [grading/system_call_categories.h]
-   (../blob/master/grading/system_call_categories.h)  
-   [grading/seccomp_functions.cpp]
-   (../blob/master/grading/seccomp_functions.cpp)  
+### Phases of Autograding
+
 
 5. If running/testing the assignment requires input text (or similar)
    files, place them in a ```test_input``` directory.  After
@@ -79,47 +81,108 @@
    After compilation is completed, only the executable files are
    copied to the temporary directory for running/testing the code.
 
-## Writing a test case
-Below is an example of the three main types of test cases. All the different types of validation are not shown.
-```
-{
-    "type" : "FileExists",
-    "title" : "README",
-    "filename" : "README.txt",
-    "points" : 2
-},
-{
-    "type" : "Compilation",
-    "title" : "Compilation",
-    "command" : "/usr/bin/clang++ -Wall -o a.out -- *.cpp",
-    "executable_name" : "a.out",
-    "points" : 3
-},
-{
-    "title" : "Regular char by char comparision",
-    "details" : "./byChar.exe input.txt output.txt",
-    "command" : "./a.out CatBreeds.txt output.txt",
-    "points" : 4,
-    // Array of validations to run against the output of the executed command.
-    "validation" : [
-        {
-            "method" : "myersDiffbyLinebyChar",
-            "filename" : "output.txt",
-            "instructor_file" : "inst_output.txt",
-            "deduction" : 1.0
-        },
-    ]
-}
-```
-These are the available ways to have test cases:
-### Types of tests:
-* FileExists - Simple check for file existance
-* Compilation - Compiles the code and checks for warnings/errors from the compiler and the existance of the file specified in ```executable_name``` (for C++ and Java)
-* Validation - Validate the output of running student code in some way (see below)
 
-These are specified in the "type" field in the config.json file. If no type is specified it defaults to using validation. If validation is specified, then you must also specify a "validation" field which is an array of validation methods where at least "method" and "filename" are specified with optionally "instructor_file" and "deduction".
 
-### Methods for Validation:
+
+
+
+### Detailed Specification of a ``config.json`` file
+
+You are allowed to have C/C++ style comments in a config.json file.
+These will be removed before compilation of the autograding
+executables.  
+
+
+
+
+### Specification of a Testcase
+
+
+Field: "type"
+Type: string, one of "compilation", "file_check", "execution"
+Default value: "execution"
+
+Each test case has a type, the type dictates whether actions are
+necessary for that test case during the different phases of
+autograding (compilation, execution, and validation).
+
+
+
+
+
+Field: "title"
+Type: string
+[ Required ]
+
+
+Field: "details"
+Type: string
+[ OPTIONAL ]
+Default value: ""
+
+
+Field: "points"
+Type: integer
+Default value: 0
+
+
+Field: "hidden"
+Type: boolean
+Default value: false
+
+
+Field: "extra_credit"
+Type: boolean
+Default value: false
+
+
+Field: "filename"
+Type: string or array of strings
+[ Required for File exists and compilation ]
+
+
+Field: "executable_name"
+Type: string or array of strings
+[ Required for compilation ]
+
+FIXME:  Should we rename/collapse this field to to filename??
+
+
+Field: "command"
+Type: string -or- array of strings
+
+NOTE: simple wildcards allowed
+
+Required for "compilation" and "execution" test cases.  Not allowed
+for "file_check" test cases.
+
+Each string command should be a LINUX command line that will be
+executed during either the compilation or executation phases of
+automated grading.
+
+
+
+Field: "validation"
+Type : array of validation objects
+
+Required for "compilation" and "execution" test cases.  Not allowed
+for "file_check" test cases.
+
+Default value...  we automatically add checks for STDOUT.txt,
+STDERR.txt, and the Execution Logfile...
+
+If it's a STDERR.txt file for a Compilation... 
+
+
+### Specification of a Validation Object
+
+
+Field: "method"
+Type : string
+[ REQUIRED ]
+
+
+Available methods:
 These first four methods only require that you specify a filename.
 * warnIfNotEmpty - Will throw a warning, but not cause the test to fail if the specified file is not empty
 * errorIfNotEmpty - Will cause the test to fail if the specified file is not empty
@@ -139,3 +202,50 @@ The two methods are available only when running a java program (and using the as
 * EmmaInstrumentationGrader
 * JUnitTestGrader - This is for when running a test file directly through JUnit. The ```num_tests``` field should be defined as the expected number of JUnit tests to be run.
 * MultipleJUnitTestGrader - This should used when using the provided TestRunner command which when passed a folder scans through and runs JUnit programmatically on files
+
+
+Field: "actual_file"
+Type : string or array of strings   
+[ REQUIRED?? ]
+NOTE: simple wildcards allowed
+
+
+
+Field: "expected_file"
+Type : string or array of strings   
+[ OPTIONAL ]
+NOTE: simple wildcards allowed
+
+
+
+Field: "deduction"
+Type : floating point, in range [ 0.0, 1.0 ]
+Default Value: 1 / number of non-default validation objects in the "validation" array
+
+
+
+
+
+
+### Customizing Resource Limitations
+
+The instructor can override various resource limitations for the
+testing process.  The default values for these resource limits are
+specified here: [grading/default_config.h]
+(../blob/master/grading/default_config.h)
+
+
+### Customizing System Call Restrictions
+
+The instructor can also override the default restrictions on use of
+system call within the student code by whitelisting additional
+categories of system calls: [grading/system_call_categories.h]
+(../blob/master/grading/system_call_categories.h)
+[grading/seccomp_functions.cpp]
+(../blob/master/grading/seccomp_functions.cpp)
+
+
+
+
+
+
