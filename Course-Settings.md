@@ -13,7 +13,8 @@ access for your TAs and mentors.
 
 Use the "Setup Rotating Sections" option to distribute your student
 list into equal sections for grading assignments other than
-registration section.  See also:  [Registration Section vs. Rotating Section](Create-or-Edit-a-Gradeable#grading-by-registration-section-or-rotating-section)
+registration section.  See also:  [Registration Section vs. Rotating 
+Section](Create-or-Edit-a-Gradeable#grading-by-registration-section-or-rotating-section)
 
 
 ### Late Days Management
@@ -29,7 +30,9 @@ when the student has an excused absense.  These late days cannot be
 used on other assignments.
 
 
-### Grades Summaries.
+### Grades Summaries
 
 Use "Grade Summaries" option to export data for use with 
-[Iris (Rainbow Graders)](Iris-(Rainbow-Grades))
+[Iris (Rainbow Grades)](Iris-(Rainbow-Grades)).
+
+Or export to CSV using the "CSV Report" option.
