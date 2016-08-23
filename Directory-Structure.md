@@ -58,47 +58,18 @@
    
 
 4. In that directory, you'll find a copy of the [build_course.sh
-   script](../blob/master/bin/build_course.sh),
-   named ```BUILD_csci1200.sh``` containing customizations for your
-   course.
+   script](../blob/master/bin/build_course.sh), named
+   ```BUILD_csci1200.sh``.  To run this script, type:
 
-   _NOTE: The configuration starts with a few sample assignment
-   configurations from the repository that will help developers test
-   the installation._
+   ```
+   ./BUILD_csci1200.sh 
+   ```
 
-   _FIXME: SOON THIS FILE WILL NOT BE MANUALLY EDITED._
-
-
-    If desired, add and/or comment out assignments in the
-   ```BUILD_csci1200.sh``` script to customize your course.  Each
-   ```build_homework``` line in this file corresponds to an assignment
-   configuration.
-
-
+   You'll need to re-run this script each time you add or edit a
+   Gradeable, or modify the assignment configuration details in
+   corresponding ``config.json`` or the associated assignment files.
    For more details, please see: [Course Management: Assignment
-   Configuration
-   Details](Assignment-Configuration)
-
-
-5. Edit the ```config/class.json``` file for your course.
-
-   First, you'll want to add yourself and other instructors/TAs to the
-   ```dev_team``` list.
-
-    ```"dev_team": [ "smithj", "jonesa", "brownt" ],```
-
-  _FIXME: SOON THIS FILE WILL NOT BE MANUALLY EDITED._
-
-   Each time you add an assignment, you will add an entry for that
-   assignment.  Be sure to use the same id as in your
-   BUILD_csci1200.sh script.
-
-
-
-6. Run the build_course script.  _NOTE: You will need to re-run this
-   script each time you add or modify an assignment._
-
-   ```./BUILD_csci1200.sh ```
+   Configuration Details](Assignment-Configuration)
 
    NOTE: The script copies your homework configuration and testing
    files to the different subdirectories (```build```,
@@ -108,7 +79,4 @@
    [/usr/local/submitty/src/grading/](https://github.com/Submitty/Submitty/tree/master/grading)
    to produce executables (stored in the ```bin``` diretory) that will
    be used for grading each submission.
-
-
-
 
