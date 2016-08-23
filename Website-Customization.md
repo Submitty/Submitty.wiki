@@ -1,3 +1,19 @@
+### Per Course Custom CSS
+
+To modify the CSS for your course, simply create a file named
+"override.css" file in the config directory for your course.  For
+example:
+
+```
+/var/local/submitty/courses/f16/csci1200/config/override.css
+```
+
+In this file you can change the background colors, fonts, etc.
+Make sure that the hwphp user has read access to this file.
+
+
+### Embedding Submitty within an IFrame
+
 Sometimes, an instructor might wish to use Submitty as part of their course website without having students need to go to a separate Submitty url for submissions. This can be achieved easily through the use of an iFrame:
 
 ```

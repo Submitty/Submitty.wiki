@@ -33,7 +33,7 @@
 - [Assignment Configuration](Assignment-Configuration)
 - [Batch Regrade Homework](Batch-Regrade-Homework)
 - [Iris (Rainbow Grades)] (Iris-(Rainbow-Grades))
-- [Embedding Submitty] (Embedding-Submitty)
+- [Website Customization] (Website-Customization)
 
 
 ### [STUDENT SUBMITTER] (STUDENT-SUBMITTER)
