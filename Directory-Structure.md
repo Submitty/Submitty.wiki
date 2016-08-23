@@ -80,3 +80,17 @@
    to produce executables (stored in the ```bin``` diretory) that will
    be used for grading each submission.
 
+
+5. When assignment submissions are received for this course, they are
+   stored in the ``submissions`` directory (or the ``checkout``
+   directory for SVN repository submissions).  All versions of all
+   homeworks for all students are stored.  The file
+   ``user_assignments_settings.json`` stores the current "ACTIVE"
+   assignment, and this history of changes to the "ACTIVE" assignment
+   made by the student.
+
+   In a parallel directory hierarchy named ``results`` you can review
+   the autograding results.
+
+   Finally, in the ``reports`` directory you can review text files with
+   the TA grades and per student overall course grade summaries.
