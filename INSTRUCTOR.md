@@ -2,7 +2,7 @@ The pages in the side bar provide detailed instructions for:
 
 
 - [Create Student Accounts](Create-Student-Accounts)
-- [Course Configuration](Course-Configuration)
+- [Course Settings](Course-Settings)
 - [Directory Structure](Directory-Structure)
 - [Assignment Configuration](Assignment-Configuration)
 - [Create or Edit a Gradeable](Create-or-Edit-a-Gradeable)

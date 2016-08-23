@@ -27,7 +27,7 @@
 
 ### [INSTRUCTOR] (INSTRUCTOR)
 - [Create Student Accounts](Create-Student-Accounts)
-- [Course Configuration](Course-Configuration)
+- [Course Settings](Course-Settings)
 - [Create or Edit a Gradeable](Create-or-Edit-a-Gradeable)
 - [Directory Structure](Directory-Structure)
 - [Assignment Configuration](Assignment-Configuration)
