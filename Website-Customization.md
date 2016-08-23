@@ -1,7 +1,7 @@
 ### Per Course Custom CSS
 
 To modify the CSS for your course, simply create a file named
-"override.css" file in the config directory for your course.  For
+``override.css`` file in the config directory for your course.  For
 example:
 
 ```
@@ -9,7 +9,7 @@ example:
 ```
 
 In this file you can change the background colors, fonts, etc.
-Make sure that the hwphp user has read access to this file.
+Make sure that the ``hwphp`` user has read access to this file.
 
 
 ### Embedding Submitty within an IFrame
