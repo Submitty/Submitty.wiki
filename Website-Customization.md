@@ -1,8 +1,8 @@
 ### Per Course Custom CSS
 
 To modify the CSS for your course, simply create a file named
-``override.css`` file in the config directory for your course.  For
-example:
+``override.css`` file in the ``config`` directory for your course.
+For example:
 
 ```
 /var/local/submitty/courses/f16/csci1200/config/override.css
