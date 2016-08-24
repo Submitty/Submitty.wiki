@@ -111,18 +111,18 @@ executables.
 ### Specification of a Testcase
 
 
-* Field: "type"  
-  Type: string, 
-  Value: "compilation", "file_check", or "execution"  
-  Default value: "execution"  
+* field: "type"  
+  type: string, 
+  value: "compilation", "file_check", or "execution"  
+  default value: "execution"  
 
-  Each test case has a type, the type dictates whether actions are
+  _Each test case has a type, the type dictates whether actions are
   necessary for that test case during the different phases of
-  autograding (compilation, execution, and validation).
+  autograding (compilation, execution, and validation)._
 
 
-* Field: "title"  
-  Type: string  
+* field: "title"  
+  type: string  
   [ Required ]
 
 
