@@ -257,14 +257,14 @@ executables.
 
 
 * **field:** ``"method"``  
-  **type:** _string_   (details below)  
-  **REQUIRED**  
+  **type:** _string_   
+  **REQUIRED**  (details below)  
 
 
 
 * **field:** ``"description"``  
   **type:** _string_  
-
+  **default value:** ``""`` 
 
 
 * **field:** ``"actual_file"``  
@@ -276,15 +276,16 @@ executables.
 
 * **field:** ``"expected_file"``  
   **type:** _string_ or _array of strings_   
+  **default value:**  NULL
 
   _NOTE: simple wildcards allowed_
-
 
 
 * **field:** ``"deduction"``  
   **type:** _floating point_, in range [ 0.0, 1.0 ]  
   **default value:** 1 / number of non-default validation objects in the ``"validation"`` array
 
+  _NOTE: except certain the warning tests default to 0_
 
 
 * **field:** ``"show_message"``  
@@ -297,6 +298,8 @@ executables.
   **type:** _string_  
   **value:** ``"always"``, ``"never"``, ``"on_success"``, or ``"on_failure"``  
   **default value:** ``"always"`` (if filename specified and file exists)
+
+  _NOTE: except certain the warning tests default to ``"on_failure"``_
 
 
 * **field:** ``"show_expected"``  
@@ -348,7 +351,7 @@ executables.
   * These methods are for Java programs, and require only an ``"actual_file"``:
      * ``"EmmaCoverageReportGrader"`` - This uses the additional field
        ```coverage_threshold``` to compare against for test success
-     * ``"EmmaInstrumentationGrader
+     * ``"EmmaInstrumentationGrader"``
      * ``"JUnitTestGrader"`` - This is for when running a test file directly
        through JUnit. The ```num_tests``` field should be defined as the
        expected number of JUnit tests to be run.
