@@ -30,7 +30,7 @@ You can study the provided sample assignment configurations here:
 Here is the general structure of a homework configuration directory:
    
    ```
-   csci_1200_hw01
+   my_python_homework
    ├── config.json
    ├── test_input                    [ optional ]
    │   └── input_1.txt
@@ -52,23 +52,22 @@ Each assignment configuration will have a top level directory with a
 
 
 
-
 ### Phases of Autograding
 
 
-5. If running/testing the assignment requires input text (or similar)
+* **Compilation** If running/testing the assignment requires input text (or similar)
    files, place them in a ```test_input``` directory.  After
    compilation is completed, these files will be copied into the
    temporary run/test directory.
 
 
-6. If validation/grading the assignment requires output (text or
+* **Execution** If validation/grading the assignment requires output (text or
    similar) files, place them in a ```test_output``` directory.  Only
    _after_ all tests have been run, will these files be copied into
    the temporary run/test directory for comparison.
 
 
-7. If the assignment relies on code provided by the instructor, create
+* **Validation** If the assignment relies on code provided by the instructor, create
    a ```test_code``` directory and place the necessary files (and any
    necessary directory structure) in this directory.
 
