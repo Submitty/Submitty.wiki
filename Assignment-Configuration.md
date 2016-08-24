@@ -231,13 +231,13 @@ executables.
   _NOTE: simple wildcards allowed_
 
 
-* **field:** "expected_file"
+* **field:** "expected_file"  
   **type:** string or array of strings   
 
   _NOTE: simple wildcards allowed_
 
-* **field:** "deduction"
-  **type:** floating point, in range [ 0.0, 1.0 ]
+* **field:** "deduction"  
+  **type:** floating point, in range [ 0.0, 1.0 ]  
   **default value:** 1 / number of non-default validation objects in the "validation" array
 
 
