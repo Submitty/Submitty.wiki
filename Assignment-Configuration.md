@@ -28,7 +28,7 @@ You can study the provided sample assignment configurations here:
 
 
 [FOO sample_files/sample_assignment_config]
-(sample_files/sample_assignment_config)
+(Submitty/tree/master/sample_files/sample_assignment_config)
 
 
 Here is the general structure of a homework configuration directory:
