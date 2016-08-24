@@ -111,7 +111,7 @@ executables.
 ### Specification of a Testcase
 
 
-* field: "type"  
+* **field:** "type"  
   type: string 
   value: "compilation", "file_check", or "execution"  
   default value: "execution"  
@@ -121,44 +121,44 @@ executables.
   autograding (compilation, execution, and validation)._
 
 
-* field: "title"  
+* **field:** "title"  
   type: string  
-  [ REQUIRED ]
+  REQUIRED
 
 
-* field: "details"  
+* **field:** "details"  
   type: string  
   default value: ""
 
 
-* field: "points"  
+* **field:** "points"  
   type: integer  
   default value: 0  
 
 
-* field: "hidden"  
+* **field:** "hidden"  
   type: boolean  
   default value: false  
 
 
-* field: "extra_credit"  
+* **field:** "extra_credit"  
   type: boolean  
   default value: false
 
 
-* field: "filename"  
+* **field:** "filename"  
   type: string or array of strings  
-  [ REQUIRED for "file_check" and "execution" types ]
+  REQUIRED for "file_check" and "execution" types
 
 
-* field: "executable_name"
-  type: string or array of strings
-  [ REQUIRED for "compilation" testcases ]
+* **field:** "executable_name"  
+  type: string or array of strings  
+  REQUIRED for "compilation" testcases
 
   _FIXME:  Should we rename/collapse this field to to filename??_
 
 
-Field: "command"
+**Field:** "command"
 Type: string -or- array of strings
 
 NOTE: simple wildcards allowed
