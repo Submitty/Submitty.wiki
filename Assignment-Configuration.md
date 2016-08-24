@@ -108,13 +108,12 @@ executables.
 
 
 
+### Specification of a Testcase
 
-## Specification of a Testcase
 
-
-Field: "type"
-Type: string, one of "compilation", "file_check", "execution"
-Default value: "execution"
+Field: "type" 
+Type: string, one of "compilation", "file_check", "execution" 
+Default value: "execution" 
 
 Each test case has a type, the type dictates whether actions are
 necessary for that test case during the different phases of
