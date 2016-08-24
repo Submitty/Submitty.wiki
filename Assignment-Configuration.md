@@ -179,8 +179,8 @@ executables.
 ## Specification of a Validation Object
 
 
-* **field:** "method"
-  **type:** string
+* **field:** "method"  
+  **type:** string  
   **REQUIRED**
 
   Available methods:
