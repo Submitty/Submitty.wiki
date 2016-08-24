@@ -131,9 +131,33 @@ executables.
      **type:** _integer_
 
 
-* FIXME: document resource limitations (see below?)
 
-* FIXME: document system call restrictions (see below?)
+* **field:** ``"resource_limits"``  
+  **type:** _associative array / mapping from string to integer_
+
+  The instructor can override / customize various resource limitations
+  for the testing process.  The default values for these resource
+  limits are specified here: [grading/default_config.h]
+  (../blob/master/grading/default_config.h)
+
+
+  _FIXME: UPDATE & DOCUMENT_
+
+
+
+* **field:** ``"allow_system_calls"``  
+  **type:** _array of strings_  
+
+  The instructor can also override / customize the default
+  restrictions on use of system call within the student code by
+  whitelisting additional categories of system calls:
+  [grading/system_call_categories.h]
+  (../blob/master/grading/system_call_categories.h)
+  [grading/seccomp_functions.cpp]
+  (../blob/master/grading/seccomp_functions.cpp)
+
+  _FIXME: UPDATE & DOCUMENT_
+
 
 
 ### Specification of a Testcase
@@ -300,45 +324,6 @@ executables.
   _FIXME: Document this!_
 
 
-
-
-
-### Customizing Resource Limitations
-
-The instructor can override various resource limitations for the
-testing process.  The default values for these resource limits are
-specified here: [grading/default_config.h]
-(../blob/master/grading/default_config.h)
-
-
-_FIXME: UPDATE & DOCUMENT_
-
-* **field:** ``"resource_limits"``  
-  **type:** _associative array / mapping from string to integer_
-  **REQUIRED**
-
-  _NOTE: simple wildcards allowed_
-
-
-
-
-### Customizing System Call Restrictions
-
-The instructor can also override the default restrictions on use of
-system call within the student code by whitelisting additional
-categories of system calls: [grading/system_call_categories.h]
-(../blob/master/grading/system_call_categories.h)
-[grading/seccomp_functions.cpp]
-(../blob/master/grading/seccomp_functions.cpp)
-
-_FIXME: UPDATE & DOCUMENT_
-
-
-* **field:** ``"allow_system_calls"``  
-  **type:** _array of strings_  
-  **REQUIRED**
-
-  _NOTE: simple wildcards allowed_
 
 
 
