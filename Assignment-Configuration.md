@@ -31,19 +31,20 @@ Each assignment configuration will have a top level directory with a
 configuration directory:
    
    ```
-   my_python_homework
-   ├── config.json                   [ required ]
-   ├── test_input                    [ optional ]
-   │   └── input_1.txt
-   │   └── input_2.txt
-   │   └── input_3.txt
-   ├── test_output                   [ optional ]
-   │   └── output_1.txt
-   │   └── output_2.txt
-   │   └── output_3.txt
-   ├── test_code                     [ optional ]
-       └── instructor_code_1.cpp
-       └── instructor_code.h
+   computer_science_1
+   └── my_python_homework
+       ├── config.json                   [ required ]
+       ├── test_input                    [ optional ]
+       │   └── input_1.txt
+       │   └── input_2.txt
+       │   └── input_3.txt
+       ├── test_output                   [ optional ]
+       │   └── output_1.txt
+       │   └── output_2.txt
+       │   └── output_3.txt
+       ├── test_code                     [ optional ]
+           └── instructor_code_1.cpp
+           └── instructor_code.h
    ```
 
 
