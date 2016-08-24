@@ -111,57 +111,57 @@ executables.
 ### Specification of a Testcase
 
 
-* **field:** "type"  
+* **field:** ``"type"``  
   **type:** string   
-  **value:** "compilation", "file_check", or "execution"  
-  **default value:** "execution"  
+  **value:** ``"compilation"``, ``"file_check"``, or ``"execution"``  
+  **default value:** ``"execution"``  
 
   _Each test case has a type, the type dictates whether actions are
   necessary for that test case during the different phases of
   autograding (compilation, execution, and validation)._
 
 
-* **field:** "title"  
+* **field:** ``"title"``  
   **type:** string  
   **REQUIRED** for all testcases
 
 
-* **field:** "details"  
+* **field:** ``"details"``  
   **type:** string  
-  **default value:** ""
+  **default value:** ``""
 
 
-* **field:** "points"  
+* **field:** ``"points"``  
   **type:** integer  
   **default value:** 0  
 
 
-* **field:** "hidden"  
+* **field:** ``"hidden"``  
   **type:** boolean  
   **default value:** false  
 
 
-* **field:** "extra_credit"  
+* **field:** ``"extra_credit"``  
   **type:** boolean  
   **default value:** false
 
 
-* **field:** "filename"  
+* **field:** ``"filename"``  
   **type:** string or array of strings  
-  **REQUIRED** for "file_check" and "execution" types
+  **REQUIRED** for ``"file_check"`` and ``"execution"`` types
 
 
-* **field:** "executable_name"  
+* **field:** ``"executable_name"``  
   **type:** string or array of strings  
-  **REQUIRED** for "compilation" testcases
+  **REQUIRED** for ``"compilation"`` testcases
 
   _FIXME:  Should we rename/collapse this field to to filename??_
 
 
-* **field:** "command"  
+* **field:** ``"command"``  
   **type:** string -or- array of strings  
-  **REQUIRED** for "compilation" and "execution" testcases.  Not
-    allowed for "file_check" testcases.
+  **REQUIRED** for ``"compilation"`` and ``"execution"`` testcases.  Not
+    allowed for ``"file_check"`` testcases.
 
   _NOTE: simple wildcards allowed._
 
@@ -170,7 +170,7 @@ executables.
   automated grading._
 
 
-* **field:** "validation"  
+* **field:** ``"validation"``  
   **type:** array of validation objects  
   **default value:**  automatic checks added for STDOUT.txt,
      STDERR.txt, and the execution logfile.
@@ -179,11 +179,9 @@ executables.
 ## Specification of a Validation Object
 
 
-* **field:** "method"  
+* **field:** ``"method"``  
   **type:** string  
   **REQUIRED**
-
-  Available methods:
 
   These first four methods only require that you specify a filename.
   * warnIfNotEmpty - Will throw a warning, but not cause the test to
@@ -224,21 +222,21 @@ executables.
     runs JUnit programmatically on files
 
 
-* **field:** "actual_file"  
+* **field:** ``"actual_file"``  
   **type:** string or array of strings  
   **REQUIRED**
 
   _NOTE: simple wildcards allowed_
 
 
-* **field:** "expected_file"  
+* **field:** ``"expected_file"``  
   **type:** string or array of strings   
 
   _NOTE: simple wildcards allowed_
 
-* **field:** "deduction"  
+* **field:** ``"deduction"``  
   **type:** floating point, in range [ 0.0, 1.0 ]  
-  **default value:** 1 / number of non-default validation objects in the "validation" array
+  **default value:** 1 / number of non-default validation objects in the ``"validation"`` array
 
 
 
