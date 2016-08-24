@@ -112,9 +112,9 @@ executables.
 
 
 * **field:** "type"  
-  type: string 
-  value: "compilation", "file_check", or "execution"  
-  default value: "execution"  
+  **type:** string 
+  **value:** "compilation", "file_check", or "execution"  
+  **default value:** "execution"  
 
   _Each test case has a type, the type dictates whether actions are
   necessary for that test case during the different phases of
@@ -122,44 +122,44 @@ executables.
 
 
 * **field:** "title"  
-  type: string  
+  **type:** string  
   REQUIRED
 
 
 * **field:** "details"  
-  type: string  
-  default value: ""
+  **type:** string  
+  **default value:** ""
 
 
 * **field:** "points"  
-  type: integer  
-  default value: 0  
+  **type:** integer  
+  **default value:** 0  
 
 
 * **field:** "hidden"  
-  type: boolean  
-  default value: false  
+  **type:** boolean  
+  **default value:** false  
 
 
 * **field:** "extra_credit"  
-  type: boolean  
-  default value: false
+  **type:** boolean  
+  **default value:** false
 
 
 * **field:** "filename"  
-  type: string or array of strings  
+  **type:** string or array of strings  
   REQUIRED for "file_check" and "execution" types
 
 
 * **field:** "executable_name"  
-  type: string or array of strings  
+  **type:** string or array of strings  
   REQUIRED for "compilation" testcases
 
   _FIXME:  Should we rename/collapse this field to to filename??_
 
 
 **Field:** "command"
-Type: string -or- array of strings
+**Type:** string -or- array of strings
 
 NOTE: simple wildcards allowed
 
