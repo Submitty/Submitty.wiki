@@ -33,16 +33,16 @@ configuration directory:
    ```
    computer_science_1
    └── my_python_homework
-       ├── config.json                   [ required ]
-       ├── test_input                    [ optional ]
+       ├── config.json                   [ REQUIRED ]
+       ├── test_input                    [ OPTIONAL ]
        │   └── input_1.txt
        │   └── input_2.txt
        │   └── input_3.txt
-       ├── test_output                   [ optional ]
+       ├── test_output                   [ OPTIONAL ]
        │   └── output_1.txt
        │   └── output_2.txt
        │   └── output_3.txt
-       └── test_code                     [ optional ]
+       └── test_code                     [ OPTIONAL ]
            └── instructor_code_1.cpp
            └── instructor_code.h
    ```
