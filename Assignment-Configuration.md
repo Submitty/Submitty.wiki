@@ -143,6 +143,9 @@ executables.
 
   _FIXME: UPDATE & DOCUMENT_
 
+  These resources can be for the overall assignment configuration, or
+  per test case.
+
 
 
 * **field:** ``"allow_system_calls"``  
@@ -222,10 +225,19 @@ executables.
   automated grading._
 
 
+* **field:** ``"resource_limits"``  
+  **type:** _associative array / mapping from string to integer_
+
+  _NOTE: See details for assignment level description above.
+
+
+
 * **field:** ``"validation"``  
   **type:** _array of validation objects_ (described below)   
   **default value:**  automatic checks added for STDOUT.txt,
      STDERR.txt, and the execution logfile.
+
+
 
 
 ### Specification of a Validation Object
