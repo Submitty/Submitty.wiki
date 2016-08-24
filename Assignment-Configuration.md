@@ -292,7 +292,7 @@ executables.
        is empty
    
    
-   * These methods require an ``"actual_file"`` and an ``"expected_file"``:
+  * These methods require an ``"actual_file"`` and an ``"expected_file"``:
      * myersDiffbyLinebyWord - Runs the diff on a line by line basis
        focusing only on whole words being different
      * myersDiffbyLineNoWhite - Runs the diff ignoring white space?
@@ -308,7 +308,7 @@ executables.
        be different between expected and the actual
    
    
-   * These methods are for Java programs, and require only an ``"actual_file"``:
+  * These methods are for Java programs, and require only an ``"actual_file"``:
      * EmmaCoverageReportGrader - This uses the additional field
        ```coverage_threshold``` to compare against for test success
      * EmmaInstrumentationGrader
@@ -320,7 +320,7 @@ executables.
        runs JUnit programmatically on files
    
    
-   * Static Analysis tools
+  * Static Analysis tools
      * intComparison
    
      See:
