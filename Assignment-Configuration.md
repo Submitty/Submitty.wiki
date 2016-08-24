@@ -110,8 +110,9 @@ executables.
 
 * **field:** ``"testcases"``  
   **type:** _array of testcase objects_ (defined below)  
-  **value:** ``"compilation"``, ``"file_check"``, or ``"execution"``  
-  **default value:** ``"execution"``  
+  **REQUIRED**
+
+
 
 
 
