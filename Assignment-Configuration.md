@@ -113,6 +113,22 @@ executables.
   **REQUIRED**
 
 
+* **field:** ``"assignment_message"``  
+  **type:** _string_  
+  **default value:** ``""`` 
+
+
+* **field:** ``"grading_parameters"``  
+  **type:** _associative array / map_ 
+
+   _NOTE: These fields are only used as helper checks summing the
+   total of the test case points._
+
+   * **field:** ``"AUTO_POINTS"``  
+     **type:** _integer_
+
+   * **field:** ``"EXTRA_CREDIT_POINTS"``  
+     **type:** _integer_
 
 
 
