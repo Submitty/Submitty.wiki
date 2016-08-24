@@ -123,7 +123,7 @@ executables.
 
 * **field:** "title"  
   **type:** string  
-  **REQUIRED**
+  **REQUIRED** for all testcases
 
 
 * **field:** "details"  
@@ -170,17 +170,10 @@ executables.
   automated grading._
 
 
-
-Field: "validation"
-Type : array of validation objects
-
-Required for "compilation" and "execution" test cases.  Not allowed
-for "file_check" test cases.
-
-Default value...  we automatically add checks for STDOUT.txt,
-STDERR.txt, and the Execution Logfile...
-
-If it's a STDERR.txt file for a Compilation... 
+* **field:** "validation"  
+  **type:** array of validation objects  
+  **default value:**  automatic checks added for STDOUT.txt,
+     STDERR.txt, and the execution logfile.
 
 
 ## Specification of a Validation Object
