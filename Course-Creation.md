@@ -205,41 +205,6 @@ password.
    ```
 
   
-3.  NOTE: This section of instructions are replaced by a UI that
-    allows the instructor to add the graders to the database.  
-
-
-    THIS WILL GO AWAY SOON
-
-    
-    Populate the users table.  Insert a row for instructor & each
-    TA...  (instructor & head TA should be admin)
-
-    For an admin user:  
-
-    ``` 
-    INSERT INTO users (user_id, user_firstname, user_lastname, user_email, user_group, registration_section, rotating_section)
-    VALUES ('admin', 'FirstName', 'LastName', 'email_address@example.come', 1, NULL, NULL); 
-    ```
-
-    NOTE: The admin user has extra options from the web interface, to
-    create homework rubrics and prepare labs/tests/quizzes/other
-    gradeables for data entry.  It is recommended to have just one
-    person doing this.  Either an instructor or a head TA.  Admin
-    users see all students for data entry to it can be more confusing
-    for routine grading.
-
-    For a non-admin user:  
-
-    ```
-    INSERT INTO users (user_id, user_firstname, user_lastname, user_email, user_group, registration_section, rotating_section)
-    VALUES ('non_admin', 'FirstName', 'LastName', 'email_address@example.come', 2, NULL, NULL); 
-    ```
-        
-    NOTE: Most TAs should be non-admin users. There is an additional group "3" which are "graders" which do not have access to see students outside of their assigned sections for a given gradeable. 
-
-
-
 5.  Populate the sections table.  Add the appropriate number of
     sections, one per registration section.
 
@@ -251,18 +216,3 @@ password.
     INSERT INTO sections_registration(sections_registration_id)
     VALUES (1);
     ```
-
-
-6.  Populate the relationships_users table
-
-
-    HOW IS THIS DONE?
-
-
-    ```
-    INSERT INTO grading_registration(sections_registration_id, user_id)
-    VALUES(1, 'non_admin');
-    ```
-
-    each non-admin user has one line for each lab section they are assigned to.
-
