@@ -107,8 +107,14 @@ These will be removed before compilation of the autograding
 executables.  
 
 
+* **field:** ``"testcases"``  
+  **type:** _array of testcase objects_ (defined below)  
+  **value:** ``"compilation"``, ``"file_check"``, or ``"execution"``  
+  **default value:** ``"execution"``  
 
-### Specification of a Testcase
+
+
+## Specification of a Testcase
 
 
 * **field:** ``"type"``  
@@ -171,7 +177,7 @@ executables.
 
 
 * **field:** ``"validation"``  
-  **type:** array of validation objects  
+  **type:** _array of validation objects_ (described below)   
   **default value:**  automatic checks added for STDOUT.txt,
      STDERR.txt, and the execution logfile.
 
@@ -251,6 +257,10 @@ specified here: [grading/default_config.h]
 (../blob/master/grading/default_config.h)
 
 
+_FIXME: UPDATE & DOCUMENT_
+
+
+
 ## Customizing System Call Restrictions
 
 The instructor can also override the default restrictions on use of
@@ -260,6 +270,7 @@ categories of system calls: [grading/system_call_categories.h]
 [grading/seccomp_functions.cpp]
 (../blob/master/grading/seccomp_functions.cpp)
 
+_FIXME: UPDATE & DOCUMENT_
 
 
 
