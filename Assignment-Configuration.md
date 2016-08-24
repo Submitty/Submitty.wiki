@@ -1,4 +1,4 @@
-## Where to Store your Assignment Configurations
+### Where to Store your Assignment Configurations
 
 To allow backups and re-use of assignment configurations, we recommend
 that assignment configurations be prepared in a separate version
@@ -19,7 +19,7 @@ etc.
 ```
 
 
-## Overall Structure of an Assignment Configuration
+### Overall Structure of an Assignment Configuration
 
 
 You can study the provided sample assignment configurations here:
@@ -49,10 +49,10 @@ configuration directory:
 
 
 
-## Phases of Autograding
+### Phases of Autograding
 
 
-### First Phase:  Compilation
+#### First Phase:  Compilation
 
 1. Create a temporary compilation directory and copy all of the
    students submitted files into the temporary directory.
@@ -71,7 +71,7 @@ configuration directory:
    test case number).
 
 
-### Second Phase: Execution 
+#### Second Phase: Execution 
 
 1. Copy the files from the ```test_input``` directory into the
    temporary execution directory.
@@ -86,7 +86,7 @@ configuration directory:
    execution (prefix with test case number).
 
 
-### Third Phase: Validation
+#### Third Phase: Validation
 
 1. Copy the files from the ```test_output``` directory into the
    temporary execution directory.  
@@ -101,7 +101,7 @@ configuration directory:
 
 
 
-## Overall Specification of a ``config.json`` file
+### Overall Specification of a ``config.json`` file
 
 You are allowed to have C/C++ style comments in a config.json file.
 These will be removed before compilation of the autograding
@@ -136,7 +136,7 @@ executables.
 * FIXME: document system call restrictions (see below?)
 
 
-## Specification of a Testcase
+### Specification of a Testcase
 
 
 * **field:** ``"type"``  
@@ -204,7 +204,7 @@ executables.
      STDERR.txt, and the execution logfile.
 
 
-## Specification of a Validation Object
+### Specification of a Validation Object
 
 
 * **field:** ``"method"``  
@@ -271,7 +271,7 @@ executables.
 
 
 
-## Customizing Resource Limitations
+### Customizing Resource Limitations
 
 The instructor can override various resource limitations for the
 testing process.  The default values for these resource limits are
@@ -283,7 +283,7 @@ _FIXME: UPDATE & DOCUMENT_
 
 
 
-## Customizing System Call Restrictions
+### Customizing System Call Restrictions
 
 The instructor can also override the default restrictions on use of
 system call within the student code by whitelisting additional
