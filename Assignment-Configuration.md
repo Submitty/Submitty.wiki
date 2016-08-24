@@ -1,4 +1,4 @@
-### Where to Store your Assignment Configurations
+## Where to Store your Assignment Configurations
 
 To allow backups and re-use of assignment configurations, we recommend
 that assignment configurations be prepared in a separate version
@@ -19,7 +19,7 @@ etc.
 ```
 
 
-### Overall Structure of an Assignment Configuration
+## Overall Structure of an Assignment Configuration
 
 
 You can study the provided sample assignment configurations here:
@@ -48,10 +48,10 @@ configuration directory:
 
 
 
-### Phases of Autograding
+## Phases of Autograding
 
 
-# First Phase:  Compilation
+#### First Phase:  Compilation
 
 1. We create a temporary directory
 
@@ -66,13 +66,13 @@ configuration directory:
    temporary run/test directory.
 
 
-# Second Phase* **Execution** If validation/grading the assignment requires output (text or
+#### Second Phase* **Execution** If validation/grading the assignment requires output (text or
    similar) files, place them in a ```test_output``` directory.  Only
    _after_ all tests have been run, will these files be copied into
    the temporary run/test directory for comparison.
 
 
-* **Validation** If the assignment relies on code provided by the instructor, create
+#### **Validation** If the assignment relies on code provided by the instructor, create
    a ```test_code``` directory and place the necessary files (and any
    necessary directory structure) in this directory.
 
@@ -90,7 +90,7 @@ configuration directory:
 
 
 
-### Detailed Specification of a ``config.json`` file
+## Detailed Specification of a ``config.json`` file
 
 You are allowed to have C/C++ style comments in a config.json file.
 These will be removed before compilation of the autograding
@@ -99,7 +99,7 @@ executables.
 
 
 
-### Specification of a Testcase
+## Specification of a Testcase
 
 
 Field: "type"
@@ -178,7 +178,7 @@ STDERR.txt, and the Execution Logfile...
 If it's a STDERR.txt file for a Compilation... 
 
 
-### Specification of a Validation Object
+## Specification of a Validation Object
 
 
 Field: "method"
@@ -231,7 +231,7 @@ Default Value: 1 / number of non-default validation objects in the "validation" 
 
 
 
-### Customizing Resource Limitations
+## Customizing Resource Limitations
 
 The instructor can override various resource limitations for the
 testing process.  The default values for these resource limits are
@@ -239,7 +239,7 @@ specified here: [grading/default_config.h]
 (../blob/master/grading/default_config.h)
 
 
-### Customizing System Call Restrictions
+## Customizing System Call Restrictions
 
 The instructor can also override the default restrictions on use of
 system call within the student code by whitelisting additional
