@@ -26,12 +26,13 @@ You can study the provided sample assignment configurations here:
 [sample_files/sample_assignment_config]
 (https://github.com/Submitty/Submitty/tree/master/sample_files/sample_assignment_config)
 
-
-Here is the general structure of a homework configuration directory:
+Each assignment configuration will have a top level directory with a
+```config.json``` file.  Here is the general structure of a homework
+configuration directory:
    
    ```
    my_python_homework
-   ├── config.json
+   ├── config.json                   [ required ]
    ├── test_input                    [ optional ]
    │   └── input_1.txt
    │   └── input_2.txt
@@ -47,21 +48,25 @@ Here is the general structure of a homework configuration directory:
 
 
 
-Each assignment configuration will have a top level directory with a
-```config.json``` file.
-
-
-
 ### Phases of Autograding
 
 
-* **Compilation** If running/testing the assignment requires input text (or similar)
+# First Phase:  Compilation
+
+1. We create a temporary directory
+
+2. The students submitted files are copied into the temporary
+   directory.
+
+3.  TheDuring the first phase of autograding, the submitted
+   files are copied to a temporary directory, and necessaIf
+   running/testing the assignment requires input text (or similar)
    files, place them in a ```test_input``` directory.  After
    compilation is completed, these files will be copied into the
    temporary run/test directory.
 
 
-* **Execution** If validation/grading the assignment requires output (text or
+# Second Phase* **Execution** If validation/grading the assignment requires output (text or
    similar) files, place them in a ```test_output``` directory.  Only
    _after_ all tests have been run, will these files be copied into
    the temporary run/test directory for comparison.
