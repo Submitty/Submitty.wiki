@@ -245,6 +245,13 @@ executables.
 
 
 
+* AUTOMATICALLY GENERATED TEST CASE (IF NOT SPECIFIED... )
+
+  Limit on # of submissions, small point penalty applied after this limit.
+
+  FIXME: after implementation, document this!
+
+
 
 ### Specification of a Validation Object
 
