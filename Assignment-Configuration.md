@@ -51,42 +51,52 @@ configuration directory:
 ## Phases of Autograding
 
 
-#### First Phase:  Compilation
+### First Phase:  Compilation
 
-1. We create a temporary directory
+1. Create a temporary compilation directory and copy all of the
+   students submitted files into the temporary directory.
 
-2. The students submitted files are copied into the temporary
-   directory.
+2. Copy the files from the ```test_code``` directory into the
+   temporary directory.
 
-3.  TheDuring the first phase of autograding, the submitted
-   files are copied to a temporary directory, and necessaIf
-   running/testing the assignment requires input text (or similar)
-   files, place them in a ```test_input``` directory.  After
-   compilation is completed, these files will be copied into the
-   temporary run/test directory.
+3. Scan through the testcases in the ```config.json``` for all
+   testcases with type = "compilation".
 
+4. Execute the "command"(s) for the compilation testcases.
 
-#### Second Phase* **Execution** If validation/grading the assignment requires output (text or
-   similar) files, place them in a ```test_output``` directory.  Only
-   _after_ all tests have been run, will these files be copied into
-   the temporary run/test directory for comparison.
+5. Copy the named executables from the temporary directory to the
+   temporary execution directory.  Also rename and copy the STDOUT.txt
+   and STDERR.txt files from each compilation command (prefix with
+   test case number).
 
 
-#### **Validation** If the assignment relies on code provided by the instructor, create
-   a ```test_code``` directory and place the necessary files (and any
-   necessary directory structure) in this directory.
+### Second Phase: Execution 
 
-   _NOTE: The system creates a temporary directory for compilation, copies
-   the students' files to this location, and then copies any
-   files/directories from the ```test_code``` directory (thus allowing
-   instructor files with not-to-be-modified provided code to overwrite
-   student files of the same name)._
+1. Copy the files from the ```test_input``` directory into the
+   temporary execution directory.
 
-   After compilation is completed, only the executable files are
-   copied to the temporary directory for running/testing the code.
+2. Scan through the testcases in the ```config.json``` for all
+   testcases with type = "execution".
+   
+3. Execute the "command"(s) for the execution testcases.
+
+4. Rename the STDOUT.txt, STDERR.txt, execution logfiles, and
+   specified output files that are to have been created by the program
+   execution (prefix with test case number).
 
 
+### Third Phase: Validation
 
+1. Copy the files from the ```test_output``` directory into the
+   temporary execution directory.  
+
+2. Scan through the test cases in the ```config.json``` and perform
+   the validation checks indicated within each check.
+
+3. Calculate the score for each test case, and determine what messages
+   and files should be displayed for each test case.
+
+4. Write the ```results.json``` and ```results_grade.txt``` files.
 
 
 
