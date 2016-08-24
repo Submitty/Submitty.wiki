@@ -112,7 +112,7 @@ executables.
 
 
 * **field:** ``"type"``  
-  **type:** string   
+  **type:** _string_   
   **value:** ``"compilation"``, ``"file_check"``, or ``"execution"``  
   **default value:** ``"execution"``  
 
@@ -122,50 +122,50 @@ executables.
 
 
 * **field:** ``"title"``  
-  **type:** string  
+  **type:** _string_  
   **REQUIRED** for all testcases
 
 
 * **field:** ``"details"``  
-  **type:** string  
+  **type:** _string_  
   **default value:** ``""
 
 
 * **field:** ``"points"``  
-  **type:** integer  
+  **type:** _integer_  
   **default value:** 0  
 
 
 * **field:** ``"hidden"``  
-  **type:** boolean  
+  **type:** _boolean_  
   **default value:** false  
 
 
 * **field:** ``"extra_credit"``  
-  **type:** boolean  
+  **type:** _boolean_  
   **default value:** false
 
 
 * **field:** ``"filename"``  
-  **type:** string or array of strings  
+  **type:** _string_ or _array of strings_  
   **REQUIRED** for ``"file_check"`` and ``"execution"`` types
 
 
 * **field:** ``"executable_name"``  
-  **type:** string or array of strings  
+  **type:** _string_ or _array of strings_  
   **REQUIRED** for ``"compilation"`` testcases
 
   _FIXME:  Should we rename/collapse this field to to filename??_
 
 
 * **field:** ``"command"``  
-  **type:** string -or- array of strings  
+  **type:** _string_ -or- _array of strings_  
   **REQUIRED** for ``"compilation"`` and ``"execution"`` testcases.  Not
     allowed for ``"file_check"`` testcases.
 
   _NOTE: simple wildcards allowed._
 
-  _NOTE: Each string command should be a LINUX command line that will
+  _NOTE: Each _string_ command should be a LINUX command line that will
   be executed during either the compilation or executation phases of
   automated grading._
 
@@ -180,7 +180,7 @@ executables.
 
 
 * **field:** ``"method"``  
-  **type:** string  
+  **type:** _string_  
   **REQUIRED**
 
   These first four methods only require that you specify a filename.
@@ -223,14 +223,14 @@ executables.
 
 
 * **field:** ``"actual_file"``  
-  **type:** string or array of strings  
+  **type:** _string_ or _array of strings_  
   **REQUIRED**
 
   _NOTE: simple wildcards allowed_
 
 
 * **field:** ``"expected_file"``  
-  **type:** string or array of strings   
+  **type:** _string_ or _array of strings_   
 
   _NOTE: simple wildcards allowed_
 
