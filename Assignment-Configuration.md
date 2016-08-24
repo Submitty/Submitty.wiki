@@ -224,23 +224,21 @@ executables.
     runs JUnit programmatically on files
 
 
-Field: "actual_file"
-Type : string or array of strings   
-[ REQUIRED?? ]
-NOTE: simple wildcards allowed
+* **field:** "actual_file"  
+  **type:** string or array of strings  
+  **REQUIRED**
+
+  _NOTE: simple wildcards allowed_
 
 
+* **field:** "expected_file"
+  **type:** string or array of strings   
 
-Field: "expected_file"
-Type : string or array of strings   
-[ OPTIONAL ]
-NOTE: simple wildcards allowed
+  _NOTE: simple wildcards allowed_
 
-
-
-Field: "deduction"
-Type : floating point, in range [ 0.0, 1.0 ]
-Default Value: 1 / number of non-default validation objects in the "validation" array
+* **field:** "deduction"
+  **type:** floating point, in range [ 0.0, 1.0 ]
+  **default value:** 1 / number of non-default validation objects in the "validation" array
 
 
 
