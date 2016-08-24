@@ -128,17 +128,17 @@ executables.
 
 * **field:** ``"details"``  
   **type:** _string_  
-  **default value:** ``""
+  **default value:** ``""`` 
 
 
 * **field:** ``"points"``  
   **type:** _integer_  
-  **default value:** 0  
+  **default value:** ``0``    
 
 
 * **field:** ``"hidden"``  
   **type:** _boolean_  
-  **default value:** false  
+  **default value:** ``false``  
 
 
 * **field:** ``"extra_credit"``  
@@ -165,7 +165,7 @@ executables.
 
   _NOTE: simple wildcards allowed._
 
-  _NOTE: Each _string_ command should be a LINUX command line that will
+  _NOTE: Each string command should be a LINUX command line that will
   be executed during either the compilation or executation phases of
   automated grading._
 
