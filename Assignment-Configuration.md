@@ -1,16 +1,16 @@
 ### Where to Store your Assignment Configurations
 
 To allow backups and re-use of assignment configurations, we recommend
-that assignment configurations be prepared in a separate
-directory/repository.  
+that assignment configurations be prepared in a separate version
+controlled repository (e.g, GIT).
 
-Because the assignment configuration may contain hidden input
-examples, solution output, and/or solution code that should not be
-publicly available to students, so this repository should be private
-or shared only with other instructors or teaching assistants.
+The assignment configuration may contain hidden input examples,
+solution output, and/or solution code that should not be publicly
+available to students.  Thus, this repository should be private or
+shared only with other instructors or teaching assistants.
 
-
-We suggest storing these per course private repositories here:
+For example, we suggest storing these per course private repositories
+on the server, with controlled permissions.  For example:
 
 ```
 /var/local/submitty/private_course_repositories/computer_science_1/
@@ -22,10 +22,14 @@ etc.
 ### Overall Structure of an Assignment Configuration
 
 
-You can study the provided sample assignments here:
+You can study the provided sample assignment configurations here:
 [sample_files/sample_assignment_config]
 (https://github.com/Submitty/Submitty/tree/master/sample_files/sample_assignment_config)
-directory.
+
+
+[FOO sample_files/sample_assignment_config]
+(tree/master/sample_files/sample_assignment_config)
+
 
 Here is the general structure of a homework configuration directory:
    
