@@ -360,7 +360,7 @@ executables.
        FIXME:  required field for some of these Java validators...  
 
        * **field:** ``"num_tests"``  
-         **type:** _integer_
+         **type:** _integer_  
          **REQUIRED**
 
    
@@ -371,12 +371,12 @@ executables.
 
         * **field:** ``"comparison"``  
           **type:** _string_  
-          **value:** ``"ge"``, ``"lt"``, FIXME FINISH LIST
-          **REQUIRED**
+          **value:** ``"ge"``, ``"lt"``, FIXME FINISH LIST  
+          **REQUIRED**  
 
 
         * **field:** ``"term"``  
-          **type:** _floating point_
+          **type:** _floating point_  
           **REQUIRED**
 
    
