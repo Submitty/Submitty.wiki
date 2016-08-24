@@ -101,7 +101,7 @@ configuration directory:
 
 
 
-## Detailed Specification of a ``config.json`` file
+## Overall Specification of a ``config.json`` file
 
 You are allowed to have C/C++ style comments in a config.json file.
 These will be removed before compilation of the autograding
@@ -130,6 +130,10 @@ executables.
    * **field:** ``"EXTRA_CREDIT_POINTS"``  
      **type:** _integer_
 
+
+* FIXME: document resource limitations (see below?)
+
+* FIXME: document system call restrictions (see below?)
 
 
 ## Specification of a Testcase
