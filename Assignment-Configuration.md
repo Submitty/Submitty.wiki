@@ -123,7 +123,7 @@ executables.
 
 * **field:** "title"  
   **type:** string  
-  REQUIRED
+  **REQUIRED**
 
 
 * **field:** "details"  
@@ -148,27 +148,26 @@ executables.
 
 * **field:** "filename"  
   **type:** string or array of strings  
-  REQUIRED for "file_check" and "execution" types
+  **REQUIRED** for "file_check" and "execution" types
 
 
 * **field:** "executable_name"  
   **type:** string or array of strings  
-  REQUIRED for "compilation" testcases
+  **REQUIRED** for "compilation" testcases
 
   _FIXME:  Should we rename/collapse this field to to filename??_
 
 
-**Field:** "command"
-**Type:** string -or- array of strings
+* **field:** "command"  
+  **type:** string -or- array of strings  
+  **REQUIRED** for "compilation" and "execution" testcases.  Not
+    allowed for "file_check" testcases.
 
-NOTE: simple wildcards allowed
+  _NOTE: simple wildcards allowed._
 
-Required for "compilation" and "execution" test cases.  Not allowed
-for "file_check" test cases.
-
-Each string command should be a LINUX command line that will be
-executed during either the compilation or executation phases of
-automated grading.
+  _NOTE: Each string command should be a LINUX command line that will
+  be executed during either the compilation or executation phases of
+  automated grading._
 
 
 
