@@ -132,6 +132,12 @@ executables.
 
 
 
+* **field:** ``"part_names"``  
+  **type:** _array of strings_
+  **default value:** empty array
+
+
+
 * **field:** ``"resource_limits"``  
   **type:** _associative array / mapping from string to integer_
 
@@ -244,7 +250,7 @@ executables.
 
 
 * **field:** ``"method"``  
-  **type:** _string_   (details below)
+  **type:** _string_   (details below)  
   **REQUIRED**  
 
 
@@ -269,8 +275,32 @@ executables.
 
 
 * **field:** ``"deduction"``  
-  **type:** floating point, in range [ 0.0, 1.0 ]  
+  **type:** _floating point_, in range [ 0.0, 1.0 ]  
   **default value:** 1 / number of non-default validation objects in the ``"validation"`` array
+
+
+
+* **field:** ``"show_message"``  
+  **type:** _string_  
+  **value:** ``"always"``, ``"never"``, ``"on_success"``, or ``"on_failure"``  
+  **default value:** ``"always"`` (if message non-empty)
+
+
+* **field:** ``"show_actual"``  
+  **type:** _string_  
+  **value:** ``"always"``, ``"never"``, ``"on_success"``, or ``"on_failure"``  
+  **default value:** ``"always"`` (if filename specified and file exists)
+
+
+* **field:** ``"show_expected"``  
+  **type:** _string_  
+  **value:** ``"always"``, ``"never"``, ``"on_success"``, or ``"on_failure"``  
+  **default value:** ``"always"`` (if filename specified and file exists)
+
+
+* **field:** ``"failure_message"``  
+  **type:** _string_  
+  **default value:** FIXME: depends on testcase type and method (?)
 
 
 * Additional fields are required/optional for specific validation
@@ -318,10 +348,30 @@ executables.
      * MultipleJUnitTestGrader - This should used when using the provided
        TestRunner command which when passed a folder scans through and
        runs JUnit programmatically on files
+
+
+       FIXME:  required field for some of these Java validators...  
+
+       * **field:** ``"num_tests"``  
+         **type:** _integer_
+         **REQUIRED**
+
    
    
   * Static Analysis tools
      * intComparison
+
+
+        * **field:** ``"comparison"``  
+          **type:** _string_  
+          **value:** ``"ge"``, ``"lt"``, FIXME FINISH LIST
+          **REQUIRED**
+
+
+        * **field:** ``"term"``  
+          **type:** _floating point_
+          **REQUIRED**
+
    
      See:
      [python static analysis example]
