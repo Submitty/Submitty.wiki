@@ -280,61 +280,62 @@ executables.
 
 ### Validation Methods
 
-  These methods only require only an ``"actual_file"``:
-  * warnIfNotEmpty - Will throw a warning, but not cause the test to
-    fail if the specified file is not empty
-  * errorIfNotEmpty - Will cause the test to fail if the specified
-    file is not empty
-  * warnIfEmpty - Will throw a warning, but not cause the test to fail
-    if the specified file is empty
-  * errorIfEmpty - Will cause the test to fail if the specified file
-    is empty
+  * These methods only require only an ``"actual_file"``:
 
-
-  These methods require an ``"actual_file"`` and an ``"expected_file"``:
-  * myersDiffbyLinebyWord - Runs the diff on a line by line basis
-    focusing only on whole words being different
-  * myersDiffbyLineNoWhite - Runs the diff ignoring white space?
-  * myersDiffbyLine - Runs the diff on a line by line basis marking
-    only the lines as different, not the exact contents that are
-    different
-  * myersDiffbyLinebyChar - Runs the diff on a line by line basis
-    marking the exact characters that differ
-  * myersDiffbyLinebyCharExtraStudentOutputOk - Same as the above
-    diff, but ignores extra lines that are in the student's output
-    that aren't in the expected output
-  * diffLineSwapOk - Runs the diff, but allows the order of lines to
-    be different between expected and the actual
-
-
-  These methods are for Java programs, and require only an ``"actual_file"``:
-  * EmmaCoverageReportGrader - This uses the additional field
-    ```coverage_threshold``` to compare against for test success
-  * EmmaInstrumentationGrader
-  * JUnitTestGrader - This is for when running a test file directly
-    through JUnit. The ```num_tests``` field should be defined as the
-    expected number of JUnit tests to be run.
-  * MultipleJUnitTestGrader - This should used when using the provided
-    TestRunner command which when passed a folder scans through and
-    runs JUnit programmatically on files
-
-
-  Static Analysis tools
-  * intComparison
-
-  See:
-  [python static analysis example]
-  (https://github.com/Submitty/Submitty/tree/master/sample_files/sample_assignment_config/python_static_analysis)
-
-
-  You can also write your own custom test cases!
-
-  See:
-  [cpp custom test case example]
-  (https://github.com/Submitty/Submitty/tree/master/sample_files/sample_assignment_config/cpp_custom)
-
-  _FIXME: Document this!_
-
+     * warnIfNotEmpty - Will throw a warning, but not cause the test to
+       fail if the specified file is not empty
+     * errorIfNotEmpty - Will cause the test to fail if the specified
+       file is not empty
+     * warnIfEmpty - Will throw a warning, but not cause the test to fail
+       if the specified file is empty
+     * errorIfEmpty - Will cause the test to fail if the specified file
+       is empty
+   
+   
+   * These methods require an ``"actual_file"`` and an ``"expected_file"``:
+     * myersDiffbyLinebyWord - Runs the diff on a line by line basis
+       focusing only on whole words being different
+     * myersDiffbyLineNoWhite - Runs the diff ignoring white space?
+     * myersDiffbyLine - Runs the diff on a line by line basis marking
+       only the lines as different, not the exact contents that are
+       different
+     * myersDiffbyLinebyChar - Runs the diff on a line by line basis
+       marking the exact characters that differ
+     * myersDiffbyLinebyCharExtraStudentOutputOk - Same as the above
+       diff, but ignores extra lines that are in the student's output
+       that aren't in the expected output
+     * diffLineSwapOk - Runs the diff, but allows the order of lines to
+       be different between expected and the actual
+   
+   
+   * These methods are for Java programs, and require only an ``"actual_file"``:
+     * EmmaCoverageReportGrader - This uses the additional field
+       ```coverage_threshold``` to compare against for test success
+     * EmmaInstrumentationGrader
+     * JUnitTestGrader - This is for when running a test file directly
+       through JUnit. The ```num_tests``` field should be defined as the
+       expected number of JUnit tests to be run.
+     * MultipleJUnitTestGrader - This should used when using the provided
+       TestRunner command which when passed a folder scans through and
+       runs JUnit programmatically on files
+   
+   
+   * Static Analysis tools
+     * intComparison
+   
+     See:
+     [python static analysis example]
+     (https://github.com/Submitty/Submitty/tree/master/sample_files/sample_assignment_config/python_static_analysis)
+   
+   
+  * You can also write your own custom test cases!
+   
+     See:
+     [cpp custom test case example]
+     (https://github.com/Submitty/Submitty/tree/master/sample_files/sample_assignment_config/cpp_custom)
+   
+     _FIXME: Document this!_
+   
 
 
 
