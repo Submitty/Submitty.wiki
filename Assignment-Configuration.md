@@ -42,7 +42,7 @@ configuration directory:
        │   └── output_1.txt
        │   └── output_2.txt
        │   └── output_3.txt
-       ├── test_code                     [ optional ]
+       └── test_code                     [ optional ]
            └── instructor_code_1.cpp
            └── instructor_code.h
    ```
