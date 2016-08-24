@@ -112,7 +112,7 @@ executables.
 
 
 * **field:** "type"  
-  **type:** string 
+  **type:** string   
   **value:** "compilation", "file_check", or "execution"  
   **default value:** "execution"  
 
