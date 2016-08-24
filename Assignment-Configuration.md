@@ -112,7 +112,7 @@ executables.
 
 
 * field: "type"  
-  type: string, 
+  type: string 
   value: "compilation", "file_check", or "execution"  
   default value: "execution"  
 
@@ -123,40 +123,39 @@ executables.
 
 * field: "title"  
   type: string  
-  [ Required ]
+  [ REQUIRED ]
 
 
-* Field: "details"  
-  Type: string  
-  [ OPTIONAL ]  
-  Default value: ""
+* field: "details"  
+  type: string  
+  default value: ""
 
 
-Field: "points"
-Type: integer
-Default value: 0
+* field: "points"  
+  type: integer  
+  default value: 0  
 
 
-Field: "hidden"
-Type: boolean
-Default value: false
+* field: "hidden"  
+  type: boolean  
+  default value: false  
 
 
-Field: "extra_credit"
-Type: boolean
-Default value: false
+* field: "extra_credit"  
+  type: boolean  
+  default value: false
 
 
-Field: "filename"
-Type: string or array of strings
-[ Required for File exists and compilation ]
+* field: "filename"  
+  type: string or array of strings  
+  [ REQUIRED for "file_check" and "execution" types ]
 
 
-Field: "executable_name"
-Type: string or array of strings
-[ Required for compilation ]
+* field: "executable_name"
+  type: string or array of strings
+  [ REQUIRED for "compilation" testcases ]
 
-FIXME:  Should we rename/collapse this field to to filename??
+  _FIXME:  Should we rename/collapse this field to to filename??_
 
 
 Field: "command"
