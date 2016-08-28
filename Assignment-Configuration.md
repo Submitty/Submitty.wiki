@@ -368,24 +368,23 @@ executables.
 
    
    
-  * Static Analysis Tools 
+  * Static Analysis Tools
+    Example:
+    [python static analysis example]
+    (https://github.com/Submitty/Submitty/tree/master/sample_files/sample_assignment_config/python_static_analysis)
 
 
      [Documentation for ``submitty_count_token``]
-     (https://github.com/Submitty/AnalysisTools/blob/master/docs/TOKENS.md)                                    
-
-     Example assignment configuration command line:
-     
+     (https://github.com/Submitty/AnalysisTools/blob/master/docs/TOKENS.md)  
+     Example assignment configuration command line:  
      ```
      "submitty_count_token while part4/*.py"
      ```
 
      
      [Documentation for ``submitty_count_node``]
-     (https://github.com/Submitty/AnalysisTools/blob/master/docs/NODES.md)                                    
-
-     Example assignment configuration command line:
-
+     (https://github.com/Submitty/AnalysisTools/blob/master/docs/NODES.md)  
+     Example assignment configuration command line:  
      ```
      "submitty_count_node -l python2 print part1/*.py"
      ```
@@ -408,9 +407,6 @@ executables.
           
 
    
-     See:
-     [python static analysis example]
-     (https://github.com/Submitty/Submitty/tree/master/sample_files/sample_assignment_config/python_static_analysis)
    
    
   * You can also write your own custom test cases!
