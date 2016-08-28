@@ -371,7 +371,7 @@ executables.
   * Static Analysis Tools 
 
 
-     [Documentation for ``submitty_count_token]
+     [Documentation for ``submitty_count_token``]
      (https://github.com/Submitty/AnalysisTools/blob/master/docs/TOKENS.md)                                    
 
      Example assignment configuration command line:
@@ -381,7 +381,7 @@ executables.
      ```
 
      
-     [Documentation for ``submitty_count_node]
+     [Documentation for ``submitty_count_node``]
      (https://github.com/Submitty/AnalysisTools/blob/master/docs/NODES.md)                                    
 
      Example assignment configuration command line:
