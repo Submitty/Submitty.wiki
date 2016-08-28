@@ -368,7 +368,30 @@ executables.
 
    
    
-  * Static Analysis tools
+  * Static Analysis Tools 
+
+
+     [Documentation for ``submitty_count_token]
+     (https://github.com/Submitty/AnalysisTools/blob/master/docs/TOKENS.md)                                    
+
+     Example assignment configuration command line:
+     
+     ```
+     "submitty_count_token while part4/*.py"
+     ```
+
+     
+     [Documentation for ``submitty_count_node]
+     (https://github.com/Submitty/AnalysisTools/blob/master/docs/NODES.md)                                    
+
+     Example assignment configuration command line:
+
+     ```
+     "submitty_count_node -l python2 print part1/*.py"
+     ```
+
+
+
      * ``"intComparison"``
 
 
@@ -381,6 +404,8 @@ executables.
         * **field:** ``"term"``  
           **type:** _floating point_  
           **REQUIRED**
+
+          
 
    
      See:
