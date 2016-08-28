@@ -368,7 +368,7 @@ executables.
 
    
    
-  * Static Analysis Tools
+  * Static Analysis Tools  
     Example:
     [python static analysis example]
     (https://github.com/Submitty/Submitty/tree/master/sample_files/sample_assignment_config/python_static_analysis)
