@@ -124,10 +124,10 @@
      repository, located in this directory:  
      https://github.com/Submitty/Submitty/tree/master/sample_files/sample_submissions
 
-   * Similarly, the TA grading website can be accessed with this URL:  
-     https://192.168.56.103/index.php?semester=f16&course=csci1100 
-
-     (this still gives the security warning above?)
+   * You will enter the TA grading website from grading links on the main navidation page.
+     _NOTE:  Because TA grading is still through a separate top level URL, you will need to enter your
+     password a 2nd time.  This will go away when we finish the move to a combined site.
+     (this still gives the security warning above?)_
 
    * These URLS are configured:  
      http://192.168.56.101 (submission)  
