@@ -1,14 +1,10 @@
 ### Users and Groups
 
-1. Make sure that `/var/local/instructors/valid` is up to date
+1. Make sure that `/var/local/instructors/valid` has a current list of valid userids (no longer needed at RPI)
 
-   _FIXME: add these instructions?_
-
-2. Create users for the instructor and TAs for this course:
+2. Create local user accounts for the instructor and TAs for this course:
  
-   _FIXME: add these instructions._
-
-3. Create a new groups for this course:
+3. Create new groups for this course:
 
    _FIXME: add these instructions._
 
@@ -24,7 +20,7 @@
    adduser instructor course01_tas_www
    ```
 
-   _FIXME: might need to update this_
+   _FIXME: might need to update this (archive group?)_
 
 5. Add special users `hwphp` and `hwcron` to the `course01_tas_www` group:
 
@@ -49,7 +45,7 @@
    %course_builders	ALL=(ALL:ALL) /var/local/submitty/bin/new.svnuser.pl,/var/local/submitty/bin/rcsonly.pl,/usr/sbin/apache2ctl,/var/local/submitty/bin/validate.svn.pl,/var/local/submitty/bin/validate.rcs.pl
    ```
 
-   _FIXME: document what access/operations are allowed to these people.
+   _FIXME: document what access/operations are allowed to these people.  No longer needed at RPI_
 
 
 8. OPTIONAL: It has been helpful to create a dummy student account for
