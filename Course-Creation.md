@@ -212,3 +212,11 @@ password.
     INSERT INTO sections_registration(sections_registration_id)
     VALUES (1);
     ```
+
+6. Manually add the primary instructor to the database.  (Then that 
+   instructor can add other instructor users, TAs, manually added 
+   students from the webpage "Manage Users").
+
+   Fill in the user id, first & last names, email address, set the 
+   user_group = 1 (instructor).
+
