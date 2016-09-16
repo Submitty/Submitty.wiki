@@ -72,9 +72,10 @@ late, or if the feed is not available for your course.
         * Do _not_ edit the class list spreadsheet as given to you by
           a department administrative assistant.
 
-        * You may upload the XLSX spreadsheet as is.  A CSV conversion
-          of the unedited spreadsheet is also acceptable, but not
-          mandatory.
+        * PLEASE NOTE THAT THIS IS CURRENTLY BROKEN; ONLY USE THE CSV
+          UPLOAD SOLUTION HERE FOR THE TIME BEING.  You may upload
+          the XLSX spreadsheet as is.  A CSV conversion of the unedited
+          spreadsheet is also acceptable, but not mandatory.
 
     * __Instructors at other Universities:__ 
 
