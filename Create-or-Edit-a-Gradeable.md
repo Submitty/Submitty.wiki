@@ -31,13 +31,14 @@ and/or manually by the instructor/TAs.  We offer 3 basic types of
 gradeables: electronic submission, numeric, or checkboxes.
 
 
-* **_Electronic Submission_** should be used for
+#### Electronic Submission
+   **_Electronic Submission_** should be used for
    homework/project/exercise file uploads by students (e.g., code,
    .pdfs, images, etc.).  Electronic Submission can be automatically
    graded, fully manually graded, or a combination of both.
 
-
-* **_Numeric_** is used for data entry of quizzes or exams where the
+#### Numeric/Text
+   **_Numeric_** is used for data entry of quizzes or exams where the
    scores for each student are a simple array of one or more numbers
    (possibly with a short text comment).  We provide a spreadsheet
    like interface for manual data entry of the numeric scores per
@@ -46,8 +47,8 @@ gradeables: electronic submission, numeric, or checkboxes.
    if you numeric scores for this gradeable are already in an
    electronic format.
 
-
-* **_Checkpoints_** should be used for manually graded items with one
+#### Checkpoints
+   **_Checkpoints_** should be used for manually graded items with one
    or more parts that are marked as full, half, or no credit.  This is
    commonly used for in class exercises (e.g., lab or recitation)
    where the TAs verify the students have completed the exercise and
