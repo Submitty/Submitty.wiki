@@ -7,10 +7,10 @@
    Summaries".  After a brief pause, you should get confirmation that
    it created the grade summary report for each student.
 
-   Those ascii text files are saved here:   
+   Those json files are saved here:   
 
    ```
-   /var/local/submitty/courses/<semester>/<course>/reports/all_grades/<username>_summary.txt
+   /var/local/submitty/courses/<semester>/<course>/reports/all_grades/<username>_summary.json
    ```
 
 
