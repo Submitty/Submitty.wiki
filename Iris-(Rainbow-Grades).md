@@ -57,17 +57,21 @@
 
 
 6. **Customize**  
-   Modify the `customization.txt` file with the # of
-   labs/hw/tests/etc, max score per lab/hw/test/etc, and optionally the
-   minimum A-/B-/C-/D cutoffs per gradeable item.  
+   Modify the `customization.txt` file for each gradeable category.
 
-   NOTE: If you do not specify the cutoffs, the system will use 90%/80%/70%/60% of the max
-   grade.
+   The "num_hws" line specificies the final number of gradeables you expect in that category for the term, 
+   the percentage for that category in your syllabus (should sum to 1.0 across all categories), and the total 
+   number of points for all gradeables in that category.
+
+   Each specific gradeable has its own line with the gradeable id, max score for that gradeable,
+   and optionally the minimum A-/B-/C-/D cutoffs per gradeable item.  
+   If you do not specify the cutoffs, the system will use 90%/80%/70%/60% of the max
+   grade.  Comment out any gradeables that you do not want to release yet.
+   (Eventually this will be controlled by the "Release Date" specified with the Create/Edit Gradeable web form).
 
    NOTE: Make sure you have placed each gradeable in the correct syllabus category.  
    View the raw_data/username_summary.json file to confirm.  The category name "Homework" 
    is converted to all lowercase for use in the customization.txt file.
-
 
 
 7. If you'd like to assign zones for the upcoming exam:
