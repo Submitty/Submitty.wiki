@@ -169,6 +169,6 @@
 
 
 11. View the student-facing submission site and confirm that the data
-    in `<username>_message.html` and `<username>_summary.html` is
-    presented to the student at the top & bottom of the page
-    (respectively).
+    in `<username>_message.html` is presented at the top of the main Submitty page,
+    and `<username>_summary.html` is presented to the student when they press the "View Grades" button on the main page.
+ 
