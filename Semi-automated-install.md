@@ -11,13 +11,13 @@ SIMILAR), ONCE WE HAVE REMOVED ALL OF THE MANY OUTDATED FILES NAMED
 
    ```
    mkdir -p /usr/local/submitty  
-   git clone https://github.com/Submitty/Submitty.git /usr/local/submitty/GIT_CHECKOUT_HWserver
+   git clone https://github.com/Submitty/Submitty.git /usr/local/submitty/GIT_CHECKOUT_Submitty
    ```
 
 3. Run the automated portion of the install  
 
    ```
-   cd /usr/local/submitty/GIT_CHECKOUT_HWserver  
+   cd /usr/local/submitty/GIT_CHECKOUT_Submitty  
    ./.setup/install_system.sh`
    ```
 
