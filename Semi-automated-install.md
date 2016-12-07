@@ -77,8 +77,8 @@ popen,pclose,proc_open,chmod,php_real_logo_guid,php_egg_logo_guid,php_ini_scanne
 7. Edit the sites in /etc/apache2/sites-available/ to point to your SSL certificate(s).
    (Using snake oil certificates will work, but you may run into problems with browsers not trusting them, so we recommend getting certificates from a recognized Certificate Authority.)
 
-8. You need to either comment out the system call to validate.auth.pl in /var/local/hss/bin/authonly.pl and
-   new.svn.user.pl or populate **/var/local/submitty/instructors/valid** with a list of valid userids.  
+8. You need to either comment out the system call to validate.auth.pl in **/var/local/submitty/bin/authonly.pl** and
+   **new.svn.user.pl** or populate **/var/local/submitty/instructors/valid** with a list of valid userids.  
    If all valid users already have an account on the machine, one way to do this is: 
 
    ```
