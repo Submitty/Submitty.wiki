@@ -53,13 +53,12 @@
    (No longer needed at RPI)
 
 
-8. OPTIONAL: It has been helpful to create a dummy student account for
+7. OPTIONAL: It has been helpful to create a dummy student account for
    each instructor for testing purposes (e.g. `doej-stu`).
 
-   _FIXME: fill in these instructions._
-
-
-
+   ```
+   adduser instructor-stu
+   ```
 
 ### Prepare the directory and initial files for each course
 
