@@ -37,24 +37,20 @@
    adduser hwphp course01_tas_www
    adduser hwcron course01_tas_www
    ```
+6. Give permissions to create new users and update apache configurations
+   A. Add the instructor (and head TA) to the course_builders group:
 
-6. Add the instructor (and head TA) to the course_builders group:
+      ```
+      adduser instructor course_builders
+      ```
 
-   ```
-   adduser instructor course_builders
-   ```
-
-   _FIXME: document what access is allowed to people in this group._
-
-
-7. Give limited sudo to instructors and head TAs.  Update the sudoers file using
+   B. Give limited sudo to instructors and head TAs.  Update the sudoers file using
    `visudo` and add an entry at the end:
 
-   ```
-   %course_builders	ALL=(ALL:ALL) /var/local/submitty/bin/new.svnuser.pl,/var/local/submitty/bin/rcsonly.pl,/usr/sbin/apache2ctl,/var/local/submitty/bin/validate.svn.pl,/var/local/submitty/bin/validate.rcs.pl
-   ```
-
-   _FIXME: document what access/operations are allowed to these people.  No longer needed at RPI_
+      ```
+      %course_builders	ALL=(ALL:ALL) /var/local/submitty/bin/new.svnuser.pl,/var/local/submitty/bin/rcsonly.pl,/usr/sbin/apache2ctl,/var/local/submitty/bin/validate.svn.pl,/var/local/submitty/bin/validate.rcs.pl
+      ```
+   (No longer needed at RPI)
 
 
 8. OPTIONAL: It has been helpful to create a dummy student account for
