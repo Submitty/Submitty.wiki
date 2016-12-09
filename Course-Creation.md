@@ -6,7 +6,16 @@
  
 3. Create new groups for this course:
 
-   _FIXME: add these instructions._
+   '''
+   addgroup course01
+   addgroup course01_tas_www
+   '''
+
+   If you are keeping old assignments around for comparison purposes, you may also want to add a group of just those that need access to the archives
+
+   '''
+   addgroup course01_archive
+   '''
 
    _FIXME: We need to revisit & discuss & decide what our policy for
    course groups is...  Then explain that design here in the
