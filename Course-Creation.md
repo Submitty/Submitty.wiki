@@ -71,7 +71,7 @@
    sudo /usr/local/submitty/bin/create_course.sh f16 csci1200 smithj course_csci1200_tas_www 
    ```
 
-   This creates a course for the Fall 2015 semester, with course ID
+   This creates a course for the Fall 2016 semester, with course ID
    `csci1200`, head instructor `smithj` and TA group
    `course_csci1200_tas_www`.  
 
