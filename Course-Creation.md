@@ -224,3 +224,6 @@ password.
    Fill in the user id, first & last names, email address, set the 
    user_group = 1 (instructor).
 
+   ```
+   INSERT INTO users(user_id,user_firstname,user_lastname,user_email,user_group) VALUES ("instructor","Demo","Instructor","instructor@localhost",1);
+   ```
