@@ -116,7 +116,7 @@
    
    * From a web browser (Chrome, Firefox, IE, etc.) on your host
      computer, go to:  
-     http://192.168.56.101/index.php?semester=f16&course=csci1100  
+     http://192.168.56.101/index.php?semester=s17&course=csci1100  
      Edit the semester and course url variables to access other courses.
 
    * You can test the submission, autograding, and viewing of the
