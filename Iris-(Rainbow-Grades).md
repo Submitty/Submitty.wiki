@@ -171,4 +171,24 @@
 11. View the student-facing submission site and confirm that the data
     in `<username>_message.html` is presented at the top of the main Submitty page,
     and `<username>_summary.html` is presented to the student when they press the "View Grades" button on the main page.
- 
+
+
+12.  By default, the instructor table is sorted by overall grade.  But you can sort the list in different ways:
+
+    To group by section, then sort alphabetically (useful to enter final grades!)
+    ```
+    make section
+    ``` 
+
+    To sort by specific gradeable:
+    ```
+    make lab
+    make hw
+    make test
+    make quiz
+    make exam
+    make reading
+    make project
+    ``` 
+
+    etc.
