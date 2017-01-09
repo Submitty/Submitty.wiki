@@ -17,9 +17,7 @@
    addgroup course01_archive
    ```
 
-   _FIXME: We need to revisit & discuss & decide what our policy for
-   course groups is...  Then explain that design here in the
-   documentation._
+   Our policy is that all current / recent / future instructors for a course are in the archive group.  And permissions for all folders and files from old semesters are changed to allow read only access by the archive group.  If a head TA will be running plagiarism detection or needs access to old files, the head TA will be added to the archive group for that semester.  But by default head TAs are not added to the archive group.
 
 
 4. Add the instructors and TAs into the course group:
