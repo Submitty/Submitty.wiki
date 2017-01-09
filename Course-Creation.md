@@ -20,22 +20,26 @@
    Our policy is that all current / recent / future instructors for a course are in the archive group.  And permissions for all folders and files from old semesters are changed to allow read only access by the archive group.  If a head TA will be running plagiarism detection or needs access to old files, the head TA will be added to the archive group for that semester.  But by default head TAs are not added to the archive group.
 
 
-4. Add the instructors and TAs into the course group:
+4. Add the instructors into the course groups:
 
    ```
    adduser instructor course01
    adduser instructor course01_tas_www
+   adduser instructor course01_archive
+   ```
+5. Add the TAs into the course group:
+
+   ```
+   adduser instructor course01_tas_www
    ```
 
-   _FIXME: might need to update this (archive group?)_
-
-5. Add special users `hwphp` and `hwcron` to the `course01_tas_www` group:
+6. Add special users `hwphp` and `hwcron` to the `course01_tas_www` group:
 
    ```
    adduser hwphp course01_tas_www
    adduser hwcron course01_tas_www
    ```
-6. Give permissions to create new users and update apache configurations
+7. Give permissions to create new users and update apache configurations
 
    A. Add the instructor (and head TA) to the course_builders group:
 
@@ -52,7 +56,7 @@
    (No longer needed at RPI)
 
 
-7. OPTIONAL: It has been helpful to create a dummy student account for
+8. OPTIONAL: It has been helpful to create a dummy student account for
    each instructor for testing purposes (e.g. `doej-stu`).
 
    ```
