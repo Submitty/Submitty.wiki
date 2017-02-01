@@ -15,9 +15,9 @@ branch).
 ---
 
 *  If you've changed any of the setup instructions
-   (CONFIGURE_SUBMITTY.sh, INSTALL_SUBMITTY.sh, install_system.sh,
+   (`CONFIGURE_SUBMITTY.sh`, `INSTALL_SUBMITTY.sh`, `install_system.sh`,
    etc.), you will have to re-setup your VM. You should be able to
-   just reprovision your machine by exitting the VM and running the
+   just reprovision your machine by exiting the VM and running the
    following command from the Submitty git repository:
 
    ```
@@ -87,7 +87,7 @@ branch).
   sudo /usr/local/submitty/.setup/INSTALL_SUBMITTY.sh clean
   ```
 
-  And also re-run the BUILD_coursename.sh script for any courses that
+  And also re-run the `BUILD_coursename.sh` script for any courses that
   you're using for testing:
 
   ```
