@@ -2,8 +2,8 @@ TODO:  Write some notes about the various log files for errors and normal operat
 
 * autograding logs
 
-* ta grading logs
+* TA grading logs
 
-* per auto-graded assignment logs (.submit_configure.txt, .submit_compile.txt, .submit_runner.txt, .submit_validator.txt)
+* per auto-graded assignment logs (`.submit_configure.txt`, `.submit_compile.txt`, `.submit_runner.txt`, `.submit_validator.txt`)
 
 * C++ code test suite ( cmake, make files, etc)
