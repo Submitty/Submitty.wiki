@@ -6,4 +6,4 @@ TODO:  Write some notes about the various log files for errors and normal operat
 
 * per auto-graded assignment logs (`.submit_configure.txt`, `.submit_compile.txt`, `.submit_runner.txt`, `.submit_validator.txt`)
 
-* C++ code test suite ( cmake, make files, etc)
+* C++ code test suite (cmake, make files, etc)
