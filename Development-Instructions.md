@@ -54,7 +54,6 @@ branch).
    copy paste them into your development VM terminal._
 
    ```
-
    # Delete the all course data:
    sudo rm -rf /var/local/submitty/courses
 
@@ -68,7 +67,6 @@ branch).
     
    # Recreate the default courses:
    sudo /usr/local/submitty/GIT_CHECKOUT_Submitty/.setup/bin/add_sample_courses.py
-
    ```
 
 ---
@@ -107,12 +105,10 @@ branch).
   build all courses, and regrade everything.
 
   ```
-
   sudo /usr/local/submitty/.setup/INSTALL_SUBMITTY.sh clean && \
   for s in /var/local/submitty/courses/*/*; do c=`basename $s`; ${s}/BUILD_${c}.sh; done && \
   echo 'y' | /usr/local/submitty/bin/regrade.sh /var/local/submitty/courses/ && \
   /usr/local/submitty/bin/grading_done.sh 
-
   ```
 
 
@@ -127,7 +123,7 @@ branch).
    _FIXME: This is doing more work (taking more time) than necessary
    right now.  The copying & rebuilding of the C++ grading library is
    repeated even though the files didn't change.  This needs an rsync
-   and/or CMake tweaks.  Without "clean" the INSTALL_SUBMITTY.sh script
+   and/or CMake tweaks.  Without "clean" the `INSTALL_SUBMITTY.sh` script
    should only change what's new._
 
 ---
