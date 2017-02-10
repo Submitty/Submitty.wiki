@@ -18,7 +18,7 @@ SIMILAR), ONCE WE HAVE REMOVED ALL OF THE MANY OUTDATED FILES NAMED
 
    ```
    cd /usr/local/submitty/GIT_CHECKOUT_Submitty  
-   ./.setup/install_system.sh`
+   ./.setup/install_system.sh
    ```
 
    _FIXME: [CONFIGURE_SUBMITTY.sh]
