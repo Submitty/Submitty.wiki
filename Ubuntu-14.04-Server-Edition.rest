@@ -64,6 +64,8 @@ It is fine to select "OpenSSH Server" from the menu, but do not have
 it set up LAMP/Apache from the menu.  You will need more control over
 the options and will do it later.
 
-### Install git
+### Install git  
+
 After the machine reboots, log in and install git:  
+
 apt-get install git
