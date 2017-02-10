@@ -65,5 +65,5 @@ it set up LAMP/Apache from the menu.  You will need more control over
 the options and will do it later.
 
 ### Install git
-After the machine reboots, log in and install git
-<b>apt-get install git</b>
+After the machine reboots, log in and install git:  
+apt-get install git
