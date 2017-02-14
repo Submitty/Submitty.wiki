@@ -31,10 +31,10 @@
    Copy the
    [SAMPLE_Makefile](../blob/master/RainbowGrades/SAMPLE_Makefile)
    and
-   [SAMPLE_customization.txt](../blob/master/RainbowGrades/SAMPLE_customization.txt)
+   [SAMPLE_customization.json](../blob/master/RainbowGrades/SAMPLE_customization.json)
    to that new directory (in the instructions below we'll assume you
    called the directory `grades_summary`).  Change the names to
-   `Makefile` & `customization.txt`.
+   `Makefile` & `customization.json`.
 
 
 4. **Edit the Makefile**  
@@ -57,21 +57,9 @@
 
 
 6. **Customize**  
-   Modify the `customization.txt` file for each gradeable category.
+   Modify the `customization.json` file for each gradeable category.
 
-   The "num_hws" line specificies the final number of gradeables you expect in that category for the term, 
-   the percentage for that category in your syllabus (should sum to 1.0 across all categories), and the total 
-   number of points for all gradeables in that category.
-
-   Each specific gradeable has its own line with the gradeable id, max score for that gradeable,
-   and optionally the minimum A-/B-/C-/D cutoffs per gradeable item.  
-   If you do not specify the cutoffs, the system will use 90%/80%/70%/60% of the max
-   grade.  Comment out any gradeables that you do not want to release yet.
-   (Eventually this will be controlled by the "Release Date" specified with the Create/Edit Gradeable web form).
-
-   NOTE: Make sure you have placed each gradeable in the correct syllabus category.  
-   View the raw_data/username_summary.json file to confirm.  The category name "Homework" 
-   is converted to all lowercase for use in the customization.txt file.
+   FIXME:  Add more details
 
 
 7. If you'd like to assign zones for the upcoming exam:
