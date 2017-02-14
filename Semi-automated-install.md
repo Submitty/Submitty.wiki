@@ -62,7 +62,7 @@ SIMILAR), ONCE WE HAVE REMOVED ALL OF THE MANY OUTDATED FILES NAMED
     Use
 
     ```a2ensite submit-ssl```  
-    ```a2ensite hwgrading``` 
+    ```a2ensite hwgrading```  
     ```a2ensite cgi```  
 
     to enable the configurations.
