@@ -12,7 +12,8 @@
 - [JSON Configuration Files] (JSON-Configuration-Files)
 - [Coding Style Guide]  (Coding-Style-Guide)
 - [Local Test Suite (C++ code)]  (Local-Test-Suite)
-- [Local Test Suite (PHP code)]  (Local-Test-Suite-(PHP-Code))
+- [Local Test Suite (PHP unit tests)]  (Local-Test-Suite-(PHP-unit-tests))
+- [Local Test Suite (e2e tests)] (Local-Test-Suite-(e2e-tests))
 - [Travis CI]  (Travis-CI)
 
 
