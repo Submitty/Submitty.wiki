@@ -40,7 +40,7 @@ SIMILAR), ONCE WE HAVE REMOVED ALL OF THE MANY OUTDATED FILES NAMED
    You may also want to comment out the directory specific portions of
    ``` /etc/apache2/apache2.conf ``` so that you do not risk
    configuration conflicts with your other configurations.  (Things
-   that begin with <Directory and end with </Directory>).
+   that begin with Directory and end with /Directory).
 
 
    Edit ``` /etc/apache2/conf-enabled/security.conf ``` and set the
