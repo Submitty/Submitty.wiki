@@ -54,15 +54,16 @@ SIMILAR), ONCE WE HAVE REMOVED ALL OF THE MANY OUTDATED FILES NAMED
 5. From checked out GIT repository:
   
     ```cp Docs/sample_apache_config /etc/apache2/sites-available/submit-ssl.conf```  
-
     ```cp Docs/hwgrading.conf /etc/apache2/sites-available/hwgrading.conf```  
+    ```cp Docs/cgi.conf /etc/apache2/sites-available/cgi.conf```  
 
     and update the ip address for the VirtualHost, ServerAdmin,
     ServerName, DocumentRoot, paths, and SSL key locations as needed.
     Use
 
     ```a2ensite submit-ssl```  
-    ```a2ensite hwgrading```  
+    ```a2ensite hwgrading``` 
+    ```a2ensite cgi```  
 
     to enable the configurations.
 
