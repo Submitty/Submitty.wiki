@@ -12,5 +12,6 @@ pip install selenium
 
 Additionally, it does run as a Chrome browser so does require an up-to-date Chrome to be installed locally. (This can be modified to use a different browser stack by modifying the `setUpClass` method in `tests/e2e/base_testcase.py`)
 
-Running the test suite would be: `nose2 --start-dir tests/e2e`
-Running an individual test file would be: `nose2 --start-dir tests e2e.*` where * is the name of the test file to run. An example would be `nose2 --start-dir tests e2e.test_access`
+Running the test suite would be: `nose2 --start-dir tests/e2e`  
+Running an individual test file would be: `nose2 --start-dir tests e2e.*`  
+where * is the name of the test file to run. An example would be `nose2 --start-dir tests e2e.test_access`.
