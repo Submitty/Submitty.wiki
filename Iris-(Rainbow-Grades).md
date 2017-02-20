@@ -157,7 +157,7 @@
 
 
 11. From the "Course Settings" page (top left menu item for instructors), 
-    make sure the "Display Iris Grades Summary" is checked, so that students 
+    make sure the "Display Iris Grades Summary" option is checked, so that students 
     will be able to see the files you have prepared.
 
 
